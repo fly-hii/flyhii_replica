@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Careers | Flyhii Solutions Private Limited</title>
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/css/main.css" rel="stylesheet">
+  <link rel="icon" href="assets/img/logo.png">
+</head>
+
+<body>
+
+<!-- HEADER/NAVBAR -->
+<header id="header" class="header d-flex align-items-center sticky-top">
+  <div class="header-container container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+    <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0">
+      <img src="assets/img/logo.png" alt="">
+    </a>
+    <nav id="navmenu" class="navmenu">
+      <ul>
+        <li><a href="index.html#hero">Home</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#services">Services</a></li>
+        <li><a href="index.html#team">Team</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+      <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+    </nav>
+      <a class="btn-getstarted" href="#" onclick="showCalendar(); return false;">Schedule a Demo</a>
+  </div>
+</header>
+
+<!-- CAREERS SECTION -->
+<section id="careers" class="section">
+  <div class="container">
+    <div class="section-title" data-aos="fade-up">
+      <h2>Careers</h2>
+      <p>Grow your future with us! Explore open roles and become part of our mission-driven team. More roles coming soon.</p>
+    </div>
+    
+    <!-- Search Bar -->
+    <form class="search-jobs mb-4" onsubmit="return false;">
+      <i class="bi bi-search"></i>
+      <input type="text" id="jobSearch" placeholder="Search jobs..." onkeyup="filterJobs()">
+    </form>
+
+    <!-- Job Cards Container -->
+    <div class="job-list-row" id="jobsRow">
+      
+      <!-- Job Card #1: Software Engineer -->
+      <div class="job-card" data-title="Software Engineer Full Stack Developer">
+        <div class="job-card-header">
+          <div>
+            <div class="job-title">Software Engineer (Full Stack Developer)</div>
+            <div class="job-meta">
+              <span><i class="bi bi-geo-alt"></i> Hyderabad</span>
+              <span><i class="bi bi-clock"></i> Full-Time</span>
+              <span><i class="bi bi-briefcase"></i> 1 – 3 Years</span>
+            </div>
+          </div>
+        </div>
+        <div class="job-desc">
+          We seek a skilled Full Stack Developer experienced in Java, Python, MERN, or MEAN stack to design, develop, and deploy scalable applications.
+        </div>
+        <button class="btn btn-orange" type="button" data-bs-toggle="modal" data-bs-target="#job-modal-1">
+          View Details & Apply
+        </button>
+      </div>
+
+     <!-- Job Card #2: DevOps Engineer -->
+<div class="job-card" data-title="DevOps Engineer">
+  <div class="job-card-header">
+    <div>
+      <div class="job-title">DevOps Engineer</div>
+      <div class="job-meta">
+        <span><i class="bi bi-geo-alt"></i> Hyderabad</span>
+        <span><i class="bi bi-clock"></i> Full-Time</span>
+        <span><i class="bi bi-briefcase"></i> 1 – 3 Years</span>
+      </div>
+    </div>
+  </div>
+  <div class="job-desc">
+    We’re looking for a DevOps Engineer skilled in CI/CD, cloud infrastructure, and automation. 
+    Help us build scalable, reliable, and secure delivery pipelines.
+  </div>
+  <button class="btn btn-orange" type="button" data-bs-toggle="modal" data-bs-target="#job-modal-2">
+    View Details & Apply
+  </button>
+</div>
+
+    </div>
+
+    <!-- Coming Soon Badge -->
+    <div class="text-center mt-5">
+      <span class="badge rounded-pill" style="background:linear-gradient(135deg,#FE7A27,#4338ca);color:#fff;padding:12px 30px;font-size:1.1rem;box-shadow:0 4px 16px rgba(254,122,39,0.14);">
+        More Opportunities Coming Soon!
+      </span>
+    </div>
+  </div>
+</section>
+
+<!-- JOB MODALS -->
+
+<!-- Modal #1: Software Engineer -->
+<div class="modal fade" id="job-modal-1" tabindex="-1" aria-labelledby="jobModalLabel1" aria-hidden="true">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content" style="background:#191a2f;color:#fff;border:1px solid #FE7A27;">
+      <div class="modal-header" style="border-bottom:1px solid rgba(254,122,39,0.2);">
+        <h5 class="modal-title" id="jobModalLabel1">Software Engineer (Full Stack Developer)</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <h6>Job Overview</h6>
+        <p>Design, develop, test, and deploy full-stack web applications. Collaborate across UI/UX, QA, DevOps, and product teams to deliver secure, high-performing solutions.</p>
+        
+        <h6>Key Responsibilities</h6>
+        <ul>
+          <li>End-to-end development of web applications</li>
+          <li>Build and maintain RESTful APIs/GraphQL services</li>
+          <li>Optimize for performance, scalability, security</li>
+          <li>Participate in sprints and agile processes</li>
+          <li>Integrate third-party APIs & services</li>
+          <li>Troubleshoot, debug, and enhance products</li>
+        </ul>
+        
+        <h6>Required Technical Skills</h6>
+        <ul>
+          <li><b>Any Stack:</b> Java (Spring Boot, Hibernate), Python (Django, FastAPI), MERN, or MEAN</li>
+          <li>Strong OOPs, MVC/MVVM architecture</li>
+          <li>HTML5, CSS3, JS (ES6+), TypeScript</li>
+          <li>Cloud (AWS, Azure, GCP) & deployment</li>
+          <li>CI/CD, Docker, Git</li>
+        </ul>
+        
+        <h6>Compensation</h6>
+        <ul>
+          <li>Competitive salary based on experience and technical expertise.</li>
+          <li>Performance-based incentives and growth opportunities.</li>
+        </ul>
+
+      </div>
+      <div class="modal-footer" style="border-top:1px solid rgba(254,122,39,0.2);">
+        <a class="btn btn-orange"href="https://www.aploye.com/jobs/full-stack-developer">
+          Apply Now
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal #2: Devops Engineer -->
+
+
+
+<div class="modal fade" id="job-modal-2" tabindex="-1" aria-labelledby="jobModalLabel2" aria-hidden="true">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content" style="background:#191a2f;color:#fff;border:1px solid #FE7A27;">
+      <div class="modal-header" style="border-bottom:1px solid rgba(254,122,39,0.2);">
+        <h5 class="modal-title" id="jobModalLabel2">DevOps Engineer</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+
+      <div class="modal-body">
+        <h6>Job Overview</h6>
+        <p>Implement, automate, and streamline software delivery pipelines. Collaborate with development and operations teams to ensure efficient, reliable, and scalable deployments.</p>
+        
+        <h6>Key Responsibilities</h6>
+        <ul>
+          <li>Design and manage CI/CD pipelines using Jenkins or GitHub Actions</li>
+          <li>Automate infrastructure provisioning using Terraform or Ansible</li>
+          <li>Manage and optimize Docker/Kubernetes clusters</li>
+          <li>Ensure system scalability, security, and availability</li>
+          <li>Collaborate with development teams for smooth deployments</li>
+          <li>Implement robust monitoring and alerting solutions</li>
+        </ul>
+
+        <h6>Required Technical Skills</h6>
+        <ul>
+          <li>Version Control: Git, GitHub</li>
+          <li>CI/CD Tools: Jenkins, GitHub Actions</li>
+          <li>Containerization & Orchestration: Docker, Kubernetes</li>
+          <li>Infrastructure as Code: Terraform, Ansible</li>
+          <li>Cloud Platforms: AWS, Azure, GCP</li>
+          <li>Monitoring & Logging: Prometheus, Grafana, ELK, CloudWatch</li>
+        </ul>
+
+        <h6>Compensation</h6>
+        <ul>
+          <li>Competitive salary based on experience and technical expertise.</li>
+          <li>Performance-based incentives and growth opportunities.</li>
+        </ul>
+      </div>
+
+      <div class="modal-footer" style="border-top:1px solid rgba(254,122,39,0.2);">
+        <a class="btn btn-orange" href="mailto:hiring@flyhii.in?subject=DevOps Engineer Application">
+          Apply Now
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- FOOTER -->
+<footer id="footer" class="footer position-relative dark-background">
+  <div class="container footer-top">
+    <div class="row gy-4">
+      <div class="col-lg-4 col-md-6 footer-about">
+        <a href="index.html" class="logo d-flex align-items-center">
+          <img src="assets/img/logo.png" alt="Flyhii Solutions Logo">
+        </a>
+        <div class="footer-contact pt-3">
+          <p>Flyhii Solutions Private Limited</p>
+          <p>Plot No 203, Near Hyd Stories, Siddhi Vinayak Nagar,<br>Madhapur, Hyderabad, Telangana 500081, India</p>
+          <p class="mt-3"><strong>Phone: </strong><span>+91 6309620343</span></p>
+          <p><strong>Email: </strong><span>contact@flyhii.in</span></p>
+        </div>
+        <div class="social-links d-flex mt-4">
+          <a href="https://twitter.com/flyhii" target="_blank"><i class="bi bi-twitter-x"></i></a>
+          <a href="https://facebook.com/flyhii" target="_blank"><i class="bi bi-facebook"></i></a>
+          <a href="https://instagram.com/flyhiipvtltd" target="_blank"><i class="bi bi-instagram"></i></a>
+          <a href="https://linkedin.com/company/flyhii" target="_blank"><i class="bi bi-linkedin"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-2 col-md-3 footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html#hero">Home</a></li>
+          <li><a href="index.html#about">About Us</a></li>
+          <li><a href="index.html#services">Services</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+          <li><a href="careers.html" class="active">Careers</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-2 col-md-3 footer-links">
+        <h4>Our Solutions</h4>
+        <ul>
+          <li><a href="services/ai-product-development.html">AI Product Development</a></li>
+          <li><a href="services/enterprise-solutions.html">Enterprise Solutions</a></li>
+          <li><a href="services/cloud-devops.html">Cloud DevOps</a></li>
+          <li><a href="services/ai-automation-rpa.html">AI Automation RPA</a></li>
+          <li><a href="services/research-innovation.html">Research & Innovation</a></li>
+          <li><a href="services/consulting-training.html">Consulting & Training</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-2 col-md-3 footer-links">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms & Conditions</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="support.html">Support</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="container copyright text-center mt-4">
+    <p>
+      <span>Copyright</span>
+      <strong class="px-1 sitename">Flyhii Solutions Private Limited</strong>
+      <span>All Rights Reserved</span>
+    </p>
+    <div class="credits">
+      Designed & Developed by <a href="https://flyhii.in" target="_blank">Flyhii Solutions Private Limited</a><br>
+      Empowering businesses with AI, cloud, and full-stack innovation.
+    </div>
+  </div>
+</footer>
+
+<a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+<div id="preloader"></div>
+
+<script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+
+</body>
+</html>

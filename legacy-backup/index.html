@@ -1,0 +1,1239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Flyhii Solutions Private Limited | AI, Cloud & Full-Stack Software Company</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Flyhii Solutions is an innovation-driven software company specializing in AI research, intelligent product development, and enterprise-grade digital solutions. We combine R&D, automation, and full-stack expertise to deliver scalable, secure, and future-ready applications." />
+  <meta name="keywords" content="Flyhii, FLY HII , Flyhii Solutions Pvt Ltd.,Flyhii  Solutions, AI research and development, AI innovation, AI product development, enterprise software, cloud services, AI-powered solutions, intelligent automation, full-stack development, Python, Java, MERN, ERP software, digital transformation" />
+  <meta name="author" content="Flyhii Solutions Private Limited" />
+  <meta name="robots" content="index, follow" />
+
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Flyhii Solutions | AI Research, Innovation & Enterprise Software" />
+  <meta property="og:description" content="Transform your business with AI-powered products, research-driven innovation, and enterprise-grade software solutions. Flyhii Solutions delivers cutting-edge R&D, automation, and scalable digital platforms." />
+  <meta property="og:image" content="https://flyhii.in/assets/logo.png" />
+  <meta property="og:url" content="https://flyhii.in" />
+  <meta property="og:site_name" content="Flyhii Solutions" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Flyhii Solutions | AI Research & Product Innovation" />
+  <meta name="twitter:description" content="AI R&D, intelligent product design, and enterprise applications — Flyhii Solutions builds the future of business with innovation and technology." />
+  <meta name="twitter:image" content="https://flyhii.in/assets/logo.png" />
+
+  <link rel="canonical" href="https://flyhii.in" />
+  <!-- Favicons -->
+  <link href="assets/img/logo_white.png" rel="icon">
+  <link href="assets/img/logo_white.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Quicksand:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindplus/elements@1" type="module"></script>
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+
+    <style>
+    /* ---- Custom styles (put these into your global CSS in Next.js) ---- */
+.marquee-wrapper { position: relative; }
+.marquee {
+  display: flex;
+  gap: 2rem;
+  white-space: nowrap;
+  align-items: center;
+}
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+/* Faster animation */
+.animate-marquee {
+  animation: marquee 10s linear infinite; /* decreased from 30s to 15s = faster */
+}
+/* Keep original image size */
+.marquee img {
+  height: auto;
+  width: auto;
+  max-height: 80px; /* optional, to prevent super large images */
+}
+
+/* Slider Wrapper */
+.slider-wrap {
+  position: relative;
+  width: 100%;
+  margin: 50px 0;
+}
+
+/* Slider visible area */
+.slider {
+  overflow: hidden;
+  width: 100%;
+}
+
+/* Track containing all cards */
+.track {
+  display: flex;
+  gap: 18px;
+  transition: transform 0.3s ease;
+  cursor: grab;
+}
+
+/* Navigation buttons */
+/* Navigation buttons for slider */
+.nav {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.nav .btn {
+  pointer-events: all;
+  background-color: var(--accent-color);  /* Orange */
+  border: none;
+  color: white;  /* White arrows */
+  font-size: 20px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.4s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+
+.nav .btn:hover {
+  background-color: color-mix(in srgb, var(--accent-color), transparent 20%);  /* Darker orange */
+  color: white;
+}
+
+.nav .btn:disabled {
+  background-color: #ccc;
+  cursor: default;
+}
+
+    /* background grid with subtle dots at grid intersections and radial fade mask */
+    .hero-grid {
+      background-image:
+        radial-gradient(circle, rgba(255,160,64,0.03) 1px, transparent 1px),
+        linear-gradient(to right, rgba(255,255,255,0.02) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255,255,255,0.02) 1px, transparent 1px);
+      background-size: 4rem 4rem, 4rem 4rem, 4rem 4rem;
+      background-position: center center;
+      /* central fade to keep focus on the middle, like your Next mask */
+      -webkit-mask-image: radial-gradient(ellipse 60% 50% at 50% 0%, #000 70%, transparent 110%);
+      mask-image: radial-gradient(ellipse 60% 50% at 50% 0%, #000 70%, transparent 110%);
+      opacity: 1;
+    }
+
+    /* subtle large background shapes on edges (like screenshot) */
+    .hero-shape {
+      position: absolute;
+      inset: auto -10% -20% auto;
+      width: 48rem;
+      height: 48rem;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 30%, rgba(255,120,40,0.02), transparent 30%),
+                  radial-gradient(circle at 70% 70%, rgba(80,60,255,0.02), transparent 30%);
+      z-index: -30;
+      pointer-events: none;
+    }
+
+    /* Badge (Introducing flyhii AI) styling */
+    .badge {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      padding: 0.35rem 1rem;
+      border-radius: 9999px;
+      background: linear-gradient(180deg, rgba(64,40,17,0.95), rgba(24,12,6,0.9));
+      color: #ffeedd;
+      font-weight: 600;
+      box-shadow:
+        0 6px 16px rgba(0,0,0,0.55),
+        inset 0 1px 0 rgba(255,255,255,0.03);
+      border: 1px solid rgba(255,140,40,0.08);
+      z-index: 20;
+      transform: translateY(-2px);
+      user-select: none;
+    }
+
+    /* sparkle animation (rotating conic highlight) */
+    .badge .sparkle {
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      overflow: hidden;
+      pointer-events: none;
+      opacity: 0.25;
+      mix-blend-mode: screen;
+    }
+    .badge .sparkle::before {
+      content: "";
+      position: absolute;
+      left: -40%;
+      top: -20%;
+      width: 260%;
+      height: 140%;
+      background: conic-gradient(from 0deg, transparent 0 320deg, rgba(255,255,255,0.65) 360deg);
+      transform: rotate(-15deg);
+      animation: sparkle-rotate 2.6s linear infinite;
+    }
+    @keyframes sparkle-rotate {
+      to { transform: rotate(345deg); }
+    }
+
+    /* CTA pill outline / inset ring and inner orange button */
+    .cta-pill {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 1.25rem;
+      padding: 0.75rem 1rem;
+      border-radius: 9999px;
+      background: rgba(255,255,255,0.03);
+      border-top: 1px solid rgba(255,255,255,0.03);
+      box-shadow:
+        0 10px 40px rgba(2,6,23,0.6),
+        inset 0 1px 0 rgba(255,255,255,0.02);
+      backdrop-filter: blur(6px);
+      z-index: 10;
+    }
+
+    /* outer ghost ring (offset darker ring behind the pill for depth) */
+    .cta-pill::before {
+      content: "";
+      position: absolute;
+      inset: -8px;
+      border-radius: inherit;
+      background: transparent;
+      box-shadow: 0 0 0 6px rgba(0,0,0,0.35);
+      z-index: -1;
+      filter: blur(0.5px);
+    }
+
+    .cta-pill .cta-action {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.5rem 0.9rem;
+      border-radius: 9999px;
+      background: linear-gradient(180deg,#ff8a1a, #ff7a00);
+      color: white;
+      font-weight: 600;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.45), inset 0 -2px 6px rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.06);
+    }
+    
+    /* responsive headline sizes */
+    .hero-title {
+      line-height: 0.98;
+    }
+    @media (min-width: 768px) {
+      .hero-title { font-size: 72px; }
+    }
+    @media (min-width: 1024px) {
+      .hero-title { font-size: 96px; }
+    }
+
+  </style>
+
+</head>
+
+<body class="index-page">
+
+  <header id="header" class="header d-flex align-items-center sticky-top">
+    <div class="header-container container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+
+      <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0">
+        <!-- Uncomment the line below if you also wish to use an image logo -->
+        <!-- <img src="assets/img/logo.png" alt=""> -->
+        <img src="assets/img/logo.png" alt="">
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="#hero" class="active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <!-- <li><a href="#portfolio">Portfolio</a></li> -->
+          <li><a href="#team">Team</a></li>
+
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+      <a class="btn-getstarted" href="#" onclick="showCalendar(); return false;">Schedule a Demo</a>
+
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section">
+
+      <!-- <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6" data-aos="fade-right" data-aos-delay="100">
+            <div class="hero-content">
+              <h1>Transform Your Digital Presence</h1>
+              <p>We create innovative digital solutions that drive growth and elevate your brand. From web development to digital marketing, we're your partners in digital transformation.</p>
+              <div class="hero-buttons">
+                <a href="#" class="btn btn-primary">Schedule a Demo</a>
+                <a href="#" class="btn btn-outline">Our Work</a>
+              </div>
+              <div class="hero-stats">
+                <div class="stat-item">
+                  <span class="stat-number purecounter" data-purecounter-start="0" data-purecounter-end="150" data-purecounter-duration="1"></span>
+                  <span class="stat-label">Projects Completed</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-number purecounter" data-purecounter-start="0" data-purecounter-end="95" data-purecounter-duration="1"></span>
+                  <span class="stat-label">Client Satisfaction</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-number purecounter" data-purecounter-start="0" data-purecounter-end="24" data-purecounter-duration="1"></span>
+                  <span class="stat-label">Team Members</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6" data-aos="fade-left" data-aos-delay="200">
+            <div class="hero-visual">
+              <div class="hero-image">
+                <img src="assets/img/misc/misc-16.webp" alt="Digital Agency Hero" class="img-fluid">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div> -->
+
+   <div class="hero-shape" aria-hidden="true"></div>
+
+    <!-- grid overlay (central masked grid) -->
+    <div class="absolute inset-0 hero-grid -z-10"></div>
+
+    <!-- MAIN content -->
+    <div class="container mx-auto px-6">
+      <div class="flex flex-col items-center justify-center text-center max-w-5xl mx-auto">
+
+        <!-- Badge placed above the headline (centered) -->
+        <div class="mt-6">
+          <button class="badge">
+            <span class="inline-flex items-center justify-center text-lg">✨</span>
+            <span>Introducing flyhii AI</span>
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 opacity-90" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M9 5l7 7-7 7"/>
+            </svg>
+
+            <!-- animated highlight sweep (keeps badge lively like your Next code) -->
+            <span class="sparkle" aria-hidden="true"></span>
+          </button>
+        </div>
+
+        <!-- Headline -->
+        <h1 class="hero-title font-extrabold tracking-tight text-white mt-12 sm:mt-16">
+          <span class="block text-[36px] sm:text-[48px] md:text-[72px] lg:text-[96px] leading-tight hero-title">
+            AI-Powered
+          </span>
+          <span class="block text-[36px] sm:text-[48px] md:text-[72px] lg:text-[96px] leading-tight hero-title">
+            Enterprise Solutions
+          </span>
+          <span class="block text-[36px] sm:text-[48px] md:text-[72px] lg:text-[96px] leading-tight hero-title">
+            for Modern Business
+          </span>
+        </h1>
+
+        <!-- Subtext -->
+        <p class="mt-8 text-base md:text-lg text-gray-300 max-w-3xl">
+          Transform your business with intelligent automation, full-stack development, and enterprise-grade AI applications that drive growth and innovation.
+        </p>
+
+        <!-- CTA pill with inner orange 'Schedule a Demo' button -->
+        <div class="mt-12">
+          <div class="cta-pill">
+            <div class="text-sm md:text-base font-medium text-white/90">
+              ✨ Start building your dream product now!
+            </div>
+
+            <!-- inner action button -->
+            <!-- <a href="#"
+               class="cta-action ml-4">
+              <span>Schedule a Demo</span>
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </a> -->
+          </div>
+        </div>
+
+      </div>
+    </div>
+  
+
+      <div class="hero-bg-elements">
+        <div class="bg-shape shape-1"></div>
+        <div class="bg-shape shape-2"></div>
+        <div class="bg-particles"></div>
+      </div>
+
+    </section><!-- /Hero Section -->
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-5 align-items-center">
+
+          <div class="col-lg-5" data-aos="fade-right" data-aos-delay="200">
+            <div class="content">
+              <h6 class="subtitle">Discover Our Story</h6>
+              <h2>Redefining Possibilities with AI & Innovation</h2>
+              <p>
+At Flyhii Solutions Private Limited, we believe in turning imagination into innovation. With expertise in AI research, enterprise applications, and full-stack development, we craft intelligent solutions that empower businesses to grow, adapt, and succeed in a rapidly changing world.    
+          </p>
+
+              <ul class="features-list">
+                <li><i class="bi bi-check-circle-fill"></i><span>Driving transformation with AI-powered automation and digital ecosystems</span></li>
+                <li><i class="bi bi-check-circle-fill"></i><span>Delivering secure, scalable, and future-ready products across industries.</span></li>
+                <li><i class="bi bi-check-circle-fill"></i><span>Partnering with enterprises to unlock efficiency, productivity, and growth.</span></li>
+              </ul>
+
+              <a href="#" class="btn btn-primary">Discover More</a>
+            </div>
+          </div>
+
+          <div class="col-lg-7" data-aos="fade-left" data-aos-delay="300">
+            <div class="image-composition">
+              <div class="image-main">
+                <img src="assets/img/about/about-9.webp" alt="Modern office with a team working" class="img-fluid" loading="lazy">
+              </div>
+              <div class="image-secondary">
+                <img src="assets/img/about/about-square-8.webp" alt="Collaborative discussion" class="img-fluid" loading="lazy">
+              </div>
+              <div class="stats-card">
+                <div class="stats-item">
+                  <h3>3+</h3>
+                  <p>Years of Expertise</p>
+                </div>
+                <div class="stats-item">
+                  <h3>15+</h3>
+                  <p>Happy Clients</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section><!-- /About Section -->
+
+    <!-- Services Section -->
+    <section id="services" class="services section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Services</h2>
+        <p>From AI development to enterprise services, we provide end-to-end solutions that transform businesses and accelerate digital innovation across industries.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-4">
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="bi bi-code-slash"></i>
+              </div>
+              <h4><a href="./services/ai-development/ai-product-development.html">AI Development</a></h4>
+              <p>AI-powered product design, research-driven innovation, and AI Agent ecosystems for multiple industries.</p>
+              <div class="service-badge">Most Popular</div>
+              <a href="./services/ai-development/ai-product-development.html" class="service-link">
+                <span>Learn More</span>
+                <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="bi bi-layout-text-window-reverse"></i>
+              </div>
+              <h4><a href="./services/product-development.html">Product Development</a></h4>
+              <p>End-to-end application engineering with full-stack development across AI, Python, Java, and MERN stacks.</p>
+              <a href="./services/product-development.html" class="service-link">
+                <span>Learn More</span>
+                <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="bi bi-code-slash"></i>
+              </div>
+              <h4><a href="./services/enterprise-solutions.html">Enterprise Services</a></h4>
+              <p>Comprehensive maintenance, monitoring, and migration services for enterprise applications and systems.</p>
+              <a href="./services/enterprise-solutions.html" class="service-link">
+                <span>Learn More</span>
+                <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="500">
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="bi bi-cloud"></i>
+              </div>
+              <h4><a href="./services/cloud-devops/cloud-devops.html">Cloud Services</a></h4>
+              <p>Advanced cloud solutions with AI-powered analytics, automation, and unified monitoring across platforms</p>
+              <a href="./services/cloud-devops/cloud-devops.html" class="service-link">
+                <span>Learn More</span>
+                <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="bi bi-megaphone"></i>
+              </div>
+              <h4><a href="./services/ai-automation-rpa.html">AI Automation</a></h4>
+              <p>Customized AI applications for business automation including receipts, invoices, renewals, and workflows.</p>
+              <a href="./services/ai-automation-rpa.html" class="service-link">
+                <span>Learn More</span>
+                <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="bi bi-search"></i>
+              </div>
+              <h4><a href="./services/reserach-innovation/research-innovation.html">Research & Innovation</a></h4>
+              <p>AI-driven research and development services to foster innovation and enhance product offerings.</p>
+              <a href="./services/reserach-innovation/research-innovation.html" class="service-link">
+                <span>Learn More</span>
+                <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="row mt-5">
+          <div class="col-12 text-center" data-aos="fade-up" data-aos-delay="400">
+            <div class="services-cta">
+              <h3>Ready to Transform Your Digital Presence?</h3>
+              <p>Let's discuss your project and create something amazing together</p>
+              <a href="https://calendar.app.google/nwGYM2sgqEvXVFrSA" class="btn btn-primary">Schedule a Demo Today</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Services Section -->
+
+
+<!-- products and clients -->
+
+<section id="products" class="products-section">
+  <div class="container section-title" data-aos="fade-up">
+    <h2>Our Products and Clients</h2>
+  </div>
+
+  <div class="container" data-aos="fade-up" data-aos-delay="100">
+    <div class="products-grid">
+
+      <!-- EdTech -->
+      <div class="product-card">
+        <img src="assets/img/colab-companies/vijetha.png" alt="Vijetha Learning">
+        <div class="tag">EdTech</div>
+        <h3>Vijetha Learning</h3>
+        <p>An advanced e-learning platform with integrated online examination features. Designed for schools, colleges, and training institutes.</p>
+      </div>
+
+      <!-- Business -->
+      <div class="product-card">
+        <img src="assets/img/colab-companies/astoidea.png" alt="AstroideaSoftway">
+        <div class="tag">Business</div>
+        <h3>AstroideaSoftway</h3>
+        <p>A professional consultancy company website, built to showcase services, attract clients, and drive business growth.</p>
+      </div>
+
+      <!-- Creative -->
+      <div class="product-card">
+        <img src="assets/img/colab-companies/kiran-photography.png" alt="Kiran Wesley Photography">
+        <div class="tag">Creative</div>
+        <h3>Kiran Wesley Photography</h3>
+        <p>A modern and elegant photography company website that highlights portfolios, services, and booking features.</p>
+      </div>
+
+      <!-- Travel / Utility -->
+      <div class="product-card">
+        <img src="assets/img/colab-companies/srinivas-car-removebg-preview.png" alt="Srinivas Car Travels">
+        <div class="tag">Travel</div>
+        <h3>Srinivas Car Travels</h3>
+        <p>A complete car booking and travel management application for seamless ride scheduling, payments, and trip management.</p>
+      </div>
+
+      <!-- Job Platform -->
+      <div class="product-card">
+        <img src="assets/img/colab-companies/aploye.png" alt="Aploye">
+        <div class="tag">Business</div>
+        <h4>Aploye</h4>
+        <p>A job application platform similar to Naukri, enabling candidates to apply for jobs and employers to find the right talent.</p>
+      </div>
+
+      <!-- Freelancing Platform -->
+      <div class="product-card">
+        <img src="assets/img/colab-companies/Colabo.png" alt="Colabo">
+        <div class="tag">Creative</div>
+        <h4>Colabo</h4>
+        <p>A freelancing platform exclusively for photographers, connecting professionals with clients for creative projects.</p>
+      </div>
+
+      <!-- EdTech -->
+      <div class="product-card">
+        <img src="assets/img/colab-companies/gethub.png" alt="GetHub">
+        <div class="tag">EdTech</div>
+        <h4>GetHub</h4>
+        <p>An e-learning and online examination platform, crafted to deliver seamless knowledge sharing and testing experiences.</p>
+      </div>
+
+      <!-- Business Automation -->
+      <div class="product-card">
+        <img src="assets/img/colab-companies/ats circle.png" alt="ATS Circle">
+        <div class="tag">Automation</div>
+        <h4>ATS Circle</h4>
+        <p>A complete automation application for recruiters and companies — manage recruitment, business processes, and sales in one place.</p>
+      </div>
+
+      <!-- Marketing / Communication -->
+      <div class="product-card">
+        <img src="assets/img/colab-companies/customerconnect.png" alt="Customer Connect">
+        <div class="tag">Business</div>
+        <h4>Customer Connect</h4>
+        <p>Engage and connect with your customers anytime. Customer Connect offers powerful campaign tools for WhatsApp and Email, trusted by businesses to drive communication, conversions, and loyalty.</p>
+      </div>
+
+      <!-- Entertainment / Creative -->
+      <div class="product-card">
+        <img src="assets/img/colab-companies/yhii.jpg" alt="Playhii">
+        <div class="tag">Creative</div>
+        <h4>Playhii</h4>
+        <p>Experience movies and shows together, wherever you are. With live chat, video, and audio integration, Playhii makes watching content with friends feel like you’re in the same room.</p>
+      </div>
+
+      <!-- Influencer Marketing -->
+      <div class="product-card">
+        <img src="assets/img/colab-companies/spradb.png" alt="SpradB">
+        <div class="tag">Business</div>
+        <h4>SpradB</h4>
+        <p>A freelancing platform connecting influencers and brand owners. Brands can promote their products with area-specific influencers, driving effective and localized marketing campaigns.</p>
+      </div>
+
+      <!-- Cloud Automation -->
+      <div class="product-card">
+        <img src="assets/img/colab-companies/cloudselectai.png" alt="CloudSelect.AI">
+        <div class="tag">AI</div>
+        <h4>CloudSelect.AI</h4>
+        <p>A smart platform that helps businesses select cloud services from the frontend, while automatically provisioning services and setting up environments on AWS in the backend.</p>
+      </div>
+
+      <!-- Productivity / Monitoring -->
+      <div class="product-card">
+        <img src="assets/img/colab-companies/dask.png" alt="DaskTraker.ai">
+        <div class="tag">Automation</div>
+        <h4>DaskTraker.ai</h4>
+        <p>An employee productivity monitoring tool. Track how much time employees spend on applications during work hours with insightful reports.</p>
+      </div>
+
+      <!-- Utility -->
+      <div class="product-card">
+        <img src="assets/img/colab-companies/pgconnect.jpg" alt="Pgconnect">
+        <div class="tag">Utility</div>
+        <h4>Pgconnect</h4>
+        <p>A management application for PG hostels, making it easy for hostel owners to manage payments, bills, and hosteler details in one platform.</p>
+      </div>
+
+      <!-- Developer AI -->
+      <div class="product-card">
+        <img src="assets/img/colab-companies/agent ai.png" alt="AgentAI Dev">
+        <div class="tag">AI</div>
+        <h4>AgentAI Dev</h4>
+        <p>A developer co-pilot for coding, debugging, and repository analysis — accelerating the software development lifecycle.</p>
+      </div>
+
+      <!-- Learning AI -->
+      <div class="product-card">
+        <img src="assets/img/colab-companies/agentaidev2.png" alt="AgentAI Learn">
+        <div class="tag">EdTech</div>
+        <h4>AgentAI Learn</h4>
+        <p>An AI tutor designed for students and self-learners, providing personalized guidance, study support, and doubt-solving.</p>
+      </div>
+
+      <!-- Lifestyle AI -->
+      <div class="product-card">
+        <img src="assets/img/colab-companies/life.png" alt="AgentAI Life">
+        <div class="tag">AI</div>
+        <h4>AgentAI Life</h4>
+        <p>A lifestyle and productivity assistant to help individuals manage daily tasks, reminders, and personal goals more efficiently.</p>
+      </div>
+
+      <!-- Finance / AI -->
+      <div class="product-card">
+        <img src="assets/img/colab-companies/stocks.png" alt="AgentAI Stocks">
+        <div class="tag">AI</div>
+        <h4>AgentAI Stocks</h4>
+        <p>An AI-powered stock market analyst that helps investors with insights, predictions, and smarter investment strategies.</p>
+      </div>
+
+      <!-- E-commerce AI -->
+      <div class="product-card">
+        <img src="assets/img/colab-companies/commerce.png" alt="AgentAI Commerce">
+        <div class="tag">AI</div>
+        <h4>AgentAI Commerce</h4>
+        <p>A smart shopping assistant that simplifies online buying decisions, helping users find the best deals and recommendations.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+    <!-- Why Us Section -->
+    <section id="why-us" class="why-us section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Why Us</h2>
+        <p>Why leading brands choose Flyhii Solutions for AI, cloud, and enterprise innovation.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row g-4">
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="feature-card">
+              <div class="icon-wrapper">
+                <i class="bi bi-cpu"></i>
+              </div>
+              <h4>AI-Driven Excellence</h4>
+              <p>We deliver intelligent, secure, and scalable solutions powered by advanced AI and full-stack expertise. Our platforms optimize operations and drive digital transformation for modern enterprises.</p>
+              <div class="feature-stats">
+                <span class="stat-number">3+</span>
+                <span class="stat-label">Years of AI Innovation</span>
+              </div>
+            </div>
+          </div><!-- End Feature Card -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="feature-card">
+              <div class="icon-wrapper">
+                <i class="bi bi-bar-chart-line"></i>
+              </div>
+              <h4>Proven Results</h4>
+              <p>15+ products delivered, 10+ industries served, and measurable impact for clients in education, consultancy, travel, e-commerce, recruitment, and entertainment.</p>
+              <div class="feature-stats">
+                <span class="stat-number">15+</span>
+                <span class="stat-label">Products Delivered</span>
+              </div>
+            </div>
+          </div><!-- End Feature Card -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
+            <div class="feature-card">
+              <div class="icon-wrapper">
+                <i class="bi bi-people"></i>
+              </div>
+              <h4>Expert Team</h4>
+              <p>Our team combines deep expertise in AI, cloud, and enterprise solutions with a customer-first approach, ensuring secure, scalable, and future-ready results for every project.</p>
+              <div class="feature-stats">
+                <span class="stat-number">10+</span>
+                <span class="stat-label">Industries Served</span>
+              </div>
+            </div>
+          </div><!-- End Feature Card -->
+
+        </div>
+
+        <div class="row mt-5">
+          <div class="col-lg-6" data-aos="fade-right" data-aos-delay="200">
+            <div class="feature-showcase">
+              <img src="assets/img/illustration/illustration-14.webp" alt="Creative Process" class="img-fluid">
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-left" data-aos-delay="300">
+            <div class="feature-content">
+              <h3>Why Leading Brands Choose Us</h3>
+              <p class="lead">Flyhii Solutions delivers strategic, AI-powered innovation, measurable results, and dedicated support for every client.</p>
+
+              <div class="feature-list">
+                <div class="feature-item">
+                  <div class="feature-icon">
+                    <i class="bi bi-check-circle-fill"></i>
+                  </div>
+                  <div class="feature-text">
+                    <h5>Strategic AI Solutions</h5>
+                    <p>We design and implement intelligent platforms that streamline operations, boost productivity, and drive business growth.</p>
+                  </div>
+                </div>
+
+                <div class="feature-item">
+                  <div class="feature-icon">
+                    <i class="bi bi-check-circle-fill"></i>
+                  </div>
+                  <div class="feature-text">
+                    <h5>Data-Driven Innovation</h5>
+                    <p>Our research-driven approach ensures every solution is backed by advanced analytics, automation, and measurable impact.</p>
+                  </div>
+                </div>
+
+                <div class="feature-item">
+                  <div class="feature-icon">
+                    <i class="bi bi-check-circle-fill"></i>
+                  </div>
+                  <div class="feature-text">
+                    <h5>Dedicated Support</h5>
+                    <p>Our expert team provides ongoing guidance, maintenance, and rapid response to keep your business secure and future-ready.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="cta-wrapper">
+                <a href="#" class="btn btn-primary">Start Your Project</a>
+                <a href="#" class="btn btn-outline">View Portfolio</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Why Us Section -->
+
+ 
+    <!-- Team Section -->
+    <section id="team" class="team section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Team</h2>
+        <p>Meet the passionate innovators, engineers, and creators driving Flyhii Solutions Pvt Ltd. to forward in AI, cloud, and enterprise technology.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row g-4">
+
+          <div class="col-lg-6">
+            <div class="team-intro" data-aos="fade-right" data-aos-delay="150">
+              <div class="intro-content">
+                <h3>Meet Our Exceptional Team</h3>
+                <p>Flyhii Solutions brings together 30+ talented professionals across 10 departments and 3+ countries, united by a shared vision to deliver intelligent, secure, and scalable solutions for our clients. Our team thrives on collaboration, innovation, and a commitment to excellence in every project.</p>
+                <div class="stats-row">
+                  <div class="stat-item">
+                    <span class="stat-number">30+</span>
+                    <span class="stat-label">Team Members</span>
+                  </div>
+                  <div class="stat-item">
+                    <span class="stat-number">10</span>
+                    <span class="stat-label">Departments</span>
+                  </div>
+                  <div class="stat-item">
+                    <span class="stat-number">3+</span>
+                    <span class="stat-label">Countries</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="team-grid" data-aos="fade-left" data-aos-delay="200">
+              <div class="member-hexagon" data-aos="zoom-in" data-aos-delay="300">
+                <div class="hexagon-inner">
+                  <img src="assets/img/person/mohan.png" alt="Team member">
+                  <div class="member-overlay">
+                    <h5>Mohan Ganta</h5>
+                    <span>CEO & Founder</span>
+                    <div class="social-icons">
+                      <!-- <a href="https://www.linkedin.com/in/neharika-vatadi-62678a215/"><i class="bi bi-linkedin"></i></a> -->
+                    </div>
+                  </div>
+                </div>
+              </div>
+               
+              <div class="member-hexagon" data-aos="zoom-in" data-aos-delay="250">
+                <div class="hexagon-inner">
+                  <img src="assets/img/person/vamsi.png" alt="Team member">
+                  <div class="member-overlay">
+                    <h5>Dr. Vamsi Krishna Raja</h5>
+                    <span>Director of Research & Innovation</span>
+                    <div class="social-icons">
+                      <!-- <a href="https://www.linkedin.com/in/dr-vamsi-krishna-raja-927491b3/"><i class="bi bi-linkedin"></i></a> -->
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="member-hexagon" data-aos="zoom-in" data-aos-delay="300">
+                <div class="hexagon-inner">
+                  <img src="assets/img/person/Niha.jpg" alt="Team member">
+                  <div class="member-overlay">
+                    <h5>Neharika Vatadi</h5>
+                    <span>Operations Lead</span>
+                    <div class="social-icons">
+                      <!-- <a href="https://www.linkedin.com/in/neharika-vatadi-62678a215/"><i class="bi bi-linkedin"></i></a> -->
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="member-hexagon" data-aos="zoom-in" data-aos-delay="350">
+                <div class="hexagon-inner">
+                  <img src="assets/img/person/varun.png" alt="Team member">
+                  <div class="member-overlay">
+                    <h5>Varun Sunkara</h5>
+                    <span>Tech Lead</span>
+                    <div class="social-icons">
+                      <!-- <a href="https://www.linkedin.com/in/varun-sunkara-2808072002vc/"><i class="bi bi-instagram"></i></a> -->
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="member-hexagon" data-aos="zoom-in" data-aos-delay="400">
+                <div class="hexagon-inner">
+                  <img src="assets/img/person/yassu.png" alt="Team member" style="background-color: antiquewhite;">
+                  <div class="member-overlay">
+                    <h5>Yaswanth Bonthu</h5>
+                    <span> Cloud & Infra Lead</span>
+                    <div class="social-icons">
+                      <!-- <a href="https://www.linkedin.com/in/yassu789/"><i class="bi bi-linkedin"></i></a> -->
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <br> <br>
+
+        <div class="row mt-4">
+          <div class="col-lg-8 offset-lg-2">
+            <div class="join-team-cta" data-aos="fade-up" data-aos-delay="300">
+              <div class="cta-icon">
+                <i class="bi bi-rocket-takeoff"></i>
+              </div>
+              <div class="cta-content">
+                <h4>Ready to Join Our Mission?</h4>
+                <p>Become part of Flyhii Solutions and help us shape the future of AI, cloud, and enterprise innovation. We value creativity, collaboration, and a passion for solving real-world challenges with technology. Join our team to make a meaningful impact and grow your career with us.</p>
+                <div class="cta-actions">
+                  <a href="careers.html" class="btn btn-primary">View Open Roles</a>
+                  <a href="#" class="btn btn-outline">Learn Our Culture</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+ 
+      <div class="container section-title" data-aos="fade-up">
+<section id="colab-companies" class="colab-companies section py-12 bg-gray-50">
+  <div class="container" data-aos="fade-up">
+    <h2 class>Our Trusted Partners</h2>
+    <div class="marquee-wrapper overflow-hidden relative">
+      <div class="marquee flex gap-8 animate-marquee">
+        <img src="assets/img/colab-companies/zoho-Photoroom.png" alt="Brand 11" >
+         <img src="assets/img/colab-companies/aws.png" alt="Brand 12" > 
+         <img src="assets/img/colab-companies/azure-removebg-preview.png" alt="Brand 13" > 
+         <img src="assets/img/colab-companies/wati-removebg-preview.png" alt="Brand 14" > 
+         <img src="assets/img/colab-companies/aisensy.png" alt="Brand 15" >
+          <img src="assets/img/colab-companies/twillo-removebg-preview.png" alt="Brand 16" >
+           <img src="assets/img/colab-companies/infolumi-removebg-preview.png" alt="Brand 17" >
+            <img src="assets/img/colab-companies/brandcarft.png" alt="Brand 18" >
+             <img src="assets/img/colab-companies/triaright.png" alt="Brand 19" >
+
+        <!-- Duplicate logos for seamless scroll -->
+         <img src="assets/img/colab-companies/zoho-Photoroom.png" alt="Brand 11" >
+         <img src="assets/img/colab-companies/aws.png" alt="Brand 12" > 
+         <img src="assets/img/colab-companies/azure-removebg-preview.png" alt="Brand 13" > 
+         <img src="assets/img/colab-companies/wati-removebg-preview.png" alt="Brand 14" > 
+         <img src="assets/img/colab-companies/aisensy.png" alt="Brand 15" >
+          <img src="assets/img/colab-companies/twillo-removebg-preview.png" alt="Brand 16" >
+           <img src="assets/img/colab-companies/infolumi-removebg-preview.png" alt="Brand 17" >
+            <img src="assets/img/colab-companies/brandcarft.png" alt="Brand 18" >
+             <img src="assets/img/colab-companies/triaright.png" alt="Brand 19" >
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+      <!-- Contact Section -->
+    <section id="contact" class="contact section">
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Contact Flyhii Solutions Private Limited</h2>
+        <p>Ready to accelerate your business with AI, cloud, and enterprise solutions? Reach out to our team for a consultation or project inquiry.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row align-items-center">
+          <div class="col-lg-5" data-aos="fade-right" data-aos-delay="200">
+            <div class="contact-form-card">
+              <div class="form-header">
+                <div class="header-icon">
+                  <i class="bi bi-chat-dots-fill"></i>
+                </div>
+                <h3>Let's Start a Conversation</h3>
+                <p>Contact Flyhii Solutions for AI, cloud, and enterprise-grade software solutions. Our team is ready to help you innovate and grow your business.</p>
+              </div>
+
+              <form action="forms/contact.php" method="post" class="php-email-form">
+                <div class="row">
+                  <div class="col-md-6 mb-3">
+                    <input type="text" name="name" class="form-control" placeholder="Your Name" required="">
+                  </div>
+                  <div class="col-md-6 mb-3">
+                    <input type="email" class="form-control" name="email" placeholder="Email Address" required="">
+                  </div>
+                </div>
+
+                <div class="mb-3">
+                  <input type="text" class="form-control" name="subject" placeholder="What's this about?" required="">
+                </div>
+
+                <div class="mb-4">
+                  <textarea class="form-control" name="message" rows="4" placeholder="Tell us more about your project..." required=""></textarea>
+                </div>
+
+                <div class="my-3">
+                  <div class="loading">Loading</div>
+                  <div class="error-message"></div>
+                  <div class="sent-message">Your message has been sent. Thank you!</div>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                  <span>Send Message</span>
+                  <i class="bi bi-send-fill"></i>
+                </button>
+              </form>
+            </div>
+          </div>
+
+          <div class="col-lg-7" data-aos="fade-left" data-aos-delay="200">
+            <div class="contact-info-area">
+              <!-- <div class="info-header">
+                <h3>Ready to Transform Your Business?</h3>
+                <p>Flyhii Solutions specializes in AI research, intelligent product development, and enterprise-grade digital solutions. Connect with us to discuss your project and unlock new possibilities.</p>
+              </div> -->
+
+              <div class="contact-methods">
+                <div class="method-card" data-aos="zoom-in" data-aos-delay="250">
+                  <div class="card-icon">
+                    <i class="bi bi-envelope-at"></i>
+                  </div>
+                  <div class="card-content">
+                    <h5>Email Us</h5>
+                    <p>contact@flyhii.in</p>
+                    <span class="response-time">Response in 2-4 hours</span>
+                  </div>
+                </div>
+
+                <div class="method-card" data-aos="zoom-in" data-aos-delay="300">
+                  <div class="card-icon">
+                    <i class="bi bi-telephone"></i>
+                  </div>
+                  <div class="card-content">
+                    <h5>Call Us</h5>
+                    <p>+91 6309620343</p>
+                    <span class="response-time">Available 9AM - 6PM IST</span>
+                  </div>
+                </div>
+
+                <div class="method-card" data-aos="zoom-in" data-aos-delay="350">
+                  <div class="card-icon">
+                    <i class="bi bi-geo-alt"></i>
+                  </div>
+                  <div class="card-content">
+                    <h5>Visit Our Office</h5>
+                    <p>Plot No: 203, Near Hyd Stories, Siddhi Vinayak Nagar, Madhapur, Hyderabad, Telangana 500081</p>
+                    <span class="response-time">Open Monday - Friday</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="additional-info" data-aos="fade-up" data-aos-delay="400">
+                <div class="info-stats">
+                  <div class="stat-item">
+                    <div class="stat-number">24h</div>
+                    <div class="stat-label">Average Response</div>
+                  </div>
+                  <div class="stat-item">
+                    <div class="stat-number">98%</div>
+                    <div class="stat-label">Client Satisfaction</div>
+                  </div>
+                  <div class="stat-item">
+                    <div class="stat-number">150+</div>
+                    <div class="stat-label">Projects Delivered</div>
+                  </div>
+                </div>
+
+                <div class="social-connect">
+                  <h6>Connect With Us</h6>
+                  <div class="social-links">
+                    <a href="https://www.linkedin.com/company/104833704/" class="social-link"><i class="bi bi-linkedin"></i></a>
+                    <a href= "https://x.com/flyhiipvtltd?t=AL_N67gu2uCOLP6RIHdkoQ&s=09" class="social-link"><i class="bi bi-twitter-x"></i></a>
+                    <a href="https://www.instagram.com/flyhiipvtltd?igsh=aXQ3OHM4cWI2eXky" class="social-link"><i class="bi bi-instagram"></i></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section><!-- /Contact Section -->
+
+
+  </main>
+
+   <footer id="footer" class="footer position-relative dark-background">
+        <div class="container footer-top">
+          <div class="row gy-4">
+            <div class="col-lg-4 col-md-6 footer-about">
+              <a href="index.html" class="logo d-flex align-items-center">
+                  <img src="assets/img/logo.png" alt="Flyhii Solutions Logo"> 
+              </a>
+              <div class="footer-contact pt-3">
+                <p>Flyhii Solutions Private Limited</p>
+                <p>Plot No: 203, Near Hyd Stories, Siddhi Vinayak Nagar,<br>Madhapur, Hyderabad, Telangana 500081, India</p>
+                <p class="mt-3"><strong>Phone:</strong> <span>+91 6309620343</span></p>
+                <p><strong>Email:</strong> <span>contact@flyhii.in</span></p>
+              </div>
+              <div class="social-links d-flex mt-4">
+                <a href="https://twitter.com/flyhii" target="_blank"><i class="bi bi-twitter-x"></i></a>
+                <a href="https://facebook.com/flyhii" target="_blank"><i class="bi bi-facebook"></i></a>
+                <a href="https://instagram.com/flyhii" target="_blank"><i class="bi bi-instagram"></i></a>
+                <a href="https://linkedin.com/company/flyhii" target="_blank"><i class="bi bi-linkedin"></i></a>
+              </div>
+            </div>
+
+            <div class="col-lg-2 col-md-3 footer-links">
+              <!-- <h4>Quick Links</h4>
+              <ul>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#careers">Careers</a></li>
+              </ul> -->
+            </div>
+
+            <div class="col-lg-2 col-md-3 footer-links">
+              <h4>Quick Links</h4>
+              <ul>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#careers">Careers</a></li>
+              </ul>
+            </div>
+
+            <div class="col-lg-2 col-md-3 footer-links">
+              <h4>Our Solutions</h4>
+              <ul>
+                <li><a href="#services">AI Product Development</a></li>
+                <li><a href="#services">Enterprise Solutions</a></li>
+                <li><a href="#services">Cloud & DevOps</a></li>
+                <li><a href="#services">AI Automation & RPA</a></li>
+                <li><a href="#services">Research & Innovation</a></li>
+                <li><a href="#services">Consulting & Training</a></li>
+              </ul>
+            </div>
+
+            <div class="col-lg-2 col-md-3 footer-links">
+              <h4>Resources</h4>
+              <ul>
+                <li><a href="privacy.html">Privacy Policy</a></li>
+                <li><a href="terms.html">Terms & Conditions</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="#support">Support</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="container copyright text-center mt-4">
+          <p>© <span>Copyright</span> <strong class="px-1 sitename">Flyhii Solutions Private Limited</strong> <span>All Rights Reserved</span></p>
+          <div class="credits">
+            Designed & Developed by <a href="https://flyhii.in" target="_blank">Flyhii Solutions Private Limited</a><br>
+            Empowering businesses with AI, cloud, and full-stack innovation.
+          </div>
+        </div>
+
+      </footer><!-- End Footer -->
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>

@@ -84,7 +84,7 @@ export default function ServicePage() {
     </div>
     <div className="title-wrapper">
       <h1 className="fw-bold text-gradient-orange mb-3">Unified Observability & Alerting</h1>
-      <p className="lead text-light opacity-90 mx-auto" style={{ "maxWidth": "800px" }}>
+      <p className="lead text-secondary opacity-90 mx-auto" style={{ "maxWidth": "800px" }}>
         Gain complete visibility into your systems, applications, and infrastructure through Flyhii’s observability solutions.
         We integrate metrics, logs, and traces into a unified view to help you detect and resolve issues before they impact performance.
       </p>
@@ -92,7 +92,7 @@ export default function ServicePage() {
   </div>
 
   
-  <section className="section flyhii-dark-section py-5" id="observability">
+  <section className="section bg-light py-5" id="observability">
 
     <div className="container">
 
@@ -102,7 +102,7 @@ export default function ServicePage() {
           <h4 className="text-gradient-orange mb-3">
             <i className="bi bi-eye-fill feature-icon"></i> Overview
           </h4>
-          <p className="text-light">
+          <p className="text-secondary">
             Our observability solutions unify monitoring, logging, and tracing to give teams actionable insights.
             Flyhii enables organizations to proactively detect anomalies, analyze trends, and resolve issues swiftly across distributed systems.
           </p>
@@ -117,7 +117,7 @@ export default function ServicePage() {
     <h4 className="text-gradient-orange mb-3">
       <i className="bi bi-list-check me-2"></i> Key Offerings
     </h4>
-    <ul className="features-list text-light list-unstyled">
+    <ul className="features-list text-secondary list-unstyled">
       <li><i className="bi bi-graph-up text-gradient-orange me-2"></i> Real-time monitoring dashboards with Grafana and AWS CloudWatch</li>
       <li><i className="bi bi-journal-text text-gradient-orange me-2"></i> Log aggregation and analytics using Loki and ELK Stack</li>
       <li><i className="bi bi-cpu text-gradient-orange me-2"></i> AI-driven anomaly detection and alerting</li>
@@ -138,7 +138,7 @@ export default function ServicePage() {
       <div className="row align-items-center mb-5" data-aos="fade-right" data-aos-delay="150">
         <div className="col-lg-6 mb-4 mb-lg-0">
           <h4 className="text-gradient-orange mb-3"><i className="bi bi-gear-wide-connected"></i> Tools & Technologies</h4>
-          <p className="text-light">
+          <p className="text-secondary">
             We utilize industry-leading observability and monitoring tools including Grafana, Prometheus, Loki, CloudWatch,
             OpenTelemetry, and the ELK Stack to build unified, real-time performance visibility.
           </p>
@@ -152,7 +152,7 @@ export default function ServicePage() {
       <div className="row align-items-center flex-lg-row-reverse mb-5" data-aos="fade-left" data-aos-delay="150">
         <div className="col-lg-6 mb-4 mb-lg-0">
           <h4 className="text-gradient-orange mb-3"><i className="bi bi-briefcase-fill"></i> Use Cases</h4>
-          <ul className="text-light list-unstyled">
+          <ul className="text-secondary list-unstyled">
             <li><i className="bi bi-diagram-3"></i> Unified monitoring for microservices</li>
             <li><i className="bi bi-bell-fill"></i> Proactive alerting for critical applications</li>
             <li><i className="bi bi-file-earmark-text"></i> Centralized logs for compliance and audits</li>
@@ -170,19 +170,19 @@ export default function ServicePage() {
         <div className="row gy-4">
           <div className="col-md-3" data-aos="zoom-in" data-aos-delay="100">
             <i className="bi bi-graph-up-arrow fs-1 text-orange mb-3"></i>
-            <h6 className="text-light fw-semibold">Full-Stack Observability Experts</h6>
+            <h6 className="text-secondary fw-semibold">Full-Stack Observability Experts</h6>
           </div>
           <div className="col-md-3" data-aos="zoom-in" data-aos-delay="150">
             <i className="bi bi-lightning-fill fs-1 text-orange mb-3"></i>
-            <h6 className="text-light fw-semibold">Real-Time Analytics & Alerting</h6>
+            <h6 className="text-secondary fw-semibold">Real-Time Analytics & Alerting</h6>
           </div>
           <div className="col-md-3" data-aos="zoom-in" data-aos-delay="200">
             <i className="bi bi-cash-coin fs-1 text-orange mb-3"></i>
-            <h6 className="text-light fw-semibold">Cost-Efficient & Scalable Setup</h6>
+            <h6 className="text-secondary fw-semibold">Cost-Efficient & Scalable Setup</h6>
           </div>
           <div className="col-md-3" data-aos="zoom-in" data-aos-delay="250">
             <i className="bi bi-headset fs-1 text-orange mb-3"></i>
-            <h6 className="text-light fw-semibold">24/7 Proactive Support</h6>
+            <h6 className="text-secondary fw-semibold">24/7 Proactive Support</h6>
           </div>
         </div>
       </div>
@@ -190,7 +190,7 @@ export default function ServicePage() {
       
       <div className="business-value text-center mt-5" data-aos="fade-up" data-aos-delay="250">
         <h4 className="text-gradient-orange mb-3"><i className="bi bi-rocket-takeoff-fill"></i> Business Value</h4>
-        <p className="text-light opacity-90 mx-auto" style={{ "maxWidth": "700px" }}>
+        <p className="text-secondary opacity-90 mx-auto" style={{ "maxWidth": "700px" }}>
           Stay ahead of outages, ensure application reliability, and deliver superior user experiences 
           with Flyhii’s unified observability and intelligent alerting solutions.
         </p>

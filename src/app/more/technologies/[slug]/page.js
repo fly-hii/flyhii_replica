@@ -176,22 +176,6 @@ export default function TechnologyPage() {
               </div>
             </div>
 
-            {/* Industries Grid */}
-            <div>
-              <span className="text-xs font-extrabold uppercase tracking-wider text-gray-400 block mb-3">Industries</span>
-              <div className="grid grid-cols-2 gap-2">
-                {industries.map(ind => (
-                  <Link 
-                    key={ind.slug} 
-                    href={`/more/industries/${ind.slug}`}
-                    className="text-xs p-2 rounded-xl transition duration-200 bg-white hover:bg-gray-100 text-gray-700 border border-gray-50"
-                  >
-                    {ind.name}
-                  </Link>
-                ))}
-              </div>
-            </div>
-
           </div>
 
         </div>

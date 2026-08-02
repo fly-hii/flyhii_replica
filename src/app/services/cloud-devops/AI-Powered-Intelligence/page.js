@@ -84,14 +84,14 @@ export default function ServicePage() {
     </div>
     <div className="title-wrapper">
       <h1 className="fw-bold text-gradient-orange mb-3">AI-Powered Intelligence & Automation (AWS)</h1>
-      <p className="lead text-light opacity-90 mx-auto" style={{ "maxWidth": "800px" }}>
+      <p className="lead text-secondary opacity-90 mx-auto" style={{ "maxWidth": "800px" }}>
         Unlock the power of Artificial Intelligence and Machine Learning with AWS. Flyhii Solutions helps businesses leverage Amazon Bedrock, SageMaker, and other AI services to automate decision-making, enhance customer experiences, and uncover valuable insights from data.
       </p>
     </div>
   </div>
 
   
-  <section className="section flyhii-dark-section py-5" id="ai-automation">
+  <section className="section bg-light py-5" id="ai-automation">
 
     <div className="container">
 
@@ -101,7 +101,7 @@ export default function ServicePage() {
           <h4 className=" fw-bold text-gradient-orange mb-3">
             Overview
           </h4>
-          <p className="text-light">
+          <p className="text-secondary">
             Flyhii Solutions empowers businesses to harness the potential of AWS AI services like Bedrock and SageMaker. From intelligent automation to data-driven insights, we help enterprises transform operations and deliver next-gen customer experiences through AI-powered solutions.
           </p>
         </div>
@@ -113,7 +113,7 @@ export default function ServicePage() {
 <div className="row align-items-center flex-lg-row-reverse mb-5" data-aos="fade-left" data-aos-delay="150">
   <div className="col-lg-6 mb-4 mb-lg-0">
     <h4 className="fw-bold text-gradient-orange mb-3">Key Offerings</h4>
-    <ul className="features-list text-light">
+    <ul className="features-list text-secondary">
       <li>Generative AI development using Amazon Bedrock and foundation models</li>
       <li>ML model training, tuning, and deployment with Amazon SageMaker</li>
       <li>Intelligent image and video analytics using Amazon Rekognition</li>
@@ -130,10 +130,10 @@ export default function ServicePage() {
       <div className="row align-items-center mb-5" data-aos="fade-right" data-aos-delay="150">
         <div className="col-lg-6 mb-4 mb-lg-0">
           <h4 className=" fw-bold text-gradient-orange mb-3"> Tools & Technologies</h4>
-          <p className="text-light">
+          <p className="text-secondary">
             We leverage a full suite of AWS AI/ML tools to design, train, deploy, and scale your intelligent systems efficiently.
           </p>
-         <div className="text-light opacity-85">
+         <div className="text-secondary opacity-85">
   <strong>Technologies:</strong>
   <ul className="mt-2 mb-0">
     <li>AWS Bedrock</li>
@@ -158,7 +158,7 @@ export default function ServicePage() {
       <div className="row align-items-center flex-lg-row-reverse mb-5" data-aos="fade-left" data-aos-delay="150">
         <div className="col-lg-6 mb-4 mb-lg-0">
           <h4 className="fw-bold text-gradient-orange mb-3"> Use Cases</h4>
-          <ul className="text-light list-unstyled">
+          <ul className="text-secondary list-unstyled">
             <li><i className="bi bi-chat-dots-fill text-orange me-2"></i> AI chatbots for 24/7 customer engagement</li>
             <li><i className="bi bi-file-earmark-text-fill text-orange me-2"></i> Automated document processing and data extraction</li>
             <li><i className="bi bi-bar-chart-fill text-orange me-2"></i> Predictive insights for sales, inventory, and operations</li>
@@ -176,19 +176,19 @@ export default function ServicePage() {
         <div className="row gy-4">
           <div className="col-md-3" data-aos="zoom-in" data-aos-delay="100">
             <i className="bi bi-cpu-fill fs-1 text-orange mb-3"></i>
-            <h6 className="text-light fw-semibold">Expertise in Generative AI & AWS AI Stack</h6>
+            <h6 className="text-secondary fw-semibold">Expertise in Generative AI & AWS AI Stack</h6>
           </div>
           <div className="col-md-3" data-aos="zoom-in" data-aos-delay="150">
             <i className="bi bi-graph-up fs-1 text-orange mb-3"></i>
-            <h6 className="text-light fw-semibold">Proven Automation Success Stories</h6>
+            <h6 className="text-secondary fw-semibold">Proven Automation Success Stories</h6>
           </div>
           <div className="col-md-3" data-aos="zoom-in" data-aos-delay="200">
             <i className="bi bi-diagram-3-fill fs-1 text-orange mb-3"></i>
-            <h6 className="text-light fw-semibold">End-to-End AI Lifecycle Management</h6>
+            <h6 className="text-secondary fw-semibold">End-to-End AI Lifecycle Management</h6>
           </div>
           <div className="col-md-3" data-aos="zoom-in" data-aos-delay="250">
             <i className="bi bi-lightbulb-fill fs-1 text-orange mb-3"></i>
-            <h6 className="text-light fw-semibold">Tailored AI Strategy for Business Needs</h6>
+            <h6 className="text-secondary fw-semibold">Tailored AI Strategy for Business Needs</h6>
           </div>
         </div>
       </div>
@@ -196,7 +196,7 @@ export default function ServicePage() {
       
       <div className="business-value text-center mt-5" data-aos="fade-up" data-aos-delay="250">
         <h4 className="text-gradient-orange mb-3"><i className="bi bi-rocket-takeoff-fill"></i> Business Value</h4>
-        <p className="text-light opacity-90 mx-auto" style={{ "maxWidth": "700px" }}>
+        <p className="text-secondary opacity-90 mx-auto" style={{ "maxWidth": "700px" }}>
           Accelerate innovation, improve operational efficiency, and drive smarter decisions through AI-powered automation designed to scale with your enterprise.
         </p>
 

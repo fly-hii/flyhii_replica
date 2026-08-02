@@ -90,7 +90,7 @@ export default function ServicePage() {
         <div className="container">
           <div className="section-header text-center mb-5">
             <h2 className="text-gradient-orange fw-bold">AI Chatbots & Virtual Assistants</h2>
-            <p className="text-light opacity-85">
+            <p className="text-secondary opacity-85">
               Engage your users 24/7 with intelligent, human-like AI assistants powered by NLP and deep learning.
             </p>
           </div>
@@ -99,7 +99,7 @@ export default function ServicePage() {
           <div className="row align-items-center gy-4 mb-5">
             <div className="col-lg-6" data-aos="fade-right">
               <h4 className="fw-semibold mb-3">Overview</h4>
-              <p className="text-light opacity-85">
+              <p className="text-secondary opacity-85">
                 AI chatbots are no longer just automated responders-they’re full-fledged digital concierges.
                 Our NLP-powered assistants deliver 24/7 customer interaction, capable of understanding tone,
                 intent, and even sentiment.
@@ -117,7 +117,7 @@ export default function ServicePage() {
           <div className="row align-items-center gy-4 mb-5 flex-lg-row-reverse">
             <div className="col-lg-6" data-aos="fade-left">
               <h4 className="fw-semibold mb-3">How It Works</h4>
-              <ul className="list-unstyled text-light opacity-85">
+              <ul className="list-unstyled text-secondary opacity-85">
                 <li><i className="bi bi-check-circle me-2"></i><strong>Natural Language Understanding (NLU):</strong>
                   Processes and comprehends user messages contextually.</li>
                 <li><i className="bi bi-check-circle me-2"></i><strong>Conversational Flow AI:</strong> Maintains smooth,
@@ -141,7 +141,7 @@ export default function ServicePage() {
           <div className="row align-items-center gy-4" data-aos="fade-up">
             <div className="col-lg-6" data-aos="fade-right">
               <h4 className="fw-semibold mb-3">Benefits</h4>
-              <ul className="list-unstyled text-light opacity-85">
+              <ul className="list-unstyled text-secondary opacity-85">
                 <li><i className="bi bi-check-circle me-2"></i>Reduces support costs by up to 60%.</li>
                 <li><i className="bi bi-check-circle me-2"></i>Improves response time and customer satisfaction.</li>
                 <li><i className="bi bi-check-circle me-2"></i>Collects valuable insights about customer queries and

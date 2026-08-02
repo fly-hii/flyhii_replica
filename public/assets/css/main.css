@@ -39,6 +39,11 @@
   --success-color: #10B981;
   --warning-color: #F59E0B;
   --error-color: #EF4444;
+  --flyhii-dark: #0F172A;
+}
+
+.flyhii-dark-section {
+  background-color: var(--flyhii-dark);
 }
 
 /* Nav Menu Colors - The following color variables are used specifically for the navigation menu. They are separate from the global colors to allow for more customization options */

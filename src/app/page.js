@@ -211,6 +211,7 @@ export default function Home() {
   const [talentIndex, setTalentIndex] = useState(0);
   const [fadeState, setFadeState] = useState("cycler-fade-in");
   const [aboutImageIndex, setAboutImageIndex] = useState(0);
+  const [isContactModalOpen, setIsContactModalOpen] = useState(false);
 
   // Products Section State
   const [productFilter, setProductFilter] = useState("All");
@@ -285,11 +286,12 @@ export default function Home() {
     return () => clearInterval(aboutInterval);
   }, []);
 
-  const [fanOutProgress, setFanOutProgress] = useState(0);
   const carouselRef = useRef(null);
 
   useEffect(() => {
-    const handleScroll = () => {
+    let ticking = false;
+
+    const updateCarousel = () => {
       if (!carouselRef.current) return;
       const rect = carouselRef.current.getBoundingClientRect();
       const windowHeight = window.innerHeight;
@@ -317,11 +319,27 @@ export default function Home() {
 
       // Smooth easing out cubic
       const easeProgress = 1 - Math.pow(1 - progress, 3);
-      setFanOutProgress(easeProgress);
+      
+      carouselRef.current.style.setProperty("--fan-out", easeProgress);
+      if (easeProgress < 1) {
+        carouselRef.current.classList.add("fanning-out");
+      } else {
+        carouselRef.current.classList.remove("fanning-out");
+      }
+      
+      ticking = false;
+    };
+
+    const handleScroll = () => {
+      if (!ticking) {
+        window.requestAnimationFrame(updateCarousel);
+        ticking = true;
+      }
     };
 
     window.addEventListener("scroll", handleScroll);
-    handleScroll(); // Call once on mount
+    updateCarousel(); // Call once on mount
+
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
@@ -354,12 +372,14 @@ export default function Home() {
             {/* Left Column: Left-aligned content matching BairesDev hero layout */}
             <div className="w-full max-w-xl lg:max-w-2xl flex flex-col items-start justify-center text-left my-auto">
               {/* Premium Capsule Badge with Static Border */}
-              <div className="flyhii-hero-badge-wrap">
-                <div className="flyhii-hero-badge">
-                  <span className="ai-pill">AI</span>
-                  <i className="bi bi-sparkles sparkle-icon" style={{ color: "#FE7A27" }}></i>
-                  <span className="badge-text-gradient">Introducing Flyhii AI</span>
-                </div>
+              <div className="flyhii-hero-badge-wrap cursor-pointer hover:scale-105 transition-transform duration-300">
+                <Link href="/ai">
+                  <div className="flyhii-hero-badge">
+                    <span className="ai-pill">AI</span>
+                    <i className="bi bi-sparkles sparkle-icon" style={{ color: "#FE7A27" }}></i>
+                    <span className="badge-text-gradient">Introducing Flyhii AI</span>
+                  </div>
+                </Link>
               </div>
 
               {/* Headline */}
@@ -383,7 +403,11 @@ export default function Home() {
                 </a>
 
                 {/* Secondary Capsule */}
-                <div className="cta-dream-capsule" style={{ whiteSpace: "nowrap", flexShrink: 0, marginBottom: 0 }}>
+                <div 
+                  className="cta-dream-capsule cursor-pointer hover:opacity-80 transition-opacity" 
+                  style={{ whiteSpace: "nowrap", flexShrink: 0, marginBottom: 0 }}
+                  onClick={() => setIsContactModalOpen(true)}
+                >
                   <span className="sparkle-emoji" style={{ marginRight: "6px" }}>✨</span>
                   <span className="dream-text">Start building your dream product now!</span>
                 </div>
@@ -565,80 +589,81 @@ export default function Home() {
           </div>
 
           <style>{`
-            .team-flip-card {
-              background-color: transparent;
+            .team-card {
+              background-color: #f1f1f1;
               width: 100%;
               aspect-ratio: 3 / 4;
-              perspective: 1000px;
-            }
-            .team-flip-inner {
-              position: relative;
-              width: 100%;
-              height: 100%;
-              text-align: left;
-              transition: transform 0.6s cubic-bezier(0.4, 0.2, 0.2, 1);
-              transform-style: preserve-3d;
-              border-radius: 48px;
-              box-shadow: 0 10px 30px rgba(0,0,0,0.05);
-            }
-            .team-flip-card:hover .team-flip-inner {
-              transform: rotateY(180deg);
-            }
-            .team-flip-front, .team-flip-back {
-              position: absolute;
-              width: 100%;
-              height: 100%;
-              backface-visibility: hidden;
               border-radius: 48px;
               overflow: hidden;
+              position: relative;
+              box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+              display: flex;
+              flex-direction: column;
+              justify-content: flex-end;
+              transition: box-shadow 0.3s ease;
             }
-            .team-flip-front {
-              background-color: #f1f1f1;
+            .team-card:hover {
+              box-shadow: 0 15px 40px rgba(0,0,0,0.15);
             }
-            .team-flip-front img {
+            .team-card-image-wrapper {
+              position: absolute;
+              top: 0;
+              left: 0;
+              width: 100%;
+              height: 100%;
+              z-index: 1;
+              overflow: hidden;
+            }
+            .team-card-image-container {
+              width: 100%;
+              height: 100%;
+              transition: transform 0.4s ease, filter 0.4s ease;
+              filter: grayscale(100%);
+            }
+            .team-card:hover .team-card-image-container {
+              transform: scale(1.08);
+              filter: grayscale(0%);
+            }
+            .team-card img {
               width: 100%;
               height: 100%;
               object-fit: cover;
-              filter: grayscale(100%);
-              transition: filter 0.3s ease, transform 0.3s ease;
             }
-            
-            /* When ANY card is hovered, make ALL images colored */
-            .team-grid:has(.team-flip-card:hover) .team-flip-front img {
-              filter: grayscale(0%);
+            .team-card-content {
+              position: relative;
+              z-index: 2;
+              background: linear-gradient(to top, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0) 100%);
+              padding: 40px 20px 25px;
+              text-align: center;
+              color: white;
+              opacity: 0;
+              transform: translateY(15px);
+              transition: all 0.4s ease;
             }
-            
-            /* Keep the hovered card's image grayscale while it flips */
-            .team-grid:has(.team-flip-card:hover) .team-flip-card:hover .team-flip-front img {
-              filter: grayscale(100%);
+            .team-card:hover .team-card-content {
+              opacity: 1;
+              transform: translateY(0);
             }
-            
-            .team-flip-back {
-              background-color: #E6E6E6;
-              transform: rotateY(180deg);
-              padding: 40px 28px;
-              display: flex;
-              flex-direction: column;
-              justify-content: space-between;
-            }
-            .team-flip-back .name {
+            .team-card-content .name {
               font-family: var(--font-quicksand), sans-serif;
-              font-size: 1.6rem;
+              font-size: 1.25rem;
               font-weight: 700;
-              color: #111;
-              margin: 0;
-              line-height: 1.3;
+              margin: 0 0 4px 0;
+              line-height: 1.2;
+              text-shadow: 0 2px 6px rgba(0,0,0,0.8);
+              color: white;
             }
-            .team-flip-back .role {
+            .team-card-content .role {
               font-family: var(--font-quicksand), sans-serif;
               font-size: 0.95rem;
-              font-weight: 500;
-              color: #333;
+              font-weight: 600;
+              color: #ffffff;
               margin: 0;
               line-height: 1.4;
+              text-shadow: 0 2px 6px rgba(0,0,0,0.8);
             }
           `}</style>
-          <div className="row justify-content-center g-3 team-grid">
+          <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "24px", marginTop: "30px" }}>
             {[
               { name: "Dr. Vamsi Krishna Raja", role: "Director of Research & Innovation", img: "/assets/img/team/vamsi-new-tall.png", imgStyle: { objectPosition: "center bottom", transform: "scale(1.26)" } },
               { name: "Mohan Ganta", role: "CEO & Founder", img: "/assets/img/team/mohan.png", imgStyle: { objectPosition: "center bottom", transform: "scale(1.26)" } },
@@ -661,20 +686,20 @@ export default function Home() {
               return (
                 <div
                   key={idx}
-                  className="col-lg-3 col-md-4 col-sm-6"
+                  style={{ width: "285px", maxWidth: "45vw" }}
                   data-aos={animation}
                   data-aos-duration="1200"
                   data-aos-delay={delay}
                 >
-                  <div className="team-flip-card">
-                    <div className="team-flip-inner">
-                      <div className="team-flip-front">
+                  <div className="team-card">
+                    <div className="team-card-image-wrapper">
+                      <div className="team-card-image-container">
                         <img src={member.img} alt={member.name} style={member.imgStyle || {}} />
                       </div>
-                      <div className="team-flip-back">
-                        <h3 className="name">{member.name}</h3>
-                        <h4 className="role">{member.role}</h4>
-                      </div>
+                    </div>
+                    <div className="team-card-content">
+                      <h3 className="name">{member.name}</h3>
+                      <h4 className="role">{member.role}</h4>
                     </div>
                   </div>
                 </div>
@@ -936,9 +961,8 @@ export default function Home() {
 
         <div className="container" data-aos="fade-up" data-aos-delay="100">
           <div
-            className={`why-us-carousel-container ${fanOutProgress < 1 ? "fanning-out" : ""}`}
+            className="why-us-carousel-container"
             ref={carouselRef}
-            style={{ "--fan-out": fanOutProgress }}
           >
             {WHY_US_DATA.map((card, index) => {
               // Determine state based on index and activeWhyUsCard
@@ -1051,9 +1075,13 @@ export default function Home() {
                 </div>
 
                 <div className="cta-wrapper d-flex justify-content-center gap-3 mt-4">
-                  <Link href="/#contact" className="btn btn-primary" style={{ borderRadius: "50px", padding: "10px 28px" }}>
+                  <button 
+                    onClick={() => setIsContactModalOpen(true)}
+                    className="btn btn-primary" 
+                    style={{ borderRadius: "50px", padding: "10px 28px" }}
+                  >
                     Start Your Project
-                  </Link>
+                  </button>
                   <Link href="/#products" className="btn btn-outline" style={{ borderRadius: "50px", padding: "10px 28px" }}>
                     View Portfolio
                   </Link>
@@ -1097,131 +1125,32 @@ export default function Home() {
       </section>
 
       {/* Contact Section */}
-      <section id="contact" style={{ background: "#FFFFFF", padding: "80px 0 100px" }}>
-
-        {/* Section Header */}
-        <div className="container" style={{ textAlign: "center", marginBottom: "60px" }}>
-          <div style={{ display: "inline-flex", alignItems: "center", gap: "8px", background: "rgba(254,122,39,0.08)", border: "1px solid rgba(254,122,39,0.2)", borderRadius: "9999px", padding: "6px 18px", marginBottom: "20px" }}>
-            <span style={{ width: "8px", height: "8px", borderRadius: "50%", background: "#FE7A27", display: "inline-block" }}></span>
-            <span style={{ fontSize: "12px", fontWeight: 700, color: "#FE7A27", textTransform: "uppercase", letterSpacing: "0.08em" }}>Get In Touch With Flyhii</span>
-          </div>
-          <h2 style={{ fontFamily: "var(--font-poppins)", fontSize: "clamp(2rem, 4vw, 2.75rem)", fontWeight: 800, color: "#0F172A", lineHeight: 1.2, marginBottom: "16px" }}>
-            Let's Build Something{" "}
-            <span style={{ background: "linear-gradient(135deg, #FE7A27 0%, #FF9854 100%)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent", backgroundClip: "text" }}>
-              Extraordinary
-            </span>
-          </h2>
-          <p style={{ color: "#64748B", fontSize: "1.05rem", maxWidth: "560px", margin: "0 auto", lineHeight: 1.7 }}>
-            Have a project in mind? Our engineering leads are ready for a consultation on AI, cloud &amp; enterprise solutions.
-          </p>
+      <section id="contact" style={{ background: "linear-gradient(to bottom, #FFFFFF 0%, #FFF4ED 30%, #FFF4ED 70%, #FFFFFF 100%)", padding: "100px 0 100px" }}>
+        <div className="container unified-section-header" data-aos="fade-up">
+          <h2 className="unified-section-title">Get In Touch</h2>
+          <p className="unified-section-tagline">Ready to elevate your business? Let's build something extraordinary together.</p>
         </div>
 
-        {/* Two-Column Grid */}
-        <div className="container">
-          <div className="row gy-4 align-items-start">
-
-            {/* LEFT — Contact Form */}
-            <div className="col-lg-6" data-aos="fade-right" data-aos-delay="100">
-              <ContactForm />
-            </div>
-
-            {/* RIGHT — Info Cards + Stats */}
-            <div className="col-lg-6" data-aos="fade-left" data-aos-delay="200">
-              <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
-
-                {/* Email */}
-                <div className="contact-method-card-modern">
-                  <div className="contact-method-icon-box icon-box-orange">
-                    <i className="bi bi-envelope-at-fill"></i>
-                  </div>
-                  <div>
-                    <p style={{ fontSize: "11px", fontWeight: 700, color: "#94A3B8", textTransform: "uppercase", letterSpacing: "0.06em", marginBottom: "2px" }}>Email Us</p>
-                    <h5 style={{ fontWeight: 700, color: "#0F172A", fontSize: "1rem", marginBottom: "4px" }}>contact@flyhii.in</h5>
-                    <span className="contact-method-badge badge-orange">⚡ Response in 2-4 hours</span>
-                  </div>
-                </div>
-
-                {/* Phone */}
-                <div className="contact-method-card-modern">
-                  <div className="contact-method-icon-box icon-box-blue">
-                    <i className="bi bi-telephone-fill"></i>
-                  </div>
-                  <div>
-                    <p style={{ fontSize: "11px", fontWeight: 700, color: "#94A3B8", textTransform: "uppercase", letterSpacing: "0.06em", marginBottom: "2px" }}>Call Us</p>
-                    <h5 style={{ fontWeight: 700, color: "#0F172A", fontSize: "1rem", marginBottom: "4px" }}>+91 6309620343</h5>
-                    <span className="contact-method-badge badge-blue">🕘 Mon–Fri, 9AM–6PM IST</span>
-                  </div>
-                </div>
-
-                {/* Office */}
-                <div className="contact-method-card-modern">
-                  <div className="contact-method-icon-box icon-box-emerald">
-                    <i className="bi bi-geo-alt-fill"></i>
-                  </div>
-                  <div style={{ flex: 1 }}>
-                    <p style={{ fontSize: "11px", fontWeight: 700, color: "#94A3B8", textTransform: "uppercase", letterSpacing: "0.06em", marginBottom: "2px" }}>Visit Us</p>
-                    <h5 style={{ fontWeight: 700, color: "#0F172A", fontSize: "1rem", marginBottom: "4px" }}>Madhapur, Hyderabad</h5>
-                    <p style={{ fontSize: "13px", color: "#64748B", marginBottom: "8px", lineHeight: 1.5 }}>
-                      Plot 203, Near Hyd Stories, Siddhi Vinayak Nagar, Telangana 500081
-                    </p>
-                    <a
-                      href="https://maps.google.com/?q=Flyhii+Solutions+Madhapur+Hyderabad"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="contact-method-badge badge-emerald"
-                      style={{ textDecoration: "none", display: "inline-flex", alignItems: "center", gap: "4px" }}
-                    >
-                      Get Directions <i className="bi bi-arrow-right" style={{ fontSize: "10px" }}></i>
-                    </a>
-                  </div>
-                </div>
-
-                {/* Stats + Social Row */}
-                <div style={{
-                  background: "#FFFFFF",
-                  borderRadius: "20px",
-                  padding: "24px 28px",
-                  display: "flex",
-                  alignItems: "center",
-                  justifyContent: "space-between",
-                  flexWrap: "wrap",
-                  gap: "16px"
-                }}>
-                  {/* Stats */}
-                  <div style={{ display: "flex", alignItems: "center", gap: "24px" }}>
-                    {[["24h", "Avg Response"], ["98%", "Satisfaction"], ["150+", "Projects"]].map(([val, lbl], i) => (
-                      <div key={i} style={{ textAlign: "center" }}>
-                        <div style={{ fontSize: "1.5rem", fontWeight: 800, color: "#FE7A27", lineHeight: 1 }}>{val}</div>
-                        <div style={{ fontSize: "11px", color: "#94A3B8", fontWeight: 500, marginTop: "4px" }}>{lbl}</div>
-                      </div>
-                    ))}
-                  </div>
-                  {/* Social Icons */}
-                  <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
-                    {[
-                      { href: "https://www.linkedin.com/company/104833704/", icon: "bi-linkedin", title: "LinkedIn" },
-                      { href: "https://x.com/flyhiipvtltd?t=AL_N67gu2uCOLP6RIHdkoQ&s=09", icon: "bi-twitter-x", title: "X" },
-                      { href: "https://www.instagram.com/flyhiipvtltd?igsh=aXQ3OHM4cWI2eXky", icon: "bi-instagram", title: "Instagram" },
-                    ].map((s) => (
-                      <a
-                        key={s.title}
-                        href={s.href}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        title={s.title}
-                        className="social-pill-link"
-                      >
-                        <i className={`bi ${s.icon}`}></i>
-                      </a>
-                    ))}
-                  </div>
-                </div>
-
-              </div>
-            </div>
+        <div className="container" data-aos="fade-up">
+          
+          {/* New Full-Width Contact Form */}
+          <div className="mb-12">
+            <ContactForm />
           </div>
+
+
+
         </div>
       </section>
+
+      {/* Contact Modal */}
+      {isContactModalOpen && (
+        <div className="fixed inset-0 z-[9999] flex items-center justify-center bg-black/60 backdrop-blur-sm p-4 overflow-y-auto">
+          <div className="relative w-full max-w-5xl my-8">
+            <ContactForm onClose={() => setIsContactModalOpen(false)} />
+          </div>
+        </div>
+      )}
     </>
   );
 }

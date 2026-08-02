@@ -85,20 +85,20 @@ export default function ServicePage() {
     </div>
     <div className="title-wrapper">
       <h1 className="fw-bold text-gradient-orange mb-3">Infrastructure as Code (IaC)</h1>
-      <p className="lead text-light opacity-90 mx-auto" style={{ "maxWidth": "800px" }}>
+      <p className="lead text-secondary opacity-90 mx-auto" style={{ "maxWidth": "800px" }}>
         Transform your infrastructure provisioning with code-driven automation. Flyhii Solutions ensures consistency, repeatability, and security across environments — from development to production.
       </p>
     </div>
   </div>
 
-  <section className="section flyhii-dark-section py-5" id="infrastructure-code">
+  <section className="section bg-light py-5" id="infrastructure-code">
     <div className="container">
 
       
       <div className="row align-items-center mb-5" data-aos="fade-right">
         <div className="col-lg-6 mb-4 mb-lg-0">
           <h4 className="fw-bold text-gradient-orange mb-3"><i className="bi bi-file-code"></i> Overview</h4>
-          <p className="text-light">
+          <p className="text-secondary">
             We bring automation-first infrastructure with IaC principles — enabling predictable, version-controlled, and secure provisioning of your cloud infrastructure.
           </p>
         </div>
@@ -111,7 +111,7 @@ export default function ServicePage() {
       <div className="row align-items-center flex-lg-row-reverse mb-5" data-aos="fade-left">
         <div className="col-lg-6 mb-4 mb-lg-0">
           <h4 className="fw-bold  text-gradient-orange mb-3"><i className="bi bi-list-check"></i> Key Offerings</h4>
-          <ul className="text-light list-unstyled">
+          <ul className="text-secondary list-unstyled">
             <li><i className="bi bi-code-slash text-orange me-2"></i> IaC deployment using Terraform, AWS CloudFormation, and Ansible</li>
             <li><i className="bi bi-cloud-check text-orange me-2"></i> Multi-environment provisioning (Dev, Staging, Prod)</li>
             <li><i className="bi bi-git text-orange me-2"></i> Version-controlled infrastructure (GitOps)</li>
@@ -130,7 +130,7 @@ export default function ServicePage() {
     <h4 className="fw-bold text-gradient-orange mb-3">
       <i className="bi bi-gear me-2"></i> Tools & Technologies
     </h4>
-    <ul className="text-light list-unstyled">
+    <ul className="text-secondary list-unstyled">
       <li><i className="bi bi-check-circle-fill text-gradient-orange me-2"></i> Terraform</li>
       <li><i className="bi bi-check-circle-fill text-gradient-orange me-2"></i> AWS CloudFormation</li>
       <li><i className="bi bi-check-circle-fill text-gradient-orange me-2"></i> Ansible</li>
@@ -151,7 +151,7 @@ export default function ServicePage() {
       <div className="row align-items-center flex-lg-row-reverse mb-5" data-aos="fade-left">
         <div className="col-lg-6 mb-4 mb-lg-0">
           <h4 className="fw-bold text-gradient-orange mb-3"><i className="bi bi-briefcase-fill"></i> Use Cases</h4>
-          <ul className="text-light list-unstyled">
+          <ul className="text-secondary list-unstyled">
             <li><i className="bi bi-terminal text-orange me-2"></i> Automated environment creation for developers</li>
             <li><i className="bi bi-cloud-arrow-down text-orange me-2"></i> Scalable and repeatable cloud setup</li>
             <li><i className="bi bi-arrow-counterclockwise text-orange me-2"></i> Simplified infrastructure rollbacks</li>
@@ -167,17 +167,17 @@ export default function ServicePage() {
       <div className="why-flyhii text-center mt-5" data-aos="fade-up">
         <h4 className="text-gradient-orange mb-4"><i className="bi bi-stars"></i> Why Choose Flyhii</h4>
         <div className="row gy-4">
-          <div className="col-md-3"><i className="bi bi-gear-fill fs-1 text-orange mb-3"></i><h6 className="text-light fw-semibold">Automation-First Infrastructure</h6></div>
-          <div className="col-md-3"><i className="bi bi-shield-check fs-1 text-orange mb-3"></i><h6 className="text-light fw-semibold">Security & Compliance Focused</h6></div>
-          <div className="col-md-3"><i className="bi bi-speedometer2 fs-1 text-orange mb-3"></i><h6 className="text-light fw-semibold">60% Faster Setup Times</h6></div>
-          <div className="col-md-3"><i className="bi bi-cloudy-fill fs-1 text-orange mb-3"></i><h6 className="text-light fw-semibold">Cloud-Agnostic Frameworks</h6></div>
+          <div className="col-md-3"><i className="bi bi-gear-fill fs-1 text-orange mb-3"></i><h6 className="text-secondary fw-semibold">Automation-First Infrastructure</h6></div>
+          <div className="col-md-3"><i className="bi bi-shield-check fs-1 text-orange mb-3"></i><h6 className="text-secondary fw-semibold">Security & Compliance Focused</h6></div>
+          <div className="col-md-3"><i className="bi bi-speedometer2 fs-1 text-orange mb-3"></i><h6 className="text-secondary fw-semibold">60% Faster Setup Times</h6></div>
+          <div className="col-md-3"><i className="bi bi-cloudy-fill fs-1 text-orange mb-3"></i><h6 className="text-secondary fw-semibold">Cloud-Agnostic Frameworks</h6></div>
         </div>
       </div>
 
       
       <div className="business-value text-center mt-5" data-aos="fade-up">
         <h4 className="text-gradient-orange mb-3"><i className="bi bi-rocket-takeoff-fill"></i> Business Value</h4>
-        <p className="text-light opacity-90 mx-auto" style={{ "maxWidth": "700px" }}>
+        <p className="text-secondary opacity-90 mx-auto" style={{ "maxWidth": "700px" }}>
           Simplify operations, minimize manual errors, and achieve faster, predictable deployments with fully automated infrastructure.
         </p>
 

@@ -58,9 +58,9 @@ export default function Header() {
   return (
     <header id="header" className="header d-flex align-items-center fixed-top">
       <div className="header-container container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
-        <Link href="/" className="logo d-flex align-items-center me-auto me-xl-0" onClick={closeMobileNav}>
+        <a href="/" className="logo d-flex align-items-center me-auto me-xl-0" onClick={closeMobileNav}>
           <img src="/assets/img/logo.png" alt="Flyhii Solutions Logo" style={{ maxHeight: "52px", height: "auto", width: "auto", objectFit: "contain" }} />
-        </Link>
+        </a>
 
         <nav id="navmenu" className="navmenu">
           <ul>
@@ -73,36 +73,29 @@ export default function Header() {
             </li>
 
             <li>
-              <Link href="/#services" onClick={closeMobileNav}>Services</Link>
+              <Link href="/services" onClick={closeMobileNav}>Services</Link>
             </li>
 
-            <li>
-              <Link href="/launch-lab" onClick={closeMobileNav}>Launch Lab</Link>
-            </li>
-
-            <li>
-              <Link href="/#contact" onClick={closeMobileNav}>Contact</Link>
-            </li>
 
             {/* Solutions Mega Dropdown */}
             <li className={`dropdown mega-dropdown ${solutionsActive ? "active" : ""}`}>
               <a href="#" onClick={toggleSolutionsMobile}>
-                <span>Solutions</span> <i className={`bi bi-chevron-down toggle-dropdown ${solutionsActive ? "rotate-180" : ""}`}></i>
+                <span>Solutions</span>
               </a>
-              <div className={`mega-dropdown-menu ${solutionsActive ? "show" : ""}`}>
+              <div className={`mega-dropdown-menu solutions-mega-menu ${solutionsActive ? "show" : ""}`}>
                 <div className="mega-menu-content">
 
                   {/* Capabilities Column */}
                   <div className="mega-column">
                     <h6>Capabilities</h6>
 
-                    <Link href="/solutions/gtm-agent" onClick={closeMobileNav} className="mega-menu-item">
+                    <Link href="/solutions/etl-pipeline-agent" onClick={closeMobileNav} className="mega-menu-item">
                       <div className="item-icon-wrapper cap-icon">
-                        <i className="bi bi-bullseye"></i>
+                        <i className="bi bi-diagram-3"></i>
                       </div>
                       <div className="item-text-wrapper">
-                        <span className="item-title">GTM Agent</span>
-                        <span className="item-desc">Sell, market, and support - as one engine</span>
+                        <span className="item-title">ETL Pipeline Agent</span>
+                        <span className="item-desc">ETL Pipelines</span>
                       </div>
                     </Link>
 
@@ -140,52 +133,93 @@ export default function Header() {
                   {/* Industries Column */}
                   <div className="mega-column">
                     <h6>Industries</h6>
+                    <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0 20px' }}>
+                      {/* Row 1 */}
+                      <Link href="/solutions/fleet-management" onClick={closeMobileNav} className="mega-menu-item">
+                        <div className="item-icon-wrapper ind-icon">
+                          <i className="bi bi-truck"></i>
+                        </div>
+                        <div className="item-text-wrapper">
+                          <span className="item-title">Fleet Management System</span>
+                          <span className="item-desc">Route optimization & logistics tracking</span>
+                        </div>
+                      </Link>
 
-                    <Link href="/solutions/debt-collection-agent" onClick={closeMobileNav} className="mega-menu-item">
-                      <div className="item-icon-wrapper ind-icon">
-                        <i className="bi bi-credit-card"></i>
-                      </div>
-                      <div className="item-text-wrapper">
-                        <span className="item-title">BFSI - Debt Collection</span>
-                        <span className="item-desc">Empathetic collections for banks & NBFCs</span>
-                      </div>
-                    </Link>
+                      <Link href="/solutions/rnd" onClick={closeMobileNav} className="mega-menu-item">
+                        <div className="item-icon-wrapper ind-icon">
+                          <i className="bi bi-flask"></i>
+                        </div>
+                        <div className="item-text-wrapper">
+                          <span className="item-title">Research & Development</span>
+                          <span className="item-desc">Data modeling & rapid prototyping</span>
+                        </div>
+                      </Link>
 
-                    <Link href="/solutions/healthcare" onClick={closeMobileNav} className="mega-menu-item">
-                      <div className="item-icon-wrapper ind-icon">
-                        <i className="bi bi-heart-pulse"></i>
-                      </div>
-                      <div className="item-text-wrapper">
-                        <span className="item-title">Healthcare</span>
-                        <span className="item-desc">Drug discovery, supply chain & remote care</span>
-                      </div>
-                    </Link>
+                      {/* Row 2 */}
+                      <Link href="/solutions/ocean-management" onClick={closeMobileNav} className="mega-menu-item">
+                        <div className="item-icon-wrapper ind-icon">
+                          <i className="bi bi-water"></i>
+                        </div>
+                        <div className="item-text-wrapper">
+                          <span className="item-title">Ocean Management</span>
+                          <span className="item-desc">Port operations & maritime analytics</span>
+                        </div>
+                      </Link>
 
-                    <Link href="/solutions/energy-intelligence" onClick={closeMobileNav} className="mega-menu-item">
-                      <div className="item-icon-wrapper ind-icon">
-                        <i className="bi bi-lightning-charge"></i>
-                      </div>
-                      <div className="item-text-wrapper">
-                        <span className="item-title">Energy Intelligence</span>
-                        <span className="item-desc">Grid & demand forecasting</span>
-                      </div>
-                    </Link>
+                      <Link href="/solutions/real-estate" onClick={closeMobileNav} className="mega-menu-item">
+                        <div className="item-icon-wrapper ind-icon">
+                          <i className="bi bi-building"></i>
+                        </div>
+                        <div className="item-text-wrapper">
+                          <span className="item-title">Real Estate</span>
+                          <span className="item-desc">Property valuation & smart building</span>
+                        </div>
+                      </Link>
+
+                      {/* Row 3 */}
+                      <Link href="/solutions/banking" onClick={closeMobileNav} className="mega-menu-item">
+                        <div className="item-icon-wrapper ind-icon">
+                          <i className="bi bi-bank"></i>
+                        </div>
+                        <div className="item-text-wrapper">
+                          <span className="item-title">Banking Management System</span>
+                          <span className="item-desc">Secure transactions & fraud detection</span>
+                        </div>
+                      </Link>
+
+                      <Link href="/solutions/healthcare" onClick={closeMobileNav} className="mega-menu-item">
+                        <div className="item-icon-wrapper ind-icon">
+                          <i className="bi bi-heart-pulse"></i>
+                        </div>
+                        <div className="item-text-wrapper">
+                          <span className="item-title">Healthcare</span>
+                          <span className="item-desc">Drug discovery, supply chain & remote care</span>
+                        </div>
+                      </Link>
+
+                      {/* Row 4 */}
+                      <Link href="/solutions/insurance" onClick={closeMobileNav} className="mega-menu-item">
+                        <div className="item-icon-wrapper ind-icon">
+                          <i className="bi bi-shield-check"></i>
+                        </div>
+                        <div className="item-text-wrapper">
+                          <span className="item-title">Insurance Management</span>
+                          <span className="item-desc">Automated claims & risk assessment</span>
+                        </div>
+                      </Link>
+
+                      <Link href="/solutions/energy-intelligence" onClick={closeMobileNav} className="mega-menu-item">
+                        <div className="item-icon-wrapper ind-icon">
+                          <i className="bi bi-lightning-charge"></i>
+                        </div>
+                        <div className="item-text-wrapper">
+                          <span className="item-title">Energy Intelligence</span>
+                          <span className="item-desc">Grid & demand forecasting</span>
+                        </div>
+                      </Link>
+                    </div>
                   </div>
 
-                  {/* Organizations Column */}
-                  <div className="mega-column">
-                    <h6>Organizations</h6>
-
-                    <Link href="/launch-lab" onClick={closeMobileNav} className="mega-menu-item">
-                      <div className="item-icon-wrapper org-icon">
-                        <i className="bi bi-rocket-takeoff"></i>
-                      </div>
-                      <div className="item-text-wrapper">
-                        <span className="item-title">Startups - Launch Lab</span>
-                        <span className="item-desc">Free credits + a path to Series A</span>
-                      </div>
-                    </Link>
-                  </div>
 
                 </div>
               </div>
@@ -194,7 +228,7 @@ export default function Header() {
             {/* More Mega Dropdown */}
             <li className={`dropdown mega-dropdown ${moreActive ? "active" : ""}`}>
               <a href="#" onClick={toggleMoreMobile}>
-                <span>More</span> <i className={`bi bi-chevron-down toggle-dropdown ${moreActive ? "rotate-180" : ""}`}></i>
+                <span>More</span>
               </a>
               <div className={`mega-dropdown-menu more-mega-menu ${moreActive ? "show" : ""}`}>
                 <div className="mega-menu-content">
@@ -259,6 +293,10 @@ export default function Header() {
 
                 </div>
               </div>
+            </li>
+
+            <li>
+              <Link href="/#contact" onClick={closeMobileNav}>Contact</Link>
             </li>
           </ul>
           <i

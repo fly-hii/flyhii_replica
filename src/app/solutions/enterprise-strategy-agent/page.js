@@ -1,109 +1,197 @@
 "use client";
 
-import Link from "next/link";
+import SolutionTemplate from "@/components/SolutionTemplate";
 
-export default function EnterpriseStrategyAgent() {
-  const showCalendar = (e) => {
-    e.preventDefault();
-    const url =
-      "https://calendar.google.com/calendar/appointments/schedules/AcZssZ3GEDCwwu04fEVVL3JLwv3t3kFQ0WkuqKXFa4Qsa7PRknd7iMHZsodXgRfUyy5XoZIPV1kOlGv2?gv=true";
-    window.open(
-      url,
-      "calendarWindow",
-      "width=700,height=700,top=100,left=100"
-    );
-  };
+const pageData = {
+  "brand": "Flyhii",
+  "vertical": "Enterprise Strategy",
+  "primaryBuyers": "PE Partners, VC Analysts, Strategy Directors",
+  "hero": {
+    "headline": "From deal flow to diligence to *decision*",
+    "subhead": "Equip your investment team with unmatched decision intelligence. Flyhii's Strategy Agent automates market discovery, financial diligence, and competitor tracking—delivering insights securely to PE Partners and Strategy Directors.",
+    "ctaSoft": "Book a demo",
+    "ctaDirect": "Start Screening →",
+    "trustBadges": [
+      "SOC 2",
+      "NDA-Grade Security",
+      "End-to-End Encryption",
+      "Data Isolation",
+      "GDPR"
+    ]
+  },
+  "socialProof": {
+    "subhead": "Powering intelligence for top-tier PE, VC, and Strategy teams."
+  },
+  "whyUs": {
+    "headline": "*Confidential* at every layer",
+    "paragraph": "Public AI tools leak your proprietary investment thesis. Flyhii provides a walled-garden intelligence platform that respects NDAs and strictly governs data access.",
+    "cardA": {
+      "heading": "Every market signal, one platform",
+      "description": "Consolidate news, financial filings, and alternative data into a single, queryable truth source."
+    },
+    "cardB": {
+      "heading": "Absolute data privacy",
+      "description": "Your deal memos and proprietary models never leave your secure environment. Total traceability for every query."
+    },
+    "statNumber": "60%",
+    "statLabel": "reduction in manual diligence time per target."
+  },
+  "capabilities": [
+    {
+      "name": "Market Discovery",
+      "color": "#00e5ff",
+      "introSentence": "Uncover Hidden Deals",
+      "headline": "Scan global databases, news feeds, and private registries autonomously.",
+      "description": "The agent surfaces high-fit targets based on your specific investment criteria. Never miss a market signal.",
+      "features": [
+        "Global Scanning",
+        "Custom Criteria",
+        "Real-time Alerts",
+        "Signal Scoring"
+      ]
+    },
+    {
+      "name": "Automated Diligence",
+      "color": "#00e5ff",
+      "introSentence": "Accelerate the Deep Dive",
+      "headline": "Upload VDR documents and let the agent extract key financial metrics, risk factors, and contract anomalies.",
+      "description": "Summaries are generated in minutes, backed by precise source citations.",
+      "features": [
+        "VDR Integration",
+        "Financial Parsing",
+        "Risk Flagging",
+        "Source Citations"
+      ]
+    },
+    {
+      "name": "Competitor Tracking",
+      "color": "#00e5ff",
+      "introSentence": "Monitor the Landscape",
+      "headline": "Track pricing changes, executive moves, and product launches across your portfolio's competitors.",
+      "description": "Receive synthesized executive briefs weekly. Decisions are driven by measurable market shifts.",
+      "features": [
+        "Price Tracking",
+        "Exec Moves",
+        "Weekly Briefs",
+        "Sentiment Analysis"
+      ]
+    }
+  ],
+  "transition": {
+    "headline": "Built for the Managing Partner. Designed for the Deal Analyst.",
+    "subhead": "Strategic advantage requires both speed and security. Flyhii gives leadership airtight confidentiality, and analysts the tools to screen markets 3x faster."
+  },
+  "caseStudy": {
+    "headline": "3x more deals screened per quarter",
+    "tags": [
+      "Private Equity",
+      "Mid-Market",
+      "$5B AUM"
+    ],
+    "stats": [
+      {
+        "value": "60%",
+        "label": "Faster Diligence"
+      },
+      {
+        "value": "3x",
+        "label": "Deal Flow"
+      },
+      {
+        "value": "100%",
+        "label": "Secure"
+      },
+      {
+        "value": "30-Day",
+        "label": "ROI"
+      }
+    ],
+    "problem": "A mid-market PE firm struggled to process the sheer volume of inbound CIMs.",
+    "intervention": "They deployed Flyhii's Strategy Agent to auto-screen CIMs against their proprietary thesis.",
+    "outcome": "The firm tripled their screening capacity without adding headcount, securing two proprietary deals ahead of the market."
+  },
+  "testimonial": {
+    "quote": "Flyhii transformed our diligence process from a manual bottleneck into a *competitive weapon*. We now underwrite deals with unprecedented speed and zero security compromises.",
+    "attribution": "Managing Partner, Top 50 Global PE Firm"
+  },
+  "platformSection": {
+    "headline": "The proprietary infrastructure behind every strategic decision",
+    "paragraph": "Flyhii is powered by four unified layers: the Intelligence Layer for AI processing, the Integration Hub for connections, the Security Core for compliance, and the Workflow Engine for execution.",
+    "features": [
+      {
+        "name": "Intelligence Layer",
+        "description": "Financial modeling and semantic analysis."
+      },
+      {
+        "name": "Integration Hub",
+        "description": "Connections to premium data providers and VDRs."
+      },
+      {
+        "name": "Security Core",
+        "description": "NDA-grade data isolation."
+      },
+      {
+        "name": "Workflow Engine",
+        "description": "Automated alerting and report generation."
+      }
+    ]
+  },
+  "complianceSection": {
+    "eyebrow": "STRATEGY-GRADE COMPLIANCE",
+    "headline": "What your Chief Compliance Officer will ask for",
+    "paragraph": "Your thesis is your edge. We guarantee strict data boundaries—no cross-tenant leakage, no model training on your proprietary insights.",
+    "certs": [
+      {
+        "name": "SOC 2 Type II",
+        "status": "Ready"
+      },
+      {
+        "name": "GDPR",
+        "status": "Ready"
+      },
+      {
+        "name": "NDA-Grade Isolation",
+        "status": "Ready"
+      },
+      {
+        "name": "ISO 27001",
+        "status": "In flight"
+      },
+      {
+        "name": "FINRA Guidelines",
+        "status": "Aligned"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "type": "Report",
+      "title": "The AI-Augmented Deal Team.",
+      "description": "Benchmarks for 2024.",
+      "cta": "Read Report"
+    },
+    {
+      "type": "Playbook",
+      "title": "Automating Financial Diligence.",
+      "description": "A step-by-step guide.",
+      "cta": "Get Playbook"
+    },
+    {
+      "type": "Whitepaper",
+      "title": "Data Security in Modern PE.",
+      "description": "Protecting the thesis.",
+      "cta": "Download Whitepaper"
+    }
+  ],
+  "finalCta": {
+    "headline": "From deal flow to *decision*",
+    "paragraph": "Stop drowning in documents and start closing deals. Deploy Flyhii today and see actionable intelligence live in week 1.",
+    "ctaSoft": "Book a demo",
+    "ctaDirect": "Start Screening →",
+    "fineprint": "Pilot programs available with strict NDA protections."
+  }
+};
 
-  return (
-    <>
-      {/* Page Title */}
-      <div className="page-title">
-        <div className="breadcrumbs">
-          <nav aria-label="breadcrumb">
-            <ol className="breadcrumb">
-              <li className="breadcrumb-item">
-                <Link href="/">
-                  <i className="bi bi-house"></i> Home
-                </Link>
-              </li>
-              <li className="breadcrumb-item">
-                <a href="#">Solutions</a>
-              </li>
-              <li className="breadcrumb-item active current">Enterprise Strategy Agent</li>
-            </ol>
-          </nav>
-        </div>
-
-        <div className="title-wrapper text-center">
-          <h1 className="fw-bold text-gradient-orange">Enterprise Strategy Agent</h1>
-          <p className="mt-2 lead text-light opacity-90">
-            Decision intelligence built for Private Equity, Venture Capital, and corporate strategy.
-          </p>
-        </div>
-      </div>
-
-      {/* Main Section */}
-      <section className="section py-5 solution-details-section">
-        <div className="container" data-aos="fade-up">
-          <div className="row align-items-center gy-5">
-            {/* Image on the Left */}
-            <div className="col-lg-6" data-aos="fade-right">
-              <div className="solution-image-container position-relative">
-                <img
-                  src="/assets/img/solutions/enterprise_strategy_ui.png"
-                  alt="Enterprise Strategy AI Ecosystem Map"
-                  className="img-fluid rounded-4 shadow-lg border border-white-10"
-                />
-                <div className="glow-effect"></div>
-              </div>
-            </div>
-
-            {/* Content on the Right */}
-            <div className="col-lg-6" data-aos="fade-left">
-              <div className="solution-content p-4 p-md-5 rounded-4 shadow-lg dark-card">
-                <div className="badge-wrapper mb-3">
-                  <span className="solution-badge">Enterprise Strategy - Decisions</span>
-                </div>
-                <h2 className="fw-bold text-white mb-3">
-                  Analyze markets, forecast financials, and evaluate competitors instantly.
-                </h2>
-                <p className="lead text-light opacity-90 mb-4">
-                  Bring deep reasoning capabilities to your corporate decision-making. The Enterprise Strategy Agent ingests complex financial datasets, competitor activities, and market research to map corporate ecosystems, forecast trends, and mitigate strategic risks.
-                </p>
-                <div className="benefits-list mb-4">
-                  <h5 className="text-white fw-bold mb-3">Key Capabilities</h5>
-                  <ul className="list-unstyled text-light opacity-80">
-                    <li className="mb-2">
-                      <i className="bi bi-check-circle-fill me-2 text-orange"></i>
-                      <strong>Market Signal Tracking:</strong> Aggregates global news, competitor filings, and patent databases to flag industry shifts.
-                    </li>
-                    <li className="mb-2">
-                      <i className="bi bi-check-circle-fill me-2 text-orange"></i>
-                      <strong>Financial Trend Modeling:</strong> Simulates revenue growth projection and operating margins under multiple economic scenarios.
-                    </li>
-                    <li className="mb-2">
-                      <i className="bi bi-check-circle-fill me-2 text-orange"></i>
-                      <strong>Competitive Network Maps:</strong> Visualizes partners, suppliers, and competitor relationships to find blue-ocean opportunities.
-                    </li>
-                    <li className="mb-2">
-                      <i className="bi bi-check-circle-fill me-2 text-orange"></i>
-                      <strong>Risk Identification:</strong> Flags supply chain vulnerabilities, regulatory compliance issues, and technological disruptions.
-                    </li>
-                  </ul>
-                </div>
-                <div className="ctas-wrapper d-flex gap-3 flex-wrap">
-                  <a href="#" onClick={showCalendar} className="btn btn-orange-theme">
-                    Book a Demo <i className="bi bi-calendar-check ms-2"></i>
-                  </a>
-                  <a href="/#contact" className="btn btn-outline-light rounded-pill px-4">
-                    Join Waitlist
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-    </>
-  );
+export default function Page() {
+  return <SolutionTemplate pageData={pageData} />;
 }

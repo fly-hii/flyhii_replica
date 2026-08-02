@@ -1,109 +1,197 @@
 "use client";
 
-import Link from "next/link";
+import SolutionTemplate from "@/components/SolutionTemplate";
 
-export default function RecruitmentAgent() {
-  const showCalendar = (e) => {
-    e.preventDefault();
-    const url =
-      "https://calendar.google.com/calendar/appointments/schedules/AcZssZ3GEDCwwu04fEVVL3JLwv3t3kFQ0WkuqKXFa4Qsa7PRknd7iMHZsodXgRfUyy5XoZIPV1kOlGv2?gv=true";
-    window.open(
-      url,
-      "calendarWindow",
-      "width=700,height=700,top=100,left=100"
-    );
-  };
+const pageData = {
+  "brand": "Flyhii",
+  "vertical": "Recruitment",
+  "primaryBuyers": "Talent Acquisition Leaders, HR Directors, CHROs",
+  "hero": {
+    "headline": "From sourcing to screening to *signed offer*",
+    "subhead": "Win top talent faster than the competition. Flyhii's Recruitment Agent automates sourcing, candidate screening, and complex scheduling—empowering TA Leaders to focus on closing, not coordinating.",
+    "ctaSoft": "Book a demo",
+    "ctaDirect": "Hire Faster →",
+    "trustBadges": [
+      "SOC 2",
+      "GDPR",
+      "Fair-Hiring Compliant",
+      "EEO Aligned",
+      "Data Retention"
+    ]
+  },
+  "socialProof": {
+    "subhead": "Scaling teams for the world's fastest-growing companies."
+  },
+  "whyUs": {
+    "headline": "*Unbiased* at every layer",
+    "paragraph": "Standard recruiting tools introduce bias and friction. Flyhii provides a governed, fair-hiring platform that standardizes evaluation and ensures an exceptional candidate experience.",
+    "cardA": {
+      "heading": "Every touchpoint, one platform",
+      "description": "Unify outreach, screening, and calendar logistics. Replace fragmented point solutions with one intelligent workflow."
+    },
+    "cardB": {
+      "heading": "Auditable fairness",
+      "description": "Every screening decision is logged against objective criteria. Ensure compliance with fair-hiring laws through complete traceability."
+    },
+    "statNumber": "70%",
+    "statLabel": "reduction in average time-to-hire across technical roles."
+  },
+  "capabilities": [
+    {
+      "name": "Intelligent Sourcing",
+      "color": "#00e5ff",
+      "introSentence": "Find Hidden Talent",
+      "headline": "Scan professional networks and internal ATS databases to surface high-potential passive candidates.",
+      "description": "The agent crafts hyper-personalized outreach sequences that drive replies.",
+      "features": [
+        "Deep Search",
+        "Personalized Outreach",
+        "ATS Sync",
+        "Reply Tracking"
+      ]
+    },
+    {
+      "name": "Automated Screening",
+      "color": "#00e5ff",
+      "introSentence": "Evaluate Without Bias",
+      "headline": "Deploy conversational agents to conduct initial assessments 24/7.",
+      "description": "Candidates are evaluated objectively on skills and experience, generating ranked shortlists with concrete justifications.",
+      "features": [
+        "24/7 Chat/Voice",
+        "Objective Scoring",
+        "Skill Validation",
+        "Justified Rankings"
+      ]
+    },
+    {
+      "name": "Seamless Scheduling",
+      "color": "#00e5ff",
+      "introSentence": "Eliminate the Back-and-Forth",
+      "headline": "Instantly coordinate across candidate availability and multi-interviewer panels.",
+      "description": "The agent handles rescheduling, timezone math, and calendar invites autonomously. Measure drop-off rates effortlessly.",
+      "features": [
+        "Panel Coordination",
+        "Timezone Math",
+        "Auto-Rescheduling",
+        "ATS Integration"
+      ]
+    }
+  ],
+  "transition": {
+    "headline": "Built for the CHRO. Designed for the Recruiter.",
+    "subhead": "Compliance and candidate experience must go hand-in-hand. Flyhii gives leadership the fair-hiring audit trails they need, and recruiters the automation they deserve."
+  },
+  "caseStudy": {
+    "headline": "40 hours saved per recruiter every month",
+    "tags": [
+      "Tech Enterprise",
+      "Hyper-growth",
+      "5,000+ Employees"
+    ],
+    "stats": [
+      {
+        "value": "70%",
+        "label": "Faster Hires"
+      },
+      {
+        "value": "40hrs",
+        "label": "Saved/mo"
+      },
+      {
+        "value": "95%",
+        "label": "CSAT"
+      },
+      {
+        "value": "Zero",
+        "label": "Bias Flags"
+      }
+    ],
+    "problem": "A hyper-growth enterprise was losing engineering candidates to competitors due to a 4-week screening and scheduling bottleneck.",
+    "intervention": "They deployed Flyhii's Recruitment Agent to handle all initial technical screens and panel scheduling autonomously.",
+    "outcome": "Time-to-offer dropped to 8 days, candidate satisfaction soared, and recruiters refocused entirely on closing top choices."
+  },
+  "testimonial": {
+    "quote": "Flyhii took the logistical nightmare out of high-volume hiring. Our recruiters are finally acting as strategic advisors, and our candidate experience is *flawless*.",
+    "attribution": "VP of Talent Acquisition, Global Fintech Scale-up"
+  },
+  "platformSection": {
+    "headline": "The proprietary infrastructure behind every successful hire",
+    "paragraph": "Flyhii is powered by four unified layers: the Intelligence Layer for AI processing, the Integration Hub for connections, the Security Core for compliance, and the Workflow Engine for execution.",
+    "features": [
+      {
+        "name": "Intelligence Layer",
+        "description": "Unbiased semantic matching and conversational AI."
+      },
+      {
+        "name": "Integration Hub",
+        "description": "Deep integrations with Workday, Greenhouse, and Lever."
+      },
+      {
+        "name": "Security Core",
+        "description": "Strict data retention and PII protection."
+      },
+      {
+        "name": "Workflow Engine",
+        "description": "Automated follow-ups and calendar sync."
+      }
+    ]
+  },
+  "complianceSection": {
+    "eyebrow": "HR-GRADE COMPLIANCE",
+    "headline": "What your Legal and HR Ops teams will ask for",
+    "paragraph": "Candidate data is heavily regulated. We automatically enforce data retention limits, anonymize PII where required, and maintain logs for EEO audits.",
+    "certs": [
+      {
+        "name": "SOC 2 Type II",
+        "status": "Ready"
+      },
+      {
+        "name": "GDPR & CCPA",
+        "status": "Ready"
+      },
+      {
+        "name": "Fair-Hiring/EEO",
+        "status": "Aligned"
+      },
+      {
+        "name": "Data-Retention",
+        "status": "Ready"
+      },
+      {
+        "name": "ISO 27001",
+        "status": "In flight"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "type": "Playbook",
+      "title": "The Zero-Bias Hiring Process.",
+      "description": "Structuring AI for fairness.",
+      "cta": "Get Playbook"
+    },
+    {
+      "type": "Report",
+      "title": "2024 Candidate Experience Benchmarks.",
+      "description": "",
+      "cta": "Download Report"
+    },
+    {
+      "type": "Whitepaper",
+      "title": "Integrating AI with your ATS.",
+      "description": "A technical guide.",
+      "cta": "Read Whitepaper"
+    }
+  ],
+  "finalCta": {
+    "headline": "From sourcing to *signed offer*",
+    "paragraph": "Stop losing candidates to slow processes. Deploy Flyhii today and see automated, compliant hiring workflows live in week 1.",
+    "ctaSoft": "Book a demo",
+    "ctaDirect": "Hire Faster →",
+    "fineprint": "Pilot programs available. Connects to your ATS in minutes."
+  }
+};
 
-  return (
-    <>
-      {/* Page Title */}
-      <div className="page-title">
-        <div className="breadcrumbs">
-          <nav aria-label="breadcrumb">
-            <ol className="breadcrumb">
-              <li className="breadcrumb-item">
-                <Link href="/">
-                  <i className="bi bi-house"></i> Home
-                </Link>
-              </li>
-              <li className="breadcrumb-item">
-                <a href="#">Solutions</a>
-              </li>
-              <li className="breadcrumb-item active current">Recruitment Agent</li>
-            </ol>
-          </nav>
-        </div>
-
-        <div className="title-wrapper text-center">
-          <h1 className="fw-bold text-gradient-orange">Recruitment Agent</h1>
-          <p className="mt-2 lead text-light opacity-90">
-            Source, screen, and schedule top-tier talent automatically.
-          </p>
-        </div>
-      </div>
-
-      {/* Main Section */}
-      <section className="section py-5 solution-details-section">
-        <div className="container" data-aos="fade-up">
-          <div className="row align-items-center gy-5">
-            {/* Image on the Left */}
-            <div className="col-lg-6" data-aos="fade-right">
-              <div className="solution-image-container position-relative">
-                <img
-                  src="/assets/img/solutions/recruitment_agent_ui.png"
-                  alt="Recruitment AI Pipeline Dashboard"
-                  className="img-fluid rounded-4 shadow-lg border border-white-10"
-                />
-                <div className="glow-effect"></div>
-              </div>
-            </div>
-
-            {/* Content on the Right */}
-            <div className="col-lg-6" data-aos="fade-left">
-              <div className="solution-content p-4 p-md-5 rounded-4 shadow-lg dark-card">
-                <div className="badge-wrapper mb-3">
-                  <span className="solution-badge">Recruitment Agent - Hiring</span>
-                </div>
-                <h2 className="fw-bold text-white mb-3">
-                  Accelerate your time-to-hire by automating candidate screening.
-                </h2>
-                <p className="lead text-light opacity-90 mb-4">
-                  Free up your recruiting team from repetitive screening calls. The Recruitment Agent autonomously sources candidates, reads resumes for matching skills, calculates alignment scores, schedules interviews, and provides comprehensive parsed profile summaries.
-                </p>
-                <div className="benefits-list mb-4">
-                  <h5 className="text-white fw-bold mb-3">Key Capabilities</h5>
-                  <ul className="list-unstyled text-light opacity-80">
-                    <li className="mb-2">
-                      <i className="bi bi-check-circle-fill me-2 text-orange"></i>
-                      <strong>Candidate Match Scoring:</strong> Employs custom LLM criteria to rank applicants based on project fit, experience, and skills.
-                    </li>
-                    <li className="mb-2">
-                      <i className="bi bi-check-circle-fill me-2 text-orange"></i>
-                      <strong>Resume Parsing & Visualizer:</strong> Converts resumes into skill node-maps mapping key certifications, tools, and background.
-                    </li>
-                    <li className="mb-2">
-                      <i className="bi bi-check-circle-fill me-2 text-orange"></i>
-                      <strong>Automated Scheduling:</strong> Coordinates availability between interview panels and candidates to avoid calendar conflicts.
-                    </li>
-                    <li className="mb-2">
-                      <i className="bi bi-check-circle-fill me-2 text-orange"></i>
-                      <strong>Pipeline Funnel Metrics:</strong> Tracks conversion rates across stages (Sourcing, Screening, Assessment, Interview, Offer, Hired).
-                    </li>
-                  </ul>
-                </div>
-                <div className="ctas-wrapper d-flex gap-3 flex-wrap">
-                  <a href="#" onClick={showCalendar} className="btn btn-orange-theme">
-                    Book a Demo <i className="bi bi-calendar-check ms-2"></i>
-                  </a>
-                  <a href="/#contact" className="btn btn-outline-light rounded-pill px-4">
-                    Join Waitlist
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-    </>
-  );
+export default function Page() {
+  return <SolutionTemplate pageData={pageData} />;
 }

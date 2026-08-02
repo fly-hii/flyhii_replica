@@ -1,0 +1,312 @@
+.solution-page-container {
+  font-family: var(--font-poppins), sans-serif;
+  color: #545f66;
+  background-color: #ffffff;
+}
+
+.solution-page-container h1, 
+.solution-page-container h2, 
+.solution-page-container h3, 
+.solution-page-container h4, 
+.solution-page-container h5, 
+.solution-page-container h6 {
+  font-family: var(--font-poppins), sans-serif;
+  color: #111111;
+  letter-spacing: -0.5px;
+}
+
+/* Base sections */
+.solution-section-light {
+  background-color: #ffffff;
+}
+
+.solution-section-alt {
+  background-color: #ffffff; /* pure white everywhere */
+}
+
+/* Eyebrow Badge (Capsule style) */
+.solution-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.4rem 1.2rem;
+  border: 1px solid rgba(254, 122, 39, 0.3);
+  border-radius: 50px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  background-color: rgba(254, 122, 39, 0.05);
+  color: #FE7A27;
+  text-transform: uppercase;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.solution-eyebrow:hover {
+  background-color: rgba(254, 122, 39, 0.1);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(254, 122, 39, 0.15);
+}
+
+.solution-eyebrow .dot {
+  width: 6px;
+  height: 6px;
+  background-color: #FE7A27;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+/* Trust Badges in Hero */
+.trust-badge-pill {
+  background: #ffffff;
+  border: 1px solid #e9ecef;
+  padding: 6px 14px;
+  border-radius: 50px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: #545f66;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.trust-badge-pill i {
+  color: #FE7A27;
+  font-size: 14px;
+}
+
+.trust-badge-pill:hover {
+  border-color: rgba(254, 122, 39, 0.3);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.06);
+}
+
+/* Logo Placeholders */
+.logo-placeholder {
+  height: 45px;
+  width: 140px;
+  background: rgba(0,0,0,0.02);
+  border: 1px dashed rgba(0,0,0,0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: #999;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+.logo-placeholder:hover {
+  background: rgba(0,0,0,0.04);
+  border-color: rgba(0,0,0,0.2);
+}
+
+/* Hero Typography */
+.solution-hero-h1 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+@media (min-width: 768px) {
+  .solution-hero-h1 {
+    font-size: 3.5rem;
+  }
+}
+
+.solution-hero-h1 em {
+  font-style: normal;
+  color: #FE7A27;
+}
+
+/* Card Styling */
+.solution-card-light {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  border: 1px solid rgba(0,0,0,0.03);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.solution-card-light:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+  border-color: rgba(254, 122, 39, 0.15);
+}
+
+.solution-card-title {
+  font-family: var(--font-quicksand), sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #111111;
+  margin-bottom: 15px;
+}
+
+.solution-card-desc {
+  font-size: 0.95rem;
+  color: #545f66;
+  line-height: 1.6;
+  margin-bottom: 0;
+  flex-grow: 1;
+}
+
+/* Capabilities Summary Items */
+.cap-summary-item {
+  padding: 12px 20px;
+  background: #fafafa;
+  border: 1px solid #eee;
+  border-radius: 50px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #111;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.02);
+}
+.cap-summary-item:hover {
+  background: #fff;
+  border-color: #FE7A27;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(254, 122, 39, 0.1);
+}
+
+/* Status Pills */
+.status-pill-light {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 0.3rem 0.8rem;
+  border-radius: 50px;
+  font-family: var(--font-quicksand), sans-serif;
+  text-transform: uppercase;
+  margin-bottom: 1.2rem;
+  align-self: flex-start;
+}
+
+.pill-live {
+  background-color: rgba(254, 122, 39, 0.1);
+  color: #FE7A27;
+}
+
+.pill-secure {
+  background-color: rgba(16, 185, 129, 0.1);
+  color: #10b981;
+}
+
+/* Feature tags */
+.feature-tag {
+  background: #ffffff;
+  border: 1px solid #e9ecef;
+  border-radius: 12px;
+  padding: 15px 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #545f66;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.02);
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.feature-tag:hover {
+  background: #fafafa;
+  border-color: #FE7A27;
+  color: #FE7A27;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(254, 122, 39, 0.12);
+}
+
+/* Case Study Blocks */
+.case-study-block {
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+  border-left-width: 5px !important;
+  height: 100%;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.case-study-block:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+}
+
+/* Case Study Stats Box */
+.case-study-stats-container {
+  background: #fafafa;
+  border: 1px solid #f0f0f0;
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: inset 0 2px 10px rgba(0,0,0,0.01);
+}
+
+/* Cert Badges */
+.cert-badge-light {
+  background: #fafafa;
+  border: 1px solid #eee;
+  border-radius: 50%;
+  width: 130px;
+  height: 130px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.02);
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.cert-badge-light:hover {
+  transform: translateY(-6px) scale(1.02);
+  background: #ffffff;
+  border-color: rgba(254, 122, 39, 0.2);
+  box-shadow: 0 15px 30px rgba(254, 122, 39, 0.1);
+}
+
+.cert-badge-light span.cert-name {
+  font-family: var(--font-quicksand), sans-serif;
+  color: #111111;
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-align: center;
+  margin-bottom: 8px;
+  padding: 0 8px;
+}
+
+/* Links & Buttons */
+.solution-page-container a {
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.solution-page-container .btn-outline-dark {
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.solution-page-container .btn-outline-dark:hover {
+  background-color: #111111;
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.solution-card-light a.text-brand-orange:hover {
+  color: #D85F18 !important;
+  text-decoration: underline !important;
+}
+
+/* Utilities */
+.text-brand-orange {
+  color: #FE7A27 !important;
+}
+
+.border-brand-orange {
+  border-color: rgba(254, 122, 39, 0.3) !important;
+}

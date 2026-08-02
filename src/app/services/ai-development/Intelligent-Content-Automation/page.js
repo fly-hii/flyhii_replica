@@ -89,7 +89,7 @@ export default function ServicePage() {
       <div className="container">
         <div className="section-header text-center mb-5">
           <h2 className="text-gradient-orange fw-bold">Intelligent Content Automation</h2>
-          <p className="text-light opacity-85">
+          <p className="text-secondary opacity-85">
             Generate, manage, and optimize content at scale with AI-while maintaining your brand voice across every platform.
           </p>
         </div>
@@ -98,7 +98,7 @@ export default function ServicePage() {
         <div className="row align-items-center gy-4 mb-5">
           <div className="col-lg-6" data-aos="fade-right">
             <h4 className="fw-semibold mb-3">Overview</h4>
-            <p className="text-light opacity-85">
+            <p className="text-secondary opacity-85">
               AI-driven content automation enables your brand to create, refresh, and optimize copy effortlessly — from landing pages to social captions — all in your unique voice.
             </p>
           </div>
@@ -113,7 +113,7 @@ export default function ServicePage() {
         <div className="row align-items-center gy-4 mb-5 flex-lg-row-reverse">
           <div className="col-lg-6" data-aos="fade-left">
             <h4 className="fw-semibold mb-3">How It Works</h4>
-            <ul className="list-unstyled text-light opacity-85">
+            <ul className="list-unstyled text-secondary opacity-85">
               <li><i className="bi bi-check-circle me-2"></i><strong>AI Writing Engines:</strong> Generate context-aware, SEO-rich text.</li>
               <li><i className="bi bi-check-circle me-2"></i><strong>Semantic SEO Optimization:</strong> Suggests relevant topics and keywords for better reach.</li>
               <li><i className="bi bi-check-circle me-2"></i><strong>A/B Testing Automation:</strong> Automatically tests headlines, visuals, and layouts.</li>
@@ -131,7 +131,7 @@ export default function ServicePage() {
         <div className="row align-items-center gy-4" data-aos="fade-up">
           <div className="col-lg-6" data-aos="fade-right">
             <h4 className="fw-semibold mb-3">Benefits</h4>
-            <ul className="list-unstyled text-light opacity-85">
+            <ul className="list-unstyled text-secondary opacity-85">
               <li><i className="bi bi-check-circle me-2"></i>Saves countless hours of manual content creation.</li>
               <li><i className="bi bi-check-circle me-2"></i>Improves SEO ranking and visibility.</li>
               <li><i className="bi bi-check-circle me-2"></i>Delivers consistent and engaging brand voice.</li>

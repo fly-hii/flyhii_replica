@@ -154,22 +154,6 @@ export default function IndustryPage() {
               Browse Vetted Expertise
             </h4>
 
-            {/* Technologies Grid */}
-            <div className="mb-8">
-              <span className="text-xs font-extrabold uppercase tracking-wider text-gray-400 block mb-3">Technologies</span>
-              <div className="grid grid-cols-2 gap-2">
-                {technologies.map(t => (
-                  <Link 
-                    key={t.slug} 
-                    href={`/more/technologies/${t.slug}`}
-                    className="text-xs p-2 rounded-xl transition duration-200 bg-white hover:bg-gray-100 text-gray-700 border border-gray-50"
-                  >
-                    {t.name}
-                  </Link>
-                ))}
-              </div>
-            </div>
-
             {/* Industries Grid */}
             <div>
               <span className="text-xs font-extrabold uppercase tracking-wider text-gray-400 block mb-3">Industries</span>

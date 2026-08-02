@@ -1,7 +1,6 @@
 "use client";
 
 import Header from "@/components/Header";
-import Footer from "@/components/Footer";
 import Link from "next/link";
 
 export default function AboutPage() {
@@ -121,14 +120,20 @@ export default function AboutPage() {
         {/* COMPANY INFO */}
         <section style={{ background: "#FFFFFF", padding: "100px 0" }}>
           <div className="container">
+            <div style={{ textAlign: "center", marginBottom: "64px" }}>
+              <div style={{ display: "inline-flex", alignItems: "center", gap: "8px", background: "rgba(254,122,39,0.08)", border: "1px solid rgba(254,122,39,0.2)", borderRadius: "9999px", padding: "6px 18px", marginBottom: "16px" }}>
+                <span style={{ width: "7px", height: "7px", borderRadius: "50%", background: "#FE7A27", display: "inline-block" }}></span>
+                <span style={{ fontSize: "12px", fontWeight: 700, color: "#FE7A27", textTransform: "uppercase", letterSpacing: "0.1em" }}>Our Commitment</span>
+              </div>
+              <h2 style={{ fontSize: "clamp(1.8rem, 4vw, 2.75rem)", fontWeight: 900, color: "#0F172A", marginBottom: "14px" }}>
+                Who We Are
+              </h2>
+              <p style={{ color: "#64748B", maxWidth: "520px", margin: "0 auto", fontSize: "1.05rem", lineHeight: 1.7 }}>
+                Building Intelligent Solutions for Tomorrow's Enterprises
+              </p>
+            </div>
             <div className="row align-items-center gy-5">
               <div className="col-lg-6" data-aos="fade-right">
-                <div style={{ display: "inline-flex", alignItems: "center", gap: "8px", background: "rgba(254,122,39,0.08)", border: "1px solid rgba(254,122,39,0.2)", borderRadius: "9999px", padding: "6px 18px", marginBottom: "20px" }}>
-                  <span style={{ fontSize: "12px", fontWeight: 700, color: "#FE7A27", textTransform: "uppercase", letterSpacing: "0.1em" }}>Who We Are</span>
-                </div>
-                <h2 style={{ fontSize: "clamp(1.8rem, 3.5vw, 2.75rem)", fontWeight: 900, color: "#0F172A", lineHeight: 1.2, marginBottom: "20px" }}>
-                  Building Intelligent Solutions for Tomorrow's Enterprises
-                </h2>
                 <p style={{ color: "#64748B", lineHeight: 1.8, fontSize: "1rem", marginBottom: "16px" }}>
                   Flyhii Solutions Private Limited is a next-generation AI and cloud engineering company headquartered in Hyderabad, India. We combine cutting-edge machine learning, cloud-native architecture, and enterprise-grade software engineering to deliver transformational results.
                 </p>
@@ -136,7 +141,7 @@ export default function AboutPage() {
                   Our team of 50+ expert engineers, AI researchers, and product specialists work across AI automation, cloud DevOps, enterprise solutions, and custom product development — serving clients from fast-growing startups to Fortune 500 enterprises.
                 </p>
                 <div style={{ display: "flex", flexWrap: "wrap", gap: "10px" }}>
-                  {["AI-First Engineering", "Cloud Native", "Agile Delivery", "24/7 Support", "ISO Compliant"].map((tag) => (
+                  {["AI-First Engineering", "Cloud Native", "Agile Delivery", "24/7 Support", "ISO Compliant", "Data Driven", "Secure by Design", "Scalable Systems"].map((tag) => (
                     <span key={tag} style={{ padding: "8px 18px", background: "#FFFFFF", border: "1px solid #E2E8F0", borderRadius: "9999px", fontSize: "13px", fontWeight: 600, color: "#475569", boxShadow: "0 2px 8px rgba(0,0,0,0.04)" }}>{tag}</span>
                   ))}
                 </div>
@@ -164,55 +169,10 @@ export default function AboutPage() {
           </div>
         </section>
 
-        {/* SERVICES */}
-        <section style={{ background: "#FFFFFF", padding: "100px 0" }}>
-          <div className="container">
-            <div style={{ textAlign: "center", marginBottom: "60px" }}>
-              <div style={{ display: "inline-flex", alignItems: "center", gap: "8px", background: "rgba(2,132,199,0.07)", border: "1px solid rgba(2,132,199,0.2)", borderRadius: "9999px", padding: "6px 18px", marginBottom: "16px" }}>
-                <span style={{ fontSize: "12px", fontWeight: 700, color: "#0284C7", textTransform: "uppercase", letterSpacing: "0.1em" }}>What We Do</span>
-              </div>
-              <h2 style={{ fontSize: "clamp(1.8rem, 4vw, 2.75rem)", fontWeight: 900, color: "#0F172A", marginBottom: "14px" }}>Our Core Services</h2>
-              <p style={{ color: "#64748B", maxWidth: "520px", margin: "0 auto", fontSize: "1.05rem", lineHeight: 1.7 }}>End-to-end solutions across AI, cloud, and enterprise product engineering.</p>
-            </div>
-            <div className="row g-4">
-              {[
-                { icon: "bi-robot", color: "#FE7A27", title: "AI Development", items: ["AI Chatbots & Virtual Assistants", "Predictive Analytics", "Intelligent Content Automation", "AI-Powered Web Personalization"], href: "/services/ai-development/ai-product-development" },
-                { icon: "bi-cloud-arrow-up-fill", color: "#0284C7", title: "Cloud & DevOps", items: ["Cloud Migration & Management", "Infrastructure as Code", "AI-Powered Monitoring", "Unified Observability"], href: "/services/cloud-devops/cloud-devops" },
-                { icon: "bi-buildings-fill", color: "#059669", title: "Enterprise Solutions", items: ["ERP & CRM Integrations", "Workflow Automation", "Enterprise API Architecture", "Legacy Modernisation"], href: "/services/enterprise-solutions" },
-                { icon: "bi-code-slash", color: "#7C3AED", title: "Product Development", items: ["MVP & Full Product Build", "Mobile & Web Applications", "UI/UX Design & Engineering", "QA & Performance Testing"], href: "/services/product-development" },
-                { icon: "bi-gear-wide-connected", color: "#DC2626", title: "AI Automation & RPA", items: ["Robotic Process Automation", "Intelligent Document Processing", "Workflow Orchestration", "No-code AI Integration"], href: "/services/ai-automation-rpa" },
-                { icon: "bi-lightbulb-fill", color: "#D97706", title: "Research & Innovation", items: ["AI/ML Research", "Proof of Concept Builds", "Technology Advisory", "Innovation Sprints"], href: "/services/reserach-innovation/research-innovation" },
-              ].map(({ icon, color, title, items, href }) => (
-                <div key={title} className="col-md-6 col-lg-4">
-                  <div style={{ background: "#FFFFFF", border: "1px solid #E2E8F0", borderRadius: "24px", padding: "32px 28px", height: "100%", display: "flex", flexDirection: "column", boxShadow: "0 8px 30px -8px rgba(0,0,0,0.05)", transition: "all 300ms cubic-bezier(0.16,1,0.3,1)" }}
-                    onMouseEnter={e => { e.currentTarget.style.transform = "translateY(-8px)"; e.currentTarget.style.borderColor = color; e.currentTarget.style.boxShadow = "0 25px 50px -12px " + color + "30"; }}
-                    onMouseLeave={e => { e.currentTarget.style.transform = "translateY(0)"; e.currentTarget.style.borderColor = "#E2E8F0"; e.currentTarget.style.boxShadow = "0 8px 30px -8px rgba(0,0,0,0.05)"; }}
-                  >
-                    <div style={{ width: "56px", height: "56px", borderRadius: "16px", background: color + "15", color, display: "flex", alignItems: "center", justifyContent: "center", fontSize: "1.6rem", marginBottom: "20px" }}>
-                      <i className={"bi " + icon}></i>
-                    </div>
-                    <h4 style={{ fontWeight: 800, color: "#0F172A", fontSize: "1.15rem", marginBottom: "14px" }}>{title}</h4>
-                    <ul style={{ listStyle: "none", padding: 0, margin: "0 0 auto", display: "flex", flexDirection: "column", gap: "8px" }}>
-                      {items.map((item) => (
-                        <li key={item} style={{ display: "flex", alignItems: "center", gap: "8px", color: "#64748B", fontSize: "0.9rem" }}>
-                          <i className="bi bi-check-circle-fill" style={{ color, fontSize: "14px", flexShrink: 0 }}></i> {item}
-                        </li>
-                      ))}
-                    </ul>
-                    <div style={{ marginTop: "24px", paddingTop: "20px", borderTop: "1px solid #F1F5F9" }}>
-                      <Link href={href} style={{ display: "inline-flex", alignItems: "center", gap: "6px", color, fontWeight: 700, fontSize: "14px", textDecoration: "none" }}>
-                        Learn More <i className="bi bi-arrow-right" style={{ fontSize: "13px" }}></i>
-                      </Link>
-                    </div>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
+
 
         {/* PRODUCTS */}
-        <section style={{ background: "#F8F9FA", padding: "100px 0" }}>
+        <section style={{ background: "#FFFFFF", padding: "100px 0" }}>
           <div className="container">
             <div style={{ textAlign: "center", marginBottom: "72px" }}>
               <div style={{ display: "inline-flex", alignItems: "center", gap: "8px", background: "rgba(254,122,39,0.08)", border: "1px solid rgba(254,122,39,0.2)", borderRadius: "9999px", padding: "6px 18px", marginBottom: "16px" }}>
@@ -338,8 +298,6 @@ export default function AboutPage() {
         </section>
 
       </main>
-
-      <Footer />
     </>
   );
 }

@@ -84,7 +84,7 @@ export default function ServicePage() {
       </div>
       <div className="title-wrapper">
         <h1 className="fw-bold text-gradient-orange mb-3">Cloud Migration & Management</h1>
-        <p className="lead text-light opacity-90 mx-auto" style={{ "maxWidth": "800px" }}>
+        <p className="lead text-secondary opacity-90 mx-auto" style={{ "maxWidth": "800px" }}>
           Seamlessly migrate and manage your cloud workloads with Flyhii’s certified cloud experts. We ensure
           cost-efficiency, security, and uninterrupted performance across all major cloud platforms.
         </p>
@@ -92,7 +92,7 @@ export default function ServicePage() {
     </div>
 
     
-    <section className="section flyhii-dark-section py-5" id="cloud-migration">
+    <section className="section bg-light py-5" id="cloud-migration">
       <div className="container">
         
         <div className="row align-items-center mb-5" data-aos="fade-right" data-aos-delay="100">
@@ -100,7 +100,7 @@ export default function ServicePage() {
             <h4 className="fw-bold text-gradient-orange mb-3">
               Overview
             </h4>
-            <p className="text-light">
+            <p className="text-secondary">
               Whether you're modernizing legacy systems or moving from on-premises, our team handles everything from
               strategy to post-deployment optimization. With Flyhii, your transition to the cloud is smooth, secure, and
               future-ready.
@@ -134,7 +134,7 @@ export default function ServicePage() {
         <div className="row align-items-center mb-5" data-aos="fade-right" data-aos-delay="150">
           <div className="col-lg-6 mb-4 mb-lg-0">
             <h4 className="fw-bold text-gradient-orange mb-3"> Tools & Technologies</h4>
-            <p className="text-light">
+            <p className="text-secondary">
               We leverage top-tier cloud-native tools to ensure smooth deployments, automation, monitoring, and
               scalability
               across environments — from infrastructure provisioning to CI/CD pipelines.
@@ -150,7 +150,7 @@ export default function ServicePage() {
         <div className="row align-items-center flex-lg-row-reverse mb-5" data-aos="fade-left" data-aos-delay="150">
           <div className="col-lg-6 mb-4 mb-lg-0">
             <h4 className="fw-bold text-gradient-orange mb-3">Use Cases</h4>
-            <ul className="usecase-list text-light">
+            <ul className="usecase-list text-secondary">
               <li>Enterprise application modernization</li>
               <li>On-premises to AWS/Azure migration</li>
               <li>Hybrid deployment for regulated sectors</li>
@@ -168,19 +168,19 @@ export default function ServicePage() {
           <div className="row gy-4">
             <div className="col-md-3" data-aos="zoom-in" data-aos-delay="100">
               <i className="bi bi-award fs-1 text-orange mb-3"></i>
-              <h6 className="text-light fw-semibold">Certified Multi-Cloud Engineers</h6>
+              <h6 className="text-secondary fw-semibold">Certified Multi-Cloud Engineers</h6>
             </div>
             <div className="col-md-3" data-aos="zoom-in" data-aos-delay="150">
               <i className="bi bi-clock-history fs-1 text-orange mb-3"></i>
-              <h6 className="text-light fw-semibold">24/7 Monitoring & Support</h6>
+              <h6 className="text-secondary fw-semibold">24/7 Monitoring & Support</h6>
             </div>
             <div className="col-md-3" data-aos="zoom-in" data-aos-delay="200">
               <i className="bi bi-lightning-charge fs-1 text-orange mb-3"></i>
-              <h6 className="text-light fw-semibold">Zero Downtime Migration</h6>
+              <h6 className="text-secondary fw-semibold">Zero Downtime Migration</h6>
             </div>
             <div className="col-md-3" data-aos="zoom-in" data-aos-delay="250">
               <i className="bi bi-graph-up fs-1 text-orange mb-3"></i>
-              <h6 className="text-light fw-semibold">Proven Industry Success</h6>
+              <h6 className="text-secondary fw-semibold">Proven Industry Success</h6>
             </div>
           </div>
         </div>
@@ -188,7 +188,7 @@ export default function ServicePage() {
         
         <div className="business-value text-center mt-5" data-aos="fade-up" data-aos-delay="250">
           <h4 className="text-gradient-orange mb-3"><i className="bi bi-rocket-takeoff-fill"></i> Business Value</h4>
-          <p className="text-light opacity-90 mx-auto" style={{ "maxWidth": "700px" }}>
+          <p className="text-secondary opacity-90 mx-auto" style={{ "maxWidth": "700px" }}>
             Unlock scalability, agility, and operational efficiency through cloud architectures designed
             to accelerate business growth and innovation.
           </p>

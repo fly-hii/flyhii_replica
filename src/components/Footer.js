@@ -7,14 +7,19 @@ export default function Footer() {
   const pathname = usePathname();
   const isDarkPage = pathname === "/launch-lab";
 
+  // Hide the footer entirely on the AI chat page
+  if (pathname === "/ai") {
+    return null;
+  }
+
   return (
     <footer id="footer" className="footer position-relative dark-background">
       <div className="container footer-top">
         <div className="row gy-4">
           <div className="col-lg-4 col-md-6 footer-about">
-            <Link href="/" className="logo d-flex align-items-center">
+            <a href="/" className="logo d-flex align-items-center">
               <img src="/assets/img/logo.png" alt="Flyhii Solutions Logo" style={{ maxHeight: "50px", height: "auto", width: "auto", objectFit: "contain" }} />
-            </Link>
+            </a>
             <div className="footer-contact pt-3">
               <p>Flyhii Solutions Private Limited</p>
               <p>
@@ -93,11 +98,7 @@ export default function Footer() {
                   BFSI - Debt Collection
                 </Link>
               </li>
-              <li>
-                <Link href="/launch-lab">
-                  Startups - Launch Lab
-                </Link>
-              </li>
+
             </ul>
           </div>
 

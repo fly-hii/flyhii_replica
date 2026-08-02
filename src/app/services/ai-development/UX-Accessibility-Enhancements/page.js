@@ -89,7 +89,7 @@ export default function ServicePage() {
   <div className="container">
     <div className="section-header text-center mb-5">
       <h2 className="text-gradient-orange fw-bold"> AI-Based UX & Accessibility Enhancements</h2>
-      <p className="text-light opacity-85">
+      <p className="text-secondary opacity-85">
         Make your website smarter, more inclusive, and adaptive with AI-driven UX and accessibility improvements.
       </p>
     </div>
@@ -98,7 +98,7 @@ export default function ServicePage() {
     <div className="row align-items-center gy-4 mb-5">
       <div className="col-lg-6" data-aos="fade-right">
         <h4 className="fw-semibold mb-3">Overview</h4>
-        <p className="text-light opacity-85">
+        <p className="text-secondary opacity-85">
           AI takes user experience to the next level by making your website smarter, more inclusive, and adaptive to different audiences-including those with disabilities.
         </p>
       </div>
@@ -114,7 +114,7 @@ export default function ServicePage() {
     <div className="row align-items-center gy-4 mb-5 flex-lg-row-reverse">
       <div className="col-lg-6" data-aos="fade-left">
         <h4 className="fw-semibold mb-3">How It Works</h4>
-        <ul className="list-unstyled text-light opacity-85">
+        <ul className="list-unstyled text-secondary opacity-85">
           <li><i className="bi bi-check-circle me-2"></i><strong>Voice and Gesture Recognition:</strong> Allows hands-free interaction.</li>
           <li><i className="bi bi-check-circle me-2"></i><strong>AI Visual Search:</strong> Users can search with images instead of text.</li>
           <li><i className="bi bi-check-circle me-2"></i><strong>Adaptive Layouts:</strong> The interface adjusts based on user behavior and device type.</li>
@@ -132,7 +132,7 @@ export default function ServicePage() {
     <div className="row align-items-center gy-4" data-aos="fade-up">
       <div className="col-lg-6" data-aos="fade-right">
         <h4 className="fw-semibold mb-3">Benefits</h4>
-        <ul className="list-unstyled text-light opacity-85">
+        <ul className="list-unstyled text-secondary opacity-85">
           <li><i className="bi bi-check-circle me-2"></i>Expands your audience reach by making your website accessible to all.</li>
           <li><i className="bi bi-check-circle me-2"></i>Increases user satisfaction through personalized interactions.</li>
           <li><i className="bi bi-check-circle me-2"></i>Ensures WCAG and ADA compliance for accessibility standards.</li>

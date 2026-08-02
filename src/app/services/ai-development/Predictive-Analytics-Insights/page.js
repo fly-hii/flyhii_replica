@@ -88,7 +88,7 @@ export default function ServicePage() {
         <div className="container">
           <div className="section-header text-center mb-5">
             <h2 className="text-gradient-orange fw-bold">Predictive Analytics & Insights</h2>
-            <p className="text-light opacity-85">
+            <p className="text-secondary opacity-85">
               Transform your raw data into actionable foresight using AI-driven predictive analytics.
             </p>
           </div>
@@ -97,7 +97,7 @@ export default function ServicePage() {
           <div className="row align-items-center gy-4 mb-5">
             <div className="col-lg-6" data-aos="fade-right">
               <h4 className="fw-semibold mb-3">Overview</h4>
-              <p className="text-light opacity-85">
+              <p className="text-secondary opacity-85">
                 Predictive Analytics turns data into foresight. Our AI models analyze past behavior and live
                 interactions to forecast what customers are likely to do next.
               </p>
@@ -114,7 +114,7 @@ export default function ServicePage() {
           <div className="row align-items-center gy-4 mb-5 flex-lg-row-reverse">
             <div className="col-lg-6" data-aos="fade-left">
               <h4 className="fw-semibold mb-3">How It Works</h4>
-              <ul className="list-unstyled text-light opacity-85">
+              <ul className="list-unstyled text-secondary opacity-85">
                 <li><i className="bi bi-check-circle me-2"></i><strong>Data Mining & Correlation:</strong> Extracts patterns
                   from historical datasets.</li>
                 <li><i className="bi bi-check-circle me-2"></i><strong>Machine Learning Models:</strong> Continuously learns
@@ -137,7 +137,7 @@ export default function ServicePage() {
           <div className="row align-items-center gy-4" data-aos="fade-up">
             <div className="col-lg-6" data-aos="fade-right">
               <h4 className="fw-semibold mb-3">Benefits</h4>
-              <ul className="list-unstyled text-light opacity-85">
+              <ul className="list-unstyled text-secondary opacity-85">
                 <li><i className="bi bi-check-circle me-2"></i>Enables proactive decision-making instead of reactive action.
                 </li>
                 <li><i className="bi bi-check-circle me-2"></i>Enhances marketing ROI through better-targeted campaigns.

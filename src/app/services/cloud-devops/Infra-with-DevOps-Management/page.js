@@ -86,21 +86,21 @@ export default function ServicePage() {
     </div>
     <div className="title-wrapper">
       <h1 className="fw-bold text-gradient-orange mb-3">Infra with DevOps Management</h1>
-      <p className="lead text-light opacity-90 mx-auto" style={{ "maxWidth": "800px" }}>
+      <p className="lead text-secondary opacity-90 mx-auto" style={{ "maxWidth": "800px" }}>
         Accelerate development cycles with Flyhii’s DevOps management solutions. We automate integration, testing, deployment, and monitoring processes to deliver software faster, more reliably, and with fewer errors.
       </p>
     </div>
   </div>
 
   
-  <section className="section flyhii-dark-section py-5" id="devops-management">
+  <section className="section bg-light py-5" id="devops-management">
     <div className="container">
 
       
       <div className="row align-items-center mb-5" data-aos="fade-right" data-aos-delay="100">
         <div className="col-lg-6 mb-4 mb-lg-0">
           <h4 className="fw-bold text-gradient-orange mb-3"> Overview</h4>
-          <p className="text-light">
+          <p className="text-secondary">
             Flyhii streamlines development and operations through automation-first DevOps frameworks. From CI/CD pipelines to monitoring, we ensure your teams deliver faster and deploy smarter with minimal downtime.
           </p>
         </div>
@@ -113,7 +113,7 @@ export default function ServicePage() {
       <div className="row align-items-center flex-lg-row-reverse mb-5" data-aos="fade-left" data-aos-delay="150">
         <div className="col-lg-6 mb-4 mb-lg-0">
           <h4 className="fw-bold text-gradient-orange mb-3"> Key Offerings</h4>
-          <ul className="text-light list-unstyled">
+          <ul className="text-secondary list-unstyled">
             <li><i className="bi bi-git text-orange me-2"></i> CI/CD pipeline setup with GitHub Actions, Jenkins, GitLab CI</li>
             <li><i className="bi bi-box-seam text-orange me-2"></i> Containerization using Docker, orchestration with Kubernetes, AWS ECS/EKS</li>
             <li><i className="bi bi-cloud-upload text-orange me-2"></i> Automated deployment and configuration management</li>
@@ -130,7 +130,7 @@ export default function ServicePage() {
 <div className="row align-items-center mb-5" data-aos="fade-right" data-aos-delay="150">
   <div className="col-lg-6 mb-4 mb-lg-0">
     <h4 className="fw-bold text-gradient-orange mb-3"> Tools & Technologies</h4>
-    <ul className="text-light list-unstyled">
+    <ul className="text-secondary list-unstyled">
       <li><i className="bi bi-check-circle-fill text-gradient-orange me-2"></i> Jenkins</li>
       <li><i className="bi bi-check-circle-fill text-gradient-orange me-2"></i> GitHub Actions</li>
       <li><i className="bi bi-check-circle-fill text-gradient-orange me-2"></i> Docker</li>
@@ -151,7 +151,7 @@ export default function ServicePage() {
       <div className="row align-items-center flex-lg-row-reverse mb-5" data-aos="fade-left" data-aos-delay="150">
         <div className="col-lg-6 mb-4 mb-lg-0">
           <h4 className="fw-bold text-gradient-orange mb-3"> Use Cases</h4>
-          <ul className="text-light list-unstyled">
+          <ul className="text-secondary list-unstyled">
             <li><i className="bi bi-hammer text-orange me-2"></i> Fully automated deployment pipelines</li>
             <li><i className="bi bi-diagram-2 text-orange me-2"></i> Multi-environment CI/CD workflows</li>
             <li><i className="bi bi-arrow-clockwise text-orange me-2"></i> Zero-downtime production releases</li>
@@ -167,17 +167,17 @@ export default function ServicePage() {
       <div className="why-flyhii text-center mt-5" data-aos="fade-up" data-aos-delay="200">
         <h4 className="text-gradient-orange mb-4"><i className="bi bi-stars"></i> Why Choose Flyhii</h4>
         <div className="row gy-4">
-          <div className="col-md-3"><i className="bi bi-code-slash fs-1 text-orange mb-3"></i><h6 className="text-light fw-semibold">Modern DevOps Toolchains</h6></div>
-          <div className="col-md-3"><i className="bi bi-shield-lock fs-1 text-orange mb-3"></i><h6 className="text-light fw-semibold">Secure & Scalable Frameworks</h6></div>
-          <div className="col-md-3"><i className="bi bi-speedometer2 fs-1 text-orange mb-3"></i><h6 className="text-light fw-semibold">Faster Release Cycles</h6></div>
-          <div className="col-md-3"><i className="bi bi-people-fill fs-1 text-orange mb-3"></i><h6 className="text-light fw-semibold">Strong Dev–Ops Collaboration</h6></div>
+          <div className="col-md-3"><i className="bi bi-code-slash fs-1 text-orange mb-3"></i><h6 className="text-secondary fw-semibold">Modern DevOps Toolchains</h6></div>
+          <div className="col-md-3"><i className="bi bi-shield-lock fs-1 text-orange mb-3"></i><h6 className="text-secondary fw-semibold">Secure & Scalable Frameworks</h6></div>
+          <div className="col-md-3"><i className="bi bi-speedometer2 fs-1 text-orange mb-3"></i><h6 className="text-secondary fw-semibold">Faster Release Cycles</h6></div>
+          <div className="col-md-3"><i className="bi bi-people-fill fs-1 text-orange mb-3"></i><h6 className="text-secondary fw-semibold">Strong Dev–Ops Collaboration</h6></div>
         </div>
       </div>
 
       
       <div className="business-value text-center mt-5" data-aos="fade-up" data-aos-delay="250">
         <h4 className="text-gradient-orange mb-3"><i className="bi bi-rocket-takeoff-fill"></i> Business Value</h4>
-        <p className="text-light opacity-90 mx-auto" style={{ "maxWidth": "700px" }}>
+        <p className="text-secondary opacity-90 mx-auto" style={{ "maxWidth": "700px" }}>
           Deliver faster, deploy safer, and scale smarter — ensuring your software delivery pipeline drives business success.
         </p>
 

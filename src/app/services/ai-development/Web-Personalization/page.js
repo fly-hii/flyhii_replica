@@ -91,7 +91,7 @@ export default function ServicePage() {
     
     <div className="section-header text-center mb-5">
       <h2 className="text-gradient-orange fw-bold"> AI-Powered Web Personalization</h2>
-      <p className="text-light opacity-85">
+      <p className="text-secondary opacity-85">
         Transforming static websites into dynamic, user-aware experiences through real-time AI-driven personalization.
       </p>
     </div>
@@ -100,7 +100,7 @@ export default function ServicePage() {
     <div className="row align-items-center gy-4 mb-5">
       <div className="col-lg-6" data-aos="fade-right">
         <h4 className="fw-semibold mb-3">Overview</h4>
-        <p className="text-light opacity-85">
+        <p className="text-secondary opacity-85">
           AI-Powered Web Personalization transforms static websites into dynamic, user-aware experiences.
           By leveraging machine learning algorithms, our system studies real-time user behavior — clicks,
           scrolls, time on page, and interaction patterns — to deliver customized experiences unique to each visitor.
@@ -119,7 +119,7 @@ export default function ServicePage() {
     <div className="row align-items-center gy-4 mb-5 flex-lg-row-reverse">
       <div className="col-lg-6" data-aos="fade-left">
         <h4 className="fw-semibold mb-3">How It Works</h4>
-        <ul className="list-unstyled text-light opacity-85">
+        <ul className="list-unstyled text-secondary opacity-85">
           <li><i className="bi bi-check-circle me-2"></i><strong>Behavioral Modeling:</strong> Tracks and learns from user actions in real-time.</li>
           <li><i className="bi bi-check-circle me-2"></i><strong>Segmentation Intelligence:</strong> Groups users based on interests, goals, and engagement levels.</li>
           <li><i className="bi bi-check-circle me-2"></i><strong>Dynamic Rendering:</strong> Adjusts banners, content blocks, and CTAs based on predictions.</li>
@@ -137,7 +137,7 @@ export default function ServicePage() {
     <div className="row align-items-center gy-4" data-aos="fade-up">
       <div className="col-lg-6" data-aos="fade-right">
         <h4 className="fw-semibold mb-3">Benefits</h4>
-        <ul className="list-unstyled text-light opacity-85">
+        <ul className="list-unstyled text-secondary opacity-85">
           <li><i className="bi bi-check-circle me-2"></i>Boosts conversion rates through hyper-personalized CTAs and recommendations.</li>
           <li><i className="bi bi-check-circle me-2"></i>Increases user retention and session duration.</li>
           <li><i className="bi bi-check-circle me-2"></i>Strengthens brand relevance by aligning content with user intent.</li>

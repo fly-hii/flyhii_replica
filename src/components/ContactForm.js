@@ -2,11 +2,10 @@
 
 import { useState } from "react";
 
-export default function ContactForm() {
+export default function ContactForm({ onClose }) {
   const [formData, setFormData] = useState({
     name: "",
     email: "",
-    subject: "",
     message: "",
   });
   const [status, setStatus] = useState({
@@ -40,7 +39,7 @@ export default function ContactForm() {
 
       if (response.ok && result.success) {
         setStatus({ loading: false, error: "", success: true });
-        setFormData({ name: "", email: "", subject: "", message: "" });
+        setFormData({ name: "", email: "", message: "" });
       } else {
         setStatus({
           loading: false,
@@ -59,88 +58,130 @@ export default function ContactForm() {
   };
 
   return (
-    <div className="contact-form-card-modern">
-      <div className="mb-4">
-        <div className="contact-form-icon-box">
-          <i className="bi bi-chat-dots-fill"></i>
+    <div className="bg-white rounded-3xl p-8 md:p-16 w-full max-w-5xl mx-auto shadow-2xl relative overflow-hidden flex flex-col md:flex-row gap-12 md:gap-24" style={{ boxShadow: "0 25px 50px -12px rgba(0, 0, 0, 0.15)" }}>
+      {/* Left Column */}
+      <div className="flex-1 flex flex-col">
+        <div className="w-20 h-8 bg-gradient-to-r from-[#FE7A27] to-[#FF9854] rounded-full mb-8 shadow-sm"></div>
+        <h2 className="text-5xl md:text-6xl font-medium mb-6 text-black tracking-tight" style={{ fontFamily: "var(--font-poppins), sans-serif", letterSpacing: "-0.02em" }}>
+          Let's chat.
+        </h2>
+
+        {/* Contact Details */}
+        <div className="mt-4 flex flex-col space-y-3">
+          {/* Address */}
+          <div>
+            <h3 className="text-[13px] font-medium tracking-[0.2em] uppercase text-gray-600 mb-1">Address</h3>
+            <p className="text-gray-900 font-medium text-[15px] leading-relaxed max-w-xs">
+              Plot 203, Near Hyd Stories, Siddhi Vinayak Nagar, Telangana 500081
+            </p>
+            <a 
+              href="https://maps.google.com/?q=Flyhii+Solutions+Madhapur+Hyderabad" 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              className="inline-block mt-1.5 text-[11px] font-bold !text-gray-900 tracking-[0.15em] uppercase hover:!text-[#FE7A27] transition-colors"
+            >
+              Google Maps
+            </a>
+          </div>
+
+          {/* Thin Smooth Divider */}
+          <div className="w-full h-[1px] bg-gray-200"></div>
+
+          {/* Contact */}
+          <div>
+            <h3 className="text-[13px] font-medium tracking-[0.2em] uppercase text-gray-600 mb-1">Contact</h3>
+            <p className="text-gray-900 font-medium text-[17px]">+91 6309620343</p>
+          </div>
+
+          {/* Thin Smooth Divider */}
+          <div className="w-full h-[1px] bg-gray-200"></div>
+
+          {/* Email */}
+          <div>
+            <h3 className="text-[13px] font-medium tracking-[0.2em] uppercase text-gray-600 mb-1">Email</h3>
+            <p className="text-gray-900 font-medium text-[17px]">contact@flyhii.in</p>
+          </div>
         </div>
-        <h3 className="font-extrabold text-[#0F172A] text-2xl mb-2" style={{ fontFamily: "var(--font-poppins)" }}>
-          Let's Start a Conversation
-        </h3>
-        <p className="text-slate-600 text-sm leading-relaxed mb-0">
-          Contact Flyhii Solutions for AI, cloud, and enterprise-grade software solutions. Our team is ready to help you innovate and scale.
-        </p>
       </div>
 
-      <form onSubmit={handleSubmit} className="php-email-form">
-        <div className="row g-3 mb-3">
-          <div className="col-md-6">
-            <input
-              type="text"
-              name="name"
-              className="form-control contact-input-modern"
-              placeholder="Your Name"
-              value={formData.name}
-              onChange={handleChange}
-              required
-            />
-          </div>
-          <div className="col-md-6">
-            <input
-              type="email"
-              name="email"
-              className="form-control contact-input-modern"
-              placeholder="Email Address"
-              value={formData.email}
-              onChange={handleChange}
-              required
-            />
-          </div>
-        </div>
-
-        <div className="mb-3">
-          <input
-            type="text"
-            name="subject"
-            className="form-control contact-input-modern"
-            placeholder="What's this about?"
-            value={formData.subject}
-            onChange={handleChange}
-            required
-          />
-        </div>
-
-        <div className="mb-4">
-          <textarea
-            name="message"
-            className="form-control contact-input-modern"
-            rows="4"
-            placeholder="Tell us more about your project..."
-            value={formData.message}
-            onChange={handleChange}
-            required
-          ></textarea>
-        </div>
-
-        <div className="my-3">
-          {status.loading && <div className="loading" style={{ display: "block" }}>Sending your message...</div>}
-          {status.error && (
-            <div className="error-message" style={{ display: "block" }}>
-              {status.error}
-            </div>
-          )}
-          {status.success && (
-            <div className="sent-message" style={{ display: "block" }}>
-              Your message has been sent successfully. We will get back to you within 2-4 hours!
-            </div>
+      {/* Right Column (Form) */}
+      <div className="flex-[1.2] relative">
+        {/* top right dots */}
+        <div className="absolute -top-8 right-0 flex items-center gap-2">
+          <div className="w-8 h-2.5 bg-gray-200 rounded-full"></div>
+          <div className="w-8 h-2.5 bg-gray-200 rounded-full"></div>
+          <div className="w-8 h-2.5 bg-gray-200 rounded-full"></div>
+          {onClose && (
+            <button 
+              onClick={onClose}
+              className="ml-2 w-8 h-8 bg-gray-100 hover:bg-gray-200 flex items-center justify-center text-gray-500 hover:text-[#FE7A27] transition-colors z-50 shadow-sm"
+              style={{ borderRadius: "50%" }}
+              aria-label="Close modal"
+            >
+              <i className="bi bi-x-lg text-[14px]"></i>
+            </button>
           )}
         </div>
 
-        <button type="submit" className="btn-contact-submit" disabled={status.loading}>
-          <span>Send Message</span>
-          <i className="bi bi-[#FE7A27] bi-send-fill ms-1"></i>
-        </button>
-      </form>
+        <form onSubmit={handleSubmit} className="mt-8 md:mt-4 space-y-6">
+          <div className="space-y-6">
+            {/* First Input */}
+            <div>
+              <div className="w-32 h-3 bg-gray-200 rounded-full mb-3"></div>
+              <input
+                type="text"
+                name="name"
+                value={formData.name}
+                onChange={handleChange}
+                placeholder="Name"
+                required
+                className="w-full border border-gray-300 rounded-full px-5 py-3 focus:outline-none focus:border-black transition-colors bg-white text-black h-12"
+              />
+            </div>
+
+            {/* Second Input */}
+            <div>
+              <div className="w-32 h-3 bg-gray-200 rounded-full mb-3"></div>
+              <input
+                type="email"
+                name="email"
+                value={formData.email}
+                onChange={handleChange}
+                placeholder="Email"
+                required
+                className="w-full border border-gray-300 rounded-full px-5 py-3 focus:outline-none focus:border-black transition-colors bg-white text-black h-12"
+              />
+            </div>
+
+            {/* Third Input (Textarea) */}
+            <div>
+              <div className="w-32 h-3 bg-gray-200 rounded-full mb-3"></div>
+              <textarea
+                name="message"
+                value={formData.message}
+                onChange={handleChange}
+                placeholder="Enter Your Message"
+                required
+                rows="4"
+                className="w-full border border-gray-300 rounded-3xl px-5 py-4 focus:outline-none focus:border-black transition-colors bg-white text-black resize-none"
+              ></textarea>
+            </div>
+          </div>
+
+          <div className="pt-2">
+            <button
+              type="submit"
+              className="bg-black text-white px-8 py-3 rounded-full font-medium text-sm hover:bg-gray-800 transition-colors inline-flex items-center justify-center min-w-[160px]"
+              style={{ borderRadius: "9999px" }}
+              disabled={status.loading}
+            >
+              {status.loading ? "Sending..." : "Send message"}
+            </button>
+            {status.error && <p className="text-red-500 mt-3 text-sm font-medium">{status.error}</p>}
+            {status.success && <p className="text-green-500 mt-3 text-sm font-medium">Message sent successfully.</p>}
+          </div>
+        </form>
+      </div>
     </div>
   );
 }

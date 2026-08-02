@@ -1,109 +1,197 @@
 "use client";
 
-import Link from "next/link";
+import SolutionTemplate from "@/components/SolutionTemplate";
 
-export default function Healthcare() {
-  const showCalendar = (e) => {
-    e.preventDefault();
-    const url =
-      "https://calendar.google.com/calendar/appointments/schedules/AcZssZ3GEDCwwu04fEVVL3JLwv3t3kFQ0WkuqKXFa4Qsa7PRknd7iMHZsodXgRfUyy5XoZIPV1kOlGv2?gv=true";
-    window.open(
-      url,
-      "calendarWindow",
-      "width=700,height=700,top=100,left=100"
-    );
-  };
+const pageData = {
+  "brand": "Flyhii",
+  "vertical": "Healthcare",
+  "primaryBuyers": "Chief Medical Officers, VP of Operations, R&D Directors",
+  "hero": {
+    "headline": "From discovery to delivery to *recovery*",
+    "subhead": "Transform patient outcomes and operational efficiency. Flyhii's Healthcare platform accelerates R&D, secures supply chains, and automates patient triage—empowering Medical Officers to deliver care without compromise.",
+    "ctaSoft": "Book a demo",
+    "ctaDirect": "Transform Care →",
+    "trustBadges": [
+      "HIPAA Compliant",
+      "SOC 2",
+      "21 CFR Part 11",
+      "GDPR",
+      "PHI Protected"
+    ]
+  },
+  "socialProof": {
+    "subhead": "Powering innovation for top hospitals and life science firms."
+  },
+  "whyUs": {
+    "headline": "*Compliant* at every layer",
+    "paragraph": "In healthcare, generic AI is a massive liability. Flyhii provides a specialized, HIPAA-compliant intelligence platform that protects PHI while driving clinical and operational breakthroughs.",
+    "cardA": {
+      "heading": "Every operation, one platform",
+      "description": "Unify clinical research data, supply chain metrics, and patient communications securely."
+    },
+    "cardB": {
+      "heading": "Uncompromising PHI protection",
+      "description": "Strict data boundaries ensure patient health information is never compromised or used to train public models."
+    },
+    "statNumber": "30%",
+    "statLabel": "reduction in critical medical supply stockouts."
+  },
+  "capabilities": [
+    {
+      "name": "Discovery Acceleration",
+      "color": "#00e5ff",
+      "introSentence": "Accelerate Life Sciences",
+      "headline": "Analyze vast datasets of genomic sequencing, clinical trial results, and literature.",
+      "description": "The agent identifies patterns and potential drug targets, vastly reducing the early-stage discovery timeline.",
+      "features": [
+        "Genomic Analysis",
+        "Trial Matching",
+        "Data Synthesis",
+        "Secure Processing"
+      ]
+    },
+    {
+      "name": "Supply Chain Resiliency",
+      "color": "#00e5ff",
+      "introSentence": "Never Run Out",
+      "headline": "Predict supply shortages before they impact patient care.",
+      "description": "The system analyzes usage rates, seasonal trends, and global supply chain data to automate procurement and optimize inventory.",
+      "features": [
+        "Predictive Ordering",
+        "Usage Tracking",
+        "Shortage Alerts",
+        "Vendor Sync"
+      ]
+    },
+    {
+      "name": "Remote Care Triage",
+      "color": "#00e5ff",
+      "introSentence": "Route Patients Safely",
+      "headline": "Deploy conversational agents to handle initial symptom collection and administrative questions.",
+      "description": "The system safely routes patients to the appropriate clinical setting based on urgency, fully compliant with care protocols.",
+      "features": [
+        "Symptom Intake",
+        "Clinical Routing",
+        "24/7 Availability",
+        "EHR Integration"
+      ]
+    }
+  ],
+  "transition": {
+    "headline": "Built for the Chief Medical Officer. Designed for the Frontline.",
+    "subhead": "Innovation in healthcare demands absolute security. Flyhii gives leadership airtight HIPAA compliance, and frontline staff the automation they need to focus on patients."
+  },
+  "caseStudy": {
+    "headline": "30% reduction in critical supply stockouts",
+    "tags": [
+      "Regional Health System",
+      "Hospital Network",
+      "5,000+ Beds"
+    ],
+    "stats": [
+      {
+        "value": "30%",
+        "label": "Fewer Stockouts"
+      },
+      {
+        "value": "20%",
+        "label": "Cost Savings"
+      },
+      {
+        "value": "100%",
+        "label": "HIPAA Secure"
+      },
+      {
+        "value": "90-Day",
+        "label": "Rollout"
+      }
+    ],
+    "problem": "A regional health system struggled with volatile medical supply availability, leading to hoarded inventory and occasional critical shortages.",
+    "intervention": "They deployed Flyhii's Healthcare System to connect EHR usage data directly to predictive procurement models.",
+    "outcome": "Stockouts of critical items dropped by 30%, while overall inventory holding costs decreased by 20% due to optimized ordering."
+  },
+  "testimonial": {
+    "quote": "Flyhii didn't just optimize our inventory; it fundamentally *secured our ability to deliver care*. The system predicts our needs before we even realize them.",
+    "attribution": "VP of Operations, Regional Health Network"
+  },
+  "platformSection": {
+    "headline": "The proprietary infrastructure behind every patient outcome",
+    "paragraph": "Flyhii is powered by four unified layers: the Intelligence Layer for AI processing, the Integration Hub for connections, the Security Core for compliance, and the Workflow Engine for execution.",
+    "features": [
+      {
+        "name": "Intelligence Layer",
+        "description": "Clinical NLP and predictive modeling."
+      },
+      {
+        "name": "Integration Hub",
+        "description": "Deep integrations with Epic, Cerner, and ERPs."
+      },
+      {
+        "name": "Security Core",
+        "description": "Absolute PHI protection and HIPAA compliance."
+      },
+      {
+        "name": "Workflow Engine",
+        "description": "Secure patient messaging and procurement alerts."
+      }
+    ]
+  },
+  "complianceSection": {
+    "eyebrow": "HEALTHCARE-GRADE COMPLIANCE",
+    "headline": "What your CISO and Privacy Officers will ask for",
+    "paragraph": "We protect PHI with military-grade encryption and adhere to strict regulatory frameworks for digital health records and clinical trials.",
+    "certs": [
+      {
+        "name": "HIPAA",
+        "status": "Ready"
+      },
+      {
+        "name": "21 CFR Part 11",
+        "status": "Ready"
+      },
+      {
+        "name": "SOC 2 Type II",
+        "status": "Ready"
+      },
+      {
+        "name": "GDPR",
+        "status": "Ready"
+      },
+      {
+        "name": "HITRUST",
+        "status": "In flight"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "type": "Whitepaper",
+      "title": "AI in the Clinical Supply Chain.",
+      "description": "",
+      "cta": "Read Whitepaper"
+    },
+    {
+      "type": "Playbook",
+      "title": "Safe Patient Triage Automation.",
+      "description": "",
+      "cta": "Get Playbook"
+    },
+    {
+      "type": "Report",
+      "title": "2024 Digital Health Security Benchmarks.",
+      "description": "",
+      "cta": "Download Report"
+    }
+  ],
+  "finalCta": {
+    "headline": "From discovery to delivery to *recovery*",
+    "paragraph": "Stop letting operational friction impact care. Deploy Flyhii today and see intelligent, compliant healthcare operations live in week 1.",
+    "ctaSoft": "Book a demo",
+    "ctaDirect": "Transform Care →",
+    "fineprint": "Pilot programs available. Connects securely to your existing EHR."
+  }
+};
 
-  return (
-    <>
-      {/* Page Title */}
-      <div className="page-title">
-        <div className="breadcrumbs">
-          <nav aria-label="breadcrumb">
-            <ol className="breadcrumb">
-              <li className="breadcrumb-item">
-                <Link href="/">
-                  <i className="bi bi-house"></i> Home
-                </Link>
-              </li>
-              <li className="breadcrumb-item">
-                <a href="#">Solutions</a>
-              </li>
-              <li className="breadcrumb-item active current">Healthcare Agent</li>
-            </ol>
-          </nav>
-        </div>
-
-        <div className="title-wrapper text-center">
-          <h1 className="fw-bold text-gradient-orange">Healthcare Agent</h1>
-          <p className="mt-2 lead text-light opacity-90">
-            Intelligent AI solutions for drug discovery acceleration, supply chain tracking, and remote patient care.
-          </p>
-        </div>
-      </div>
-
-      {/* Main Section */}
-      <section className="section py-5 solution-details-section">
-        <div className="container" data-aos="fade-up">
-          <div className="row align-items-center gy-5">
-            {/* Image on the Left */}
-            <div className="col-lg-6" data-aos="fade-right">
-              <div className="solution-image-container position-relative">
-                <img
-                  src="/assets/img/solutions/healthcare_ai_ui.png"
-                  alt="Aethel Healthcare Command Center Dashboard"
-                  className="img-fluid rounded-4 shadow-lg border border-white-10"
-                />
-                <div className="glow-effect"></div>
-              </div>
-            </div>
-
-            {/* Content on the Right */}
-            <div className="col-lg-6" data-aos="fade-left">
-              <div className="solution-content p-4 p-md-5 rounded-4 shadow-lg dark-card">
-                <div className="badge-wrapper mb-3">
-                  <span className="solution-badge">Healthcare - AI Research & Logistics</span>
-                </div>
-                <h2 className="fw-bold text-white mb-3">
-                  Accelerating life sciences and patient monitoring with active AI.
-                </h2>
-                <p className="lead text-light opacity-90 mb-4">
-                  Bring advanced automation and machine learning to medical domains. The Healthcare Agent enables research teams to analyze molecular binding affinity, optimizes pharmaceutical supply logistics with real-time mapping, and supports remote clinics with patient vitals monitoring dashboards.
-                </p>
-                <div className="benefits-list mb-4">
-                  <h5 className="text-white fw-bold mb-3">Key Capabilities</h5>
-                  <ul className="list-unstyled text-light opacity-80">
-                    <li className="mb-2">
-                      <i className="bi bi-check-circle-fill me-2 text-orange"></i>
-                      <strong>Drug Discovery Acceleration:</strong> Models complex molecular bonding profiles to screen drug candidates 10x faster.
-                    </li>
-                    <li className="mb-2">
-                      <i className="bi bi-check-circle-fill me-2 text-orange"></i>
-                      <strong>Pharmaceutical Supply Chain Maps:</strong> Monitors drug distribution lanes, active shipments, and critical vaccine stocks globally.
-                    </li>
-                    <li className="mb-2">
-                      <i className="bi bi-check-circle-fill me-2 text-orange"></i>
-                      <strong>Remote Patient Care Dashboards:</strong> Displays live vitals, oxygen levels, and temperature trends, alerting hospital ward staff.
-                    </li>
-                    <li className="mb-2">
-                      <i className="bi bi-check-circle-fill me-2 text-orange"></i>
-                      <strong>Clinical Workflow Automation:</strong> Auto-transcribes doctor-patient discussions to update electronic health records safely.
-                    </li>
-                  </ul>
-                </div>
-                <div className="ctas-wrapper d-flex gap-3 flex-wrap">
-                  <a href="#" onClick={showCalendar} className="btn btn-orange-theme">
-                    Book a Demo <i className="bi bi-calendar-check ms-2"></i>
-                  </a>
-                  <a href="/#contact" className="btn btn-outline-light rounded-pill px-4">
-                    Join Waitlist
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-    </>
-  );
+export default function Page() {
+  return <SolutionTemplate pageData={pageData} />;
 }

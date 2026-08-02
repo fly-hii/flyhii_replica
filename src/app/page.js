@@ -376,9 +376,9 @@ export default function Home() {
         <div className="container relative z-10">
           <div className="hero-split-container">
             {/* Left Column: Left-aligned content matching BairesDev hero layout */}
-            <div className="w-full max-w-xl lg:max-w-2xl flex flex-col items-start justify-center text-left my-auto">
+            <div className="hero-left-content w-full max-w-xl lg:max-w-2xl flex flex-col items-center lg:items-start justify-center text-center lg:text-left my-auto px-2 sm:px-0">
               {/* Premium Capsule Badge with Static Border */}
-              <div className="flyhii-hero-badge-wrap cursor-pointer hover:scale-105 transition-transform duration-300">
+              <div className="flyhii-hero-badge-wrap cursor-pointer hover:scale-105 transition-transform duration-300 self-center lg:self-start">
                 <Link href="/ai">
                   <div className="flyhii-hero-badge">
                     <span className="ai-pill">AI</span>
@@ -398,28 +398,27 @@ export default function Home() {
               </h1>
 
               {/* Subtext */}
-              <p className="mt-3 text-base md:text-[18px] text-[#545f66] font-medium max-w-xl" style={{ lineHeight: "1.6" }}>
+              <p className="mt-3 text-base md:text-[18px] text-[#545f66] font-medium max-w-xl mx-auto lg:mx-0" style={{ lineHeight: "1.6" }}>
                 Access timezone-aligned, AI-augmented software engineers and enterprise solutions across 100+ technologies.
               </p>
 
-              {/* CTA Button & Dream Product Capsule — ALL IN ONE SINGLE LINE */}
-              <div style={{ marginTop: "32px", display: "flex", alignItems: "center", gap: "12px", flexWrap: "nowrap" }}>
-                <a href="#" onClick={showCalendar} className="btn-orange-theme shadow-none" style={{ whiteSpace: "nowrap", flexShrink: 0 }}>
+              {/* CTA Button & Dream Product Capsule */}
+              <div className="hero-actions mt-8 flex flex-col sm:flex-row flex-wrap items-center justify-center lg:justify-start gap-3 w-full sm:w-auto">
+                <a href="#" onClick={showCalendar} className="btn-orange-theme shadow-none w-full sm:w-auto">
                   Schedule a Call
                 </a>
 
                 {/* Secondary Capsule */}
                 <div
-                  className="cta-dream-capsule cursor-pointer hover:opacity-80 transition-opacity"
-                  style={{ whiteSpace: "nowrap", flexShrink: 0, marginBottom: 0 }}
+                  className="cta-dream-capsule cursor-pointer hover:opacity-80 transition-opacity w-full sm:w-auto justify-center"
                   onClick={() => setIsContactModalOpen(true)}
                 >
                   <span className="sparkle-emoji" style={{ marginRight: "6px" }}>✨</span>
                   <span className="dream-text">Start building your dream product now!</span>
                 </div>
 
-                {/* Social Icons — right beside the capsules */}
-                <div style={{ display: "flex", alignItems: "center", gap: "8px", flexShrink: 0 }}>
+                {/* Social Icons */}
+                <div className="flex items-center gap-2">
                   <a
                     href="https://www.linkedin.com/company/104833704/"
                     target="_blank"

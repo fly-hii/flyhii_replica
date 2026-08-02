@@ -711,6 +711,11 @@
   padding: 0 !important;
 }
 
+.hero-left-content {
+  width: 100%;
+  max-width: 100%;
+}
+
 .hero-split-container {
   display: grid;
   grid-template-columns: 1fr;
@@ -721,6 +726,19 @@
   position: relative;
   z-index: 10;
   width: 100%;
+}
+
+@media (max-width: 767px) {
+  .hero-split-container {
+    gap: 1.5rem;
+    padding-top: 5rem;
+    padding-bottom: 2.25rem;
+  }
+
+  .hero-left-content {
+    padding-left: 0.25rem;
+    padding-right: 0.25rem;
+  }
 }
 
 @media (min-width: 1024px) {
@@ -736,12 +754,21 @@
 .hero-image-wrapper {
   position: relative;
   width: 100%;
+  max-width: 540px;
+  margin: 0 auto;
   border-radius: 24px;
   overflow: hidden;
   box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.12);
   border: 1px solid rgba(0, 0, 0, 0.03);
   background-color: var(--background-color);
   z-index: 2;
+}
+
+@media (min-width: 1024px) {
+  .hero-image-wrapper {
+    max-width: none;
+    margin: 0;
+  }
 }
 
 .hero-split-image {
@@ -799,9 +826,26 @@
 }
 
 /* Secondary Dream Product Capsule Styling - Matching Light Brand Colors */
+.hero-actions {
+  margin-top: 2rem;
+}
+
+.hero-actions .btn-orange-theme,
+.hero-actions .cta-dream-capsule {
+  justify-content: center;
+}
+
+@media (min-width: 640px) {
+  .hero-actions .btn-orange-theme,
+  .hero-actions .cta-dream-capsule {
+    width: auto;
+  }
+}
+
 .cta-dream-capsule {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 0.6rem;
   padding: 0.85rem 1.6rem;
   border-radius: 9999px;

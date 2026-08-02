@@ -88,8 +88,9 @@ export default function Header() {
                   {/* Capabilities Column */}
                   <div className="mega-column">
                     <h6>Capabilities</h6>
+                    <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0 20px' }}>
 
-                    <Link href="/solutions/etl-pipeline-agent" onClick={closeMobileNav} className="mega-menu-item">
+                      <Link href="/solutions/etl-pipeline-agent" onClick={closeMobileNav} className="mega-menu-item">
                       <div className="item-icon-wrapper cap-icon">
                         <i className="bi bi-diagram-3"></i>
                       </div>
@@ -128,6 +129,47 @@ export default function Header() {
                         <span className="item-desc">Omnichannel voice + chat at scale</span>
                       </div>
                     </Link>
+
+                    <Link href="/solutions/law-agent" onClick={closeMobileNav} className="mega-menu-item">
+                      <div className="item-icon-wrapper cap-icon">
+                        <i className="bi bi-briefcase"></i>
+                      </div>
+                      <div className="item-text-wrapper">
+                        <span className="item-title">Law Agent</span>
+                        <span className="item-desc">Automated legal research & compliance</span>
+                      </div>
+                    </Link>
+
+                    <Link href="/solutions/edi-agent" onClick={closeMobileNav} className="mega-menu-item">
+                      <div className="item-icon-wrapper cap-icon">
+                        <i className="bi bi-file-earmark-code"></i>
+                      </div>
+                      <div className="item-text-wrapper">
+                        <span className="item-title">EDI Agent</span>
+                        <span className="item-desc">Seamless electronic data interchange</span>
+                      </div>
+                    </Link>
+
+                    <Link href="/solutions/aqua-agent" onClick={closeMobileNav} className="mega-menu-item">
+                      <div className="item-icon-wrapper cap-icon">
+                        <i className="bi bi-water"></i>
+                      </div>
+                      <div className="item-text-wrapper">
+                        <span className="item-title">Aqua Agent</span>
+                        <span className="item-desc">Water & resource management analytics</span>
+                      </div>
+                    </Link>
+
+                    <Link href="/solutions/trade-agent" onClick={closeMobileNav} className="mega-menu-item">
+                      <div className="item-icon-wrapper cap-icon">
+                        <i className="bi bi-graph-up-arrow"></i>
+                      </div>
+                      <div className="item-text-wrapper">
+                        <span className="item-title">Trade Agent</span>
+                        <span className="item-desc">Intelligent trading & market analysis</span>
+                      </div>
+                    </Link>
+                    </div>
                   </div>
 
                   {/* Industries Column */}

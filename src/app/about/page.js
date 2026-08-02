@@ -59,58 +59,92 @@ export default function AboutPage() {
 
 
             <div style={{ position: "relative" }}>
+              <style>{`
+                .branch-img-hover {
+                  transition: transform 0.4s ease;
+                }
+                .branch-img-hover:hover {
+                  transform: scale(1.05);
+                }
+              `}</style>
 
-              {/* Branch 1: text LEFT / image RIGHT */}
+              {/* Branch 4: text LEFT / image RIGHT */}
               <div className="row align-items-center g-5" style={{ marginBottom: "80px" }}>
                 <div className="col-lg-6" data-aos="fade-right">
                   <div style={{ display: "inline-block", background: "rgba(254,122,39,0.08)", border: "1px solid rgba(254,122,39,0.2)", borderRadius: "9999px", padding: "4px 16px", marginBottom: "14px" }}>
-                    <span style={{ fontSize: "11px", fontWeight: 700, color: "#FE7A27", textTransform: "uppercase", letterSpacing: "0.08em" }}>2023 — Branch 1</span>
+                    <span style={{ fontSize: "11px", fontWeight: 700, color: "#FE7A27", textTransform: "uppercase", letterSpacing: "0.08em" }}>2026 - Branch 4</span>
                   </div>
-                  <h3 style={{ fontSize: "1.7rem", fontWeight: 800, color: "#0F172A", marginBottom: "14px" }}>The Launchpad: Hyderabad HQ</h3>
+                  <h3 style={{ fontSize: "1.7rem", fontWeight: 800, color: "#0F172A", marginBottom: "14px" }}> Research & Innovation Center - Hyderabad </h3>
                   <p style={{ color: "#64748B", lineHeight: 1.75, fontSize: "1rem" }}>
-                    Our journey began in Madhapur, Hyderabad. Plot 203, Siddhi Vinayak Nagar became the birthplace of Flyhii's core AI and cloud engineering practice — where late nights and intense focus sessions laid the foundation for everything we've built.
+                    Our Hyderabad R&D Center at Capital Park serves as the central hub for our innovation and development. Here, our expert teams specialize in advanced AI solutions and cloud engineering, working relentlessly to build scalable, enterprise-grade products that transform businesses globally.
+                    <br /><br />
+                    <strong>Address:</strong> 5th Floor, Capital Park, Ayyappa Society, VIP Hills, Silicon Valley, Madhapur, Hyderabad, Telangana 500081.
                   </p>
                 </div>
                 <div className="col-lg-6" data-aos="fade-left">
                   <div style={{ borderRadius: "24px", overflow: "hidden", boxShadow: "0 25px 50px -10px rgba(0,0,0,0.12)", border: "1px solid #E2E8F0" }}>
-                    <img src="/assets/img/about/about-9.webp" alt="Flyhii HQ Hyderabad" style={{ width: "100%", height: "300px", objectFit: "cover", display: "block" }} />
+                    <img className="branch-img-hover" src="/assets/img/services/Images Capital Park_850x467_01.jpg" alt="Flyhii R&D Center Hyderabad" style={{ width: "100%", height: "300px", objectFit: "cover", display: "block" }} />
                   </div>
                 </div>
               </div>
 
-              {/* Branch 2: IMAGE LEFT / text RIGHT */}
+              {/* Branch 3: IMAGE LEFT / text RIGHT */}
               <div className="row align-items-center g-5" style={{ marginBottom: "80px" }}>
                 <div className="col-lg-6" data-aos="fade-right">
                   <div style={{ borderRadius: "24px", overflow: "hidden", boxShadow: "0 25px 50px -10px rgba(0,0,0,0.12)", border: "1px solid #E2E8F0" }}>
-                    <img src="/assets/img/about/about-square-8.webp" alt="Flyhii Bangalore Hub" style={{ width: "100%", height: "300px", objectFit: "cover", display: "block" }} />
+                    <img className="branch-img-hover" src="/assets/img/services/kakinada.jpeg" alt="Flyhii Product Development Center Kakinada" style={{ width: "100%", height: "300px", objectFit: "cover", display: "block" }} />
                   </div>
                 </div>
                 <div className="col-lg-6" data-aos="fade-left">
-                  <div style={{ display: "inline-block", background: "rgba(2,132,199,0.08)", border: "1px solid rgba(2,132,199,0.2)", borderRadius: "9999px", padding: "4px 16px", marginBottom: "14px" }}>
-                    <span style={{ fontSize: "11px", fontWeight: 700, color: "#0284C7", textTransform: "uppercase", letterSpacing: "0.08em" }}>2024 — Branch 2</span>
+                  <div style={{ display: "inline-block", background: "rgba(5,150,105,0.08)", border: "1px solid rgba(5,150,105,0.2)", borderRadius: "9999px", padding: "4px 16px", marginBottom: "14px" }}>
+                    <span style={{ fontSize: "11px", fontWeight: 700, color: "#059669", textTransform: "uppercase", letterSpacing: "0.08em" }}>2025 — Branch 3</span>
                   </div>
-                  <h3 style={{ fontSize: "1.7rem", fontWeight: 800, color: "#0F172A", marginBottom: "14px" }}>Expansion: Bangalore Innovation Hub</h3>
+                  <h3 style={{ fontSize: "1.7rem", fontWeight: 800, color: "#0F172A", marginBottom: "14px" }}>Product Development Center - Kakinada</h3>
                   <p style={{ color: "#64748B", lineHeight: 1.75, fontSize: "1rem" }}>
-                    As demand surged, we expanded to Bangalore — India's Silicon Valley. This hub specialised in enterprise-scale AI automation, cloud-native DevOps pipelines, and full-stack product engineering, bringing deep fintech and healthtech expertise.
+                    This branch is our dedicated hub for product-based work. Here, our teams focus exclusively on designing, building, and scaling our innovative software products from the ground up.
+                    <br /><br />
+                    <strong>Address:</strong> 16-42-129, First floor, 5th street, Sambamurthy nagar, Kakinada 533001
                   </p>
                 </div>
               </div>
 
-              {/* Branch 3: text LEFT / image RIGHT */}
-              <div className="row align-items-center g-5">
+              {/* Branch 2: text LEFT / image RIGHT */}
+              <div className="row align-items-center g-5" style={{ marginBottom: "80px" }}>
                 <div className="col-lg-6" data-aos="fade-right">
-                  <div style={{ display: "inline-block", background: "rgba(5,150,105,0.08)", border: "1px solid rgba(5,150,105,0.2)", borderRadius: "9999px", padding: "4px 16px", marginBottom: "14px" }}>
-                    <span style={{ fontSize: "11px", fontWeight: 700, color: "#059669", textTransform: "uppercase", letterSpacing: "0.08em" }}>2025 — Branch 3</span>
+                  <div style={{ display: "inline-block", background: "rgba(2,132,199,0.08)", border: "1px solid rgba(2,132,199,0.2)", borderRadius: "9999px", padding: "4px 16px", marginBottom: "14px" }}>
+                    <span style={{ fontSize: "11px", fontWeight: 700, color: "#0284C7", textTransform: "uppercase", letterSpacing: "0.08em" }}>2024 — Branch 2</span>
                   </div>
-                  <h3 style={{ fontSize: "1.7rem", fontWeight: 800, color: "#0F172A", marginBottom: "14px" }}>Global Reach: Remote & International</h3>
+                  <h3 style={{ fontSize: "1.7rem", fontWeight: 800, color: "#0F172A", marginBottom: "14px" }}>Service & Operations Center - Hyderabad</h3>
                   <p style={{ color: "#64748B", lineHeight: 1.75, fontSize: "1rem" }}>
-                    Our third evolution took us beyond borders. With distributed teams across the US, UK, and Middle East, Flyhii became a truly global AI engineering powerhouse — delivering timezone-aligned nearshore talent and 24/7 AI-augmented support worldwide.
+                    This branch is dedicated to our service-based works, focusing on delivering high-quality, specialized client solutions and managing our core service operations effectively.
+                    <br /><br />
+                    <strong>Address:</strong> Siddhi Vinayak Nagar, Madhapur, Serilingapalle (M), Hyderabad, Telangana 500081
                   </p>
                 </div>
                 <div className="col-lg-6" data-aos="fade-left">
                   <div style={{ borderRadius: "24px", overflow: "hidden", boxShadow: "0 25px 50px -10px rgba(0,0,0,0.12)", border: "1px solid #E2E8F0" }}>
-                    <img src="/assets/img/hero_team_photo.png" alt="Flyhii Global Team" style={{ width: "100%", height: "300px", objectFit: "cover", display: "block" }} />
+                    <img className="branch-img-hover" src="/assets/img/services/unnamed.webp" alt="Flyhii Service Operations Hub" style={{ width: "100%", height: "300px", objectFit: "cover", display: "block" }} />
                   </div>
+                </div>
+              </div>
+
+              {/* Branch 1: IMAGE LEFT / text RIGHT */}
+              <div className="row align-items-center g-5">
+                <div className="col-lg-6" data-aos="fade-right">
+                  <div style={{ borderRadius: "24px", overflow: "hidden", boxShadow: "0 25px 50px -10px rgba(0,0,0,0.12)", border: "1px solid #E2E8F0" }}>
+                    <img className="branch-img-hover" src="/assets/img/services/WhatsApp Image 2026-08-02 at 11.45.29.jpeg" alt="Flyhii Headquarters" style={{ width: "100%", height: "300px", objectFit: "cover", display: "block" }} />
+                  </div>
+                </div>
+                <div className="col-lg-6" data-aos="fade-left">
+                  <div style={{ display: "inline-block", background: "rgba(254,122,39,0.08)", border: "1px solid rgba(254,122,39,0.2)", borderRadius: "9999px", padding: "4px 16px", marginBottom: "14px" }}>
+                    <span style={{ fontSize: "11px", fontWeight: 700, color: "#FE7A27", textTransform: "uppercase", letterSpacing: "0.08em" }}>2024 — Branch 1</span>
+                  </div>
+                  <h3 style={{ fontSize: "1.7rem", fontWeight: 800, color: "#0F172A", marginBottom: "14px" }}>Global Headquarters</h3>
+                  <p style={{ color: "#64748B", lineHeight: 1.75, fontSize: "1rem" }}>
+                    This is our main headquarters, where our core vision takes shape. It serves as the primary base for our corporate strategy, executive leadership, and major business operations.
+                    <br /><br />
+                    <strong>Address:</strong> Door No. 2-98, Nandigam, Therlam, Vizianagaram, Andhra Pradesh, 535124
+                  </p>
                 </div>
               </div>
             </div>

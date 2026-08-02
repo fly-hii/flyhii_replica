@@ -44,7 +44,6 @@ const initialColabLogos = [
   { id: 14, src: "/assets/img/colab-companies/aisensy.png", alt: "AiSensy" },
   { id: 15, src: "/assets/img/colab-companies/aws.png", alt: "AWS" },
   { id: 16, src: "/assets/img/colab-companies/azure-removebg-preview.png", alt: "Azure" },
-  { id: 17, src: "/assets/img/colab-companies/customerconnect.png", alt: "Customer Connect" },
   { id: 18, src: "/assets/img/colab-companies/yhii.jpg", alt: "Yhii" },
   { id: 19, src: "/assets/img/colab-companies/agent ai.png", alt: "Agent AI" },
   { id: 20, src: "/assets/img/colab-companies/SpreadB.png", alt: "SpreadB" },
@@ -55,7 +54,15 @@ const initialColabLogos = [
   { id: 25, src: "/assets/img/colab-companies/life.png", alt: "AgentAI Life" },
   { id: 26, src: "/assets/img/colab-companies/pgconnect.jpg", alt: "PG Connect" },
   { id: 27, src: "/assets/img/colab-companies/plankart.jpg", alt: "Plankart" },
-  { id: 28, src: "/assets/img/colab-companies/stocks.png", alt: "AgentAI Stocks" }
+  { id: 28, src: "/assets/img/colab-companies/stocks.png", alt: "AgentAI Stocks" },
+  { id: 29, src: "/assets/img/colab-companies/image (1).png", alt: "Company 1" },
+  { id: 30, src: "/assets/img/colab-companies/image (2).png", alt: "Company 2" },
+  { id: 31, src: "/assets/img/colab-companies/image (3).png", alt: "Company 3" },
+  { id: 32, src: "/assets/img/colab-companies/image (4).png", alt: "Company 4" },
+  { id: 33, src: "/assets/img/colab-companies/image (5).png", alt: "Company 5" },
+  { id: 34, src: "/assets/img/colab-companies/image (6).png", alt: "Company 6" },
+  { id: 35, src: "/assets/img/colab-companies/Co-Linked Group logo design (1)-7ICwr4U8.png", alt: "Co-Linked Group" },
+  { id: 36, src: "/assets/img/colab-companies/Ustav.png", alt: "Ustav" }
 ];
 
 const teamMembersData = [
@@ -95,7 +102,6 @@ const PRODUCTS_DATA = [
   { id: 6, name: "Colabo", category: "Creative", desc: "A freelancing platform exclusively for photographers, connecting professionals with clients for creative projects.", img: "/assets/img/colab-companies/Colabo.png" },
   { id: 7, name: "GetHub", category: "EdTech", desc: "An e-learning and online examination platform, crafted to deliver seamless knowledge sharing and testing experiences.", img: "/assets/img/colab-companies/gethub.png" },
   { id: 8, name: "ATS Circle", category: "Business", desc: "A complete automation application for recruiters and companies — manage recruitment, business processes, and sales in one place.", img: "/assets/img/colab-companies/ats circle.png" },
-  { id: 9, name: "Customer Connect", category: "Business", desc: "Engage and connect with your customers anytime. Customer Connect offers powerful campaign tools for WhatsApp and Email.", img: "/assets/img/colab-companies/customerconnect.png" },
   { id: 10, name: "Playhii", category: "Creative", desc: "Experience movies and shows together, wherever you are. With live chat, video, and audio integration.", img: "/assets/img/colab-companies/yhii.jpg" },
   { id: 11, name: "Kiran Wesley Photography", category: "Creative", desc: "A modern and elegant photography company website that highlights portfolios, services, and booking features.", img: "/assets/img/colab-companies/kiran-photography.png" },
   { id: 12, name: "CloudSelect.AI", category: "AI", desc: "A smart platform that helps businesses select cloud services and set up environments on AWS in the backend.", img: "/assets/img/colab-companies/cloudselectai.png" },
@@ -222,13 +228,13 @@ export default function Home() {
   const [activeWhyUsCard, setActiveWhyUsCard] = useState(1); // 1 = Center card by default
 
   // Dynamic shuffling state for Colab Logos
-  const [colabLogos, setColabLogos] = useState(initialColabLogos);
+  const [brandLogos, setBrandLogos] = useState(initialColabLogos);
   const [fadingIndices, setFadingIndices] = useState([]);
 
   useEffect(() => {
     // Run shuffle every 3 seconds
     const shuffleInterval = setInterval(() => {
-      setColabLogos(prevLogos => {
+      setBrandLogos(prevLogos => {
         const numLogos = prevLogos.length;
         const numToShuffle = 7;
 
@@ -244,7 +250,7 @@ export default function Home() {
 
         // Step 2: Wait for CSS transition (0.6s) then swap and fade in
         setTimeout(() => {
-          setColabLogos(currentLogos => {
+          setBrandLogos(currentLogos => {
             const newLogos = [...currentLogos];
             // Shuffle the chosen items amongst themselves
             const itemsToShuffle = chosenIndices.map(i => newLogos[i]);
@@ -319,14 +325,14 @@ export default function Home() {
 
       // Smooth easing out cubic
       const easeProgress = 1 - Math.pow(1 - progress, 3);
-      
+
       carouselRef.current.style.setProperty("--fan-out", easeProgress);
       if (easeProgress < 1) {
         carouselRef.current.classList.add("fanning-out");
       } else {
         carouselRef.current.classList.remove("fanning-out");
       }
-      
+
       ticking = false;
     };
 
@@ -403,8 +409,8 @@ export default function Home() {
                 </a>
 
                 {/* Secondary Capsule */}
-                <div 
-                  className="cta-dream-capsule cursor-pointer hover:opacity-80 transition-opacity" 
+                <div
+                  className="cta-dream-capsule cursor-pointer hover:opacity-80 transition-opacity"
                   style={{ whiteSpace: "nowrap", flexShrink: 0, marginBottom: 0 }}
                   onClick={() => setIsContactModalOpen(true)}
                 >
@@ -471,7 +477,7 @@ export default function Home() {
             </h3>
           </div>
           <div className="colab-grid">
-            {colabLogos.map((logo, index) => {
+            {brandLogos.map((logo, index) => {
               const isFading = fadingIndices.includes(index);
               return (
                 <div key={logo.id} className="colab-logo-item">
@@ -668,7 +674,7 @@ export default function Home() {
               { name: "Dr. Vamsi Krishna Raja", role: "Director of Research & Innovation", img: "/assets/img/team/vamsi-new-tall.png", imgStyle: { objectPosition: "center bottom", transform: "scale(1.26)" } },
               { name: "Mohan Ganta", role: "CEO & Founder", img: "/assets/img/team/mohan.png", imgStyle: { objectPosition: "center bottom", transform: "scale(1.26)" } },
               { name: "Neharika Vatadi", role: "Chief Operating Officer", img: "/assets/img/team/neharika.png", imgStyle: { objectPosition: "center bottom", transform: "scale(1.15)" } },
-              { name: "Bhavya Pilliboina", role: "HR Manager", img: "/assets/img/team/bhavya.png", imgStyle: { objectPosition: "center bottom", transform: "scale(1.57) translateY(2%)" } },
+              { name: "Bhavya Pilliboina", role: "HR Manager", img: "/assets/img/team/bhavya.png", imgStyle: { objectPosition: "center bottom", transform: "scale(1.19) translateY(4%)" } },
               { name: "Pavan Tirumalasetti", role: "Project Manager", img: "/assets/img/team/PavanT.png", imgStyle: { objectPosition: "center bottom", transform: "scale(1.15)" } },
               { name: "Yaswanth Bonthu", role: "Infra Lead", img: "/assets/img/team/Yawanth.png", imgStyle: { objectPosition: "center bottom", transform: "scale(1.0)" } },
               { name: "Ganesh Datti", role: "DevOps Engineer", img: "/assets/img/team/Ganesh.png", imgStyle: { objectPosition: "center bottom", transform: "scale(1.2)" } },
@@ -832,35 +838,37 @@ export default function Home() {
 
           <div className="row gy-4">
             {[
-              { num: "01", title: "AI Development", desc: "AI-powered product design, research-driven innovation, and AI Agent ecosystems for multiple industries.", popular: true },
-              { num: "02", title: "Product Development", desc: "End-to-end application engineering with full-stack development across AI, Python, Java, and MERN stacks." },
-              { num: "03", title: "Enterprise Services", desc: "Comprehensive maintenance, monitoring, and migration services for enterprise applications and systems." },
-              { num: "04", title: "Cloud Services", desc: "Advanced cloud solutions with AI-powered analytics, automation, and unified monitoring across platforms." },
-              { num: "05", title: "AI Automation", desc: "Customized AI applications for business automation including receipts, invoices, renewals, and workflows." },
-              { num: "06", title: "Research & Innovation", desc: "AI-driven research and development services to foster innovation and enhance product offerings." },
+              { num: "01", title: "AI Development", desc: "AI-powered product design, research-driven innovation, and AI Agent ecosystems for multiple industries.", popular: true, href: "/services/ai-development/ai-product-development" },
+              { num: "02", title: "Product Development", desc: "End-to-end application engineering with full-stack development across AI, Python, Java, and MERN stacks.", href: "/services/product-development" },
+              { num: "03", title: "Enterprise Services", desc: "Comprehensive maintenance, monitoring, and migration services for enterprise applications and systems.", href: "/services/enterprise-solutions" },
+              { num: "04", title: "Cloud Services", desc: "Advanced cloud solutions with AI-powered analytics, automation, and unified monitoring across platforms.", href: "/services/cloud-devops" },
+              { num: "05", title: "AI Automation", desc: "Customized AI applications for business automation including receipts, invoices, renewals, and workflows.", href: "/services/ai-automation-rpa" },
+              { num: "06", title: "Research & Innovation", desc: "AI-driven research and development services to foster innovation and enhance product offerings.", href: "/services/reserach-innovation" },
             ].map((srv, idx) => {
               const isRightAlign = idx >= 3;
               const cardClass = `service-card-new ${isRightAlign ? 'align-right' : 'align-left'}`;
               return (
                 <div key={idx} className="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay={100 * (idx + 1)}>
-                  <div className={cardClass}>
-                    {srv.popular && <div className="service-badge-new">Most Popular</div>}
-                    <h4 className="service-card-title">{srv.title}</h4>
-                    <div
-                      className="service-card-number"
-                      data-aos="fade-up"
-                      data-aos-delay={(100 * (idx + 1)) + 200}
-                      data-aos-duration="1500"
-                      data-aos-easing="ease-out-cubic"
-                    >
-                      {srv.num}
-                    </div>
-                    <div className="service-card-body">
-                      <div className="service-card-content">
-                        <p className="service-card-desc">{srv.desc}</p>
+                  <Link href={srv.href} style={{ textDecoration: 'none', color: 'inherit', display: 'block', height: '100%' }}>
+                    <div className={cardClass}>
+                      {srv.popular && <div className="service-badge-new">Most Popular</div>}
+                      <h4 className="service-card-title">{srv.title}</h4>
+                      <div
+                        className="service-card-number"
+                        data-aos="fade-up"
+                        data-aos-delay={(100 * (idx + 1)) + 200}
+                        data-aos-duration="1500"
+                        data-aos-easing="ease-out-cubic"
+                      >
+                        {srv.num}
+                      </div>
+                      <div className="service-card-body">
+                        <div className="service-card-content">
+                          <p className="service-card-desc">{srv.desc}</p>
+                        </div>
                       </div>
                     </div>
-                  </div>
+                  </Link>
                 </div>
               );
             })}
@@ -1075,9 +1083,9 @@ export default function Home() {
                 </div>
 
                 <div className="cta-wrapper d-flex justify-content-center gap-3 mt-4">
-                  <button 
+                  <button
                     onClick={() => setIsContactModalOpen(true)}
-                    className="btn btn-primary" 
+                    className="btn btn-primary"
                     style={{ borderRadius: "50px", padding: "10px 28px" }}
                   >
                     Start Your Project
@@ -1108,6 +1116,14 @@ export default function Home() {
               <img src="/assets/img/colab-companies/infolumi-removebg-preview.png" alt="Infolumi" />
               <img src="/assets/img/colab-companies/brandcarft.png" alt="Brandcraft" />
               <img src="/assets/img/colab-companies/triaright.png" alt="Triaright" />
+              <img src="/assets/img/colab-companies/image (1).png" alt="Company 1" />
+              <img src="/assets/img/colab-companies/image (2).png" alt="Company 2" />
+              <img src="/assets/img/colab-companies/image (3).png" alt="Company 3" />
+              <img src="/assets/img/colab-companies/image (4).png" alt="Company 4" />
+              <img src="/assets/img/colab-companies/image (5).png" alt="Company 5" />
+              <img src="/assets/img/colab-companies/image (6).png" alt="Company 6" />
+              <img src="/assets/img/colab-companies/Co-Linked Group logo design (1)-7ICwr4U8.png" alt="Co-Linked Group" />
+              <img src="/assets/img/colab-companies/Ustav.png" alt="Ustav" />
 
               {/* Duplicate logos for seamless scroll */}
               <img src="/assets/img/colab-companies/zoho-Photoroom.png" alt="Zoho" />
@@ -1119,6 +1135,14 @@ export default function Home() {
               <img src="/assets/img/colab-companies/infolumi-removebg-preview.png" alt="Infolumi" />
               <img src="/assets/img/colab-companies/brandcarft.png" alt="Brandcraft" />
               <img src="/assets/img/colab-companies/triaright.png" alt="Triaright" />
+              <img src="/assets/img/colab-companies/image (1).png" alt="Company 1" />
+              <img src="/assets/img/colab-companies/image (2).png" alt="Company 2" />
+              <img src="/assets/img/colab-companies/image (3).png" alt="Company 3" />
+              <img src="/assets/img/colab-companies/image (4).png" alt="Company 4" />
+              <img src="/assets/img/colab-companies/image (5).png" alt="Company 5" />
+              <img src="/assets/img/colab-companies/image (6).png" alt="Company 6" />
+              <img src="/assets/img/colab-companies/Co-Linked Group logo design (1)-7ICwr4U8.png" alt="Co-Linked Group" />
+              <img src="/assets/img/colab-companies/Ustav.png" alt="Ustav" />
             </div>
           </div>
         </div>
@@ -1132,7 +1156,7 @@ export default function Home() {
         </div>
 
         <div className="container" data-aos="fade-up">
-          
+
           {/* New Full-Width Contact Form */}
           <div className="mb-12">
             <ContactForm />

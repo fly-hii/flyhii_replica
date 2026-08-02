@@ -7,3 +7,5 @@ while (currentObj = Reflect.getPrototypeOf(currentObj)) {
   Object.getOwnPropertyNames(currentObj).forEach(m => methods.add(m));
 }
 console.log(Array.from(methods));
+
+

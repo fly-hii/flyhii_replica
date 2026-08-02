@@ -1,5 +1,4 @@
 import os
-
 directory = 'src/app/services'
 
 for root, _, files in os.walk(directory):

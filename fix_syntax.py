@@ -4,7 +4,6 @@ filepath = "src/app/services/ai-development/ai-product-development/page.js"
 
 with open(filepath, "r") as f:
     content = f.read()
-
 # Fix the broken style attributes in the AI Experts section
 content = content.replace("style={ width: '50px', height: '50px', objectFit: 'cover', zIndex: 5 } />", "style={{ width: '50px', height: '50px', objectFit: 'cover', zIndex: 5 }} />")
 content = content.replace("style={ width: '50px', height: '50px', objectFit: 'cover', marginLeft: '-15px', zIndex: 4 } />", "style={{ width: '50px', height: '50px', objectFit: 'cover', marginLeft: '-15px', zIndex: 4 }} />")

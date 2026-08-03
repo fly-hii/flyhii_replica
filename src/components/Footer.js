@@ -25,7 +25,7 @@ export default function Footer() {
               <p>
                 Plot No: 203, Near Hyd Stories, Siddhi Vinayak Nagar,
                 <br />
-                Madhapur, Hyderabad, Telangana 500081, India
+                Madhapur, Hyderabad, Telangana 500081, India.
               </p>
               <p className="mt-3">
                 <strong>Phone:</strong> <span>+91 6309620343</span>
@@ -50,11 +50,7 @@ export default function Footer() {
             </div>
           </div>
 
-          <div className="col-lg-2 col-md-3 footer-links">
-            {/* Left empty as per original styling structure if any, or spacer */}
-          </div>
-
-          <div className="col-lg-2 col-md-3 footer-links">
+          <div className="col-lg-2 col-md-3 col-6 footer-links">
             <h4>Quick Links</h4>
             <ul>
               <li>
@@ -75,12 +71,12 @@ export default function Footer() {
             </ul>
           </div>
 
-          <div className="col-lg-2 col-md-3 footer-links">
-            <h4>Our Solutions</h4>
+          <div className="col-lg-2 col-md-3 col-6 footer-links">
+            <h4>Capabilities</h4>
             <ul>
               <li>
-                <Link href="/solutions/gtm-agent">
-                  GTM Agent
+                <Link href="/solutions/etl-pipeline-agent">
+                  ETL Pipeline Agent
                 </Link>
               </li>
               <li>
@@ -94,15 +90,64 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/solutions/debt-collection-agent">
-                  BFSI - Debt Collection
+                <Link href="/solutions/law-agent">
+                  Law Agent
                 </Link>
               </li>
-
+              <li>
+                <Link href="/solutions/recruitment-agent">
+                  Recruitment Agent
+                </Link>
+              </li>
+              <li>
+                <Link href="/solutions/edi-agent">
+                  EDI Agent
+                </Link>
+              </li>
+              <li>
+                <Link href="/solutions/aqua-agent">
+                  Aqua Agent
+                </Link>
+              </li>
+              <li>
+                <Link href="/solutions/trade-agent">
+                  Trade Agent
+                </Link>
+              </li>
             </ul>
           </div>
 
-          <div className="col-lg-2 col-md-3 footer-links">
+          <div className="col-lg-2 col-md-3 col-6 footer-links">
+            <h4>Industries</h4>
+            <ul>
+              <li>
+                <Link href="/solutions/banking">Banking</Link>
+              </li>
+              <li>
+                <Link href="/solutions/healthcare">Healthcare</Link>
+              </li>
+              <li>
+                <Link href="/solutions/real-estate">Real Estate</Link>
+              </li>
+              <li>
+                <Link href="/solutions/fleet-management">Fleet Management</Link>
+              </li>
+              <li>
+                <Link href="/solutions/rnd">Research & Development</Link>
+              </li>
+              <li>
+                <Link href="/solutions/ocean-management">Ocean Management</Link>
+              </li>
+              <li>
+                <Link href="/solutions/insurance">Insurance</Link>
+              </li>
+              <li>
+                <Link href="/solutions/energy-intelligence">Energy Intelligence</Link>
+              </li>
+            </ul>
+          </div>
+
+          <div className="col-lg-2 col-md-3 col-6 footer-links">
             <h4>Resources</h4>
             <ul>
               <li>
@@ -110,12 +155,6 @@ export default function Footer() {
               </li>
               <li>
                 <Link href="/terms">Terms & Conditions</Link>
-              </li>
-              <li>
-                <Link href="/#faq">FAQ</Link>
-              </li>
-              <li>
-                <Link href="/#blog">Blog</Link>
               </li>
               <li>
                 <Link href="/#support">Support</Link>
@@ -131,14 +170,6 @@ export default function Footer() {
           <strong className="px-1 sitename">Flyhii Solutions Private Limited</strong>{" "}
           <span>All Rights Reserved</span>
         </p>
-        <div className="credits">
-          Designed & Developed by{" "}
-          <a href="https://flyhii.in" target="_blank" rel="noopener noreferrer">
-            Flyhii Solutions Private Limited
-          </a>
-          <br />
-          Empowering businesses with AI, cloud, and full-stack innovation.
-        </div>
       </div>
     </footer>
   );

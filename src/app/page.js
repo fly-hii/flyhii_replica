@@ -390,8 +390,8 @@ export default function Home() {
 
               {/* Headline */}
               <h1 className="hero-title font-bold text-[#111111]" style={{ fontFamily: "var(--font-poppins)", letterSpacing: "-0.5px" }}>
-                <span className="block lg:whitespace-nowrap">Accelerate Your Roadmap</span>
-                <span className="block lg:whitespace-nowrap">With Our Vetted Nearshore</span>
+                <span className="block lg:whitespace-nowrap">Build Intelligent Products</span>
+                <span className="block lg:whitespace-nowrap">Accelerate Business Growth</span>
                 <span className={`block text-solid-orange lg:whitespace-nowrap ${fadeState}`}>
                   {rotatingTalents[talentIndex]}
                 </span>

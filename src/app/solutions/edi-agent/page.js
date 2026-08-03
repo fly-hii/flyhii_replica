@@ -944,15 +944,15 @@ export default function EDIAgent() {
         <section style={{ background: "white", padding: "80px 0" }}>
           <div className="container">
             <div className="text-center mb-5" data-aos="fade-up">
-              <h2 style={{ fontSize: "clamp(1.8rem,3vw,2.5rem)", fontWeight: 900, color: B.text1 }}>undefined</h2>
-              <p style={{ color: B.text2, fontSize: "1.05rem", maxWidth: "600px", margin: "10px auto 0" }}>undefined</p>
+              <h2 style={{ fontSize: "clamp(1.8rem,3vw,2.5rem)", fontWeight: 900, color: B.text1 }}>EDI Processing Features</h2>
+              <p style={{ color: B.text2, fontSize: "1.05rem", maxWidth: "600px", margin: "10px auto 0" }}>Advanced capabilities for B2B document exchange.</p>
             </div>
 
             <div className="row g-4">
               {[
-                { step: "01", title: "undefined", icon: "bi-exclamation-triangle", color: "#EF4444", desc: "undefined" },
-                { step: "02", title: "undefined", icon: "bi-cpu", color: B.orange, desc: "undefined" },
-                { step: "03", title: "undefined", icon: "bi-graph-up-arrow", color: "#10B981", desc: "undefined" }
+                { step: "01", title: "Universal Translation", icon: "bi-exclamation-triangle", color: "#EF4444", desc: "Parse X12, EDIFACT, and custom flat files effortlessly." },
+                { step: "02", title: "Automated Routing", icon: "bi-cpu", color: B.orange, desc: "Intelligently route documents based on content rules." },
+                { step: "03", title: "Exception Handling", icon: "bi-graph-up-arrow", color: "#10B981", desc: "Automatically flag and resolve data discrepancies." }
               ].map((c, i) => (
                 <div key={i} className="col-md-4" data-aos="fade-up" data-aos-delay={i * 100}>
                   <div className="etl-hovcard" style={{ background: B.bg, border: `1px solid ${B.border}`, borderRadius: "12px", padding: "30px", height: "100%" }}>

@@ -170,7 +170,15 @@ module.exports = [
           73
         ]
       }
-    }
+    },
+    "featuresTitle": "Aqua Farming Features",
+    "featuresSubtitle": "Powerful capabilities to monitor water quality and optimize yields.",
+    "feature1Title": "Automated Water Testing",
+    "feature1Desc": "Extract and log pH, ammonia, and oxygen levels automatically.",
+    "feature2Title": "AI-Driven Insights",
+    "feature2Desc": "Predictive alerts for adverse water conditions.",
+    "feature3Title": "Yield Optimization",
+    "feature3Desc": "Data-driven feeding schedules for maximum harvest."
   },
   {
     "id": "banking",
@@ -343,7 +351,15 @@ module.exports = [
           260
         ]
       }
-    }
+    },
+    "featuresTitle": "Banking Automation Features",
+    "featuresSubtitle": "Core capabilities that streamline financial operations.",
+    "feature1Title": "KYC Extraction",
+    "feature1Desc": "Instantly pull data from IDs, passports, and utility bills.",
+    "feature2Title": "Fraud Detection",
+    "feature2Desc": "AI algorithms detect anomalies and suspicious patterns.",
+    "feature3Title": "Loan Processing",
+    "feature3Desc": "Automate credit checks and loan application approvals."
   },
   {
     "id": "call-center-voice-agent",
@@ -516,7 +532,15 @@ module.exports = [
           7200
         ]
       }
-    }
+    },
+    "featuresTitle": "Voice AI Features",
+    "featuresSubtitle": "Transform your call center with intelligent automation.",
+    "feature1Title": "Real-time Transcription",
+    "feature1Desc": "Accurately transcribe multi-lingual customer calls on the fly.",
+    "feature2Title": "Intent Recognition",
+    "feature2Desc": "Understand caller requests without confusing phone menus.",
+    "feature3Title": "Automated Resolution",
+    "feature3Desc": "Resolve tier-1 issues without human intervention."
   },
   {
     "id": "edi-agent",
@@ -689,7 +713,15 @@ module.exports = [
           35000
         ]
       }
-    }
+    },
+    "featuresTitle": "EDI Processing Features",
+    "featuresSubtitle": "Advanced capabilities for B2B document exchange.",
+    "feature1Title": "Universal Translation",
+    "feature1Desc": "Parse X12, EDIFACT, and custom flat files effortlessly.",
+    "feature2Title": "Automated Routing",
+    "feature2Desc": "Intelligently route documents based on content rules.",
+    "feature3Title": "Exception Handling",
+    "feature3Desc": "Automatically flag and resolve data discrepancies."
   },
   {
     "id": "energy-intelligence",
@@ -862,7 +894,15 @@ module.exports = [
           570
         ]
       }
-    }
+    },
+    "featuresTitle": "Energy Management Features",
+    "featuresSubtitle": "Optimize consumption and predict grid demand.",
+    "feature1Title": "Smart Meter Integration",
+    "feature1Desc": "Aggregate data from thousands of endpoints in real-time.",
+    "feature2Title": "Demand Forecasting",
+    "feature2Desc": "Predict peak loads and adjust systems proactively.",
+    "feature3Title": "Anomaly Detection",
+    "feature3Desc": "Identify energy leaks and equipment failures instantly."
   },
   {
     "id": "enterprise-strategy-agent",
@@ -1035,7 +1075,15 @@ module.exports = [
           95
         ]
       }
-    }
+    },
+    "featuresTitle": "Strategic Planning Features",
+    "featuresSubtitle": "Data-driven insights for executive decision making.",
+    "feature1Title": "Market Analysis",
+    "feature1Desc": "Synthesize thousands of reports into clear market trends.",
+    "feature2Title": "Competitor Tracking",
+    "feature2Desc": "Monitor competitors' activities and strategic moves.",
+    "feature3Title": "Scenario Modeling",
+    "feature3Desc": "Test business strategies against multiple economic scenarios."
   },
   {
     "id": "fleet-management",
@@ -1208,7 +1256,15 @@ module.exports = [
           17500
         ]
       }
-    }
+    },
+    "featuresTitle": "Fleet Operations Features",
+    "featuresSubtitle": "Comprehensive tools for modern logistics.",
+    "feature1Title": "Telematics Integration",
+    "feature1Desc": "Real-time tracking of vehicle health and location.",
+    "feature2Title": "Route Optimization",
+    "feature2Desc": "AI-calculated paths to minimize fuel and transit time.",
+    "feature3Title": "Predictive Maintenance",
+    "feature3Desc": "Schedule repairs before critical failures occur."
   },
   {
     "id": "healthcare",
@@ -1381,7 +1437,15 @@ module.exports = [
           250
         ]
       }
-    }
+    },
+    "featuresTitle": "Healthcare Data Features",
+    "featuresSubtitle": "Secure and accurate medical record management.",
+    "feature1Title": "Medical Chart Parsing",
+    "feature1Desc": "Extract conditions, vitals, and notes from unstructured text.",
+    "feature2Title": "Billing Automation",
+    "feature2Desc": "Translate clinical notes into accurate ICD/CPT codes.",
+    "feature3Title": "Compliance Checks",
+    "feature3Desc": "Ensure all data handling meets strict HIPAA requirements."
   },
   {
     "id": "insurance",
@@ -1554,7 +1618,15 @@ module.exports = [
           2000
         ]
       }
-    }
+    },
+    "featuresTitle": "Insurance Processing Features",
+    "featuresSubtitle": "Streamline claims and policy administration.",
+    "feature1Title": "Damage Assessment",
+    "feature1Desc": "Analyze repair estimates and photos for accurate payouts.",
+    "feature2Title": "Policy Verification",
+    "feature2Desc": "Instantly verify coverage details against claim reports.",
+    "feature3Title": "Automated Settlement",
+    "feature3Desc": "Process standard claims without manual adjuster review."
   },
   {
     "id": "law-agent",
@@ -1727,7 +1799,15 @@ module.exports = [
           700
         ]
       }
-    }
+    },
+    "featuresTitle": "Legal AI Features",
+    "featuresSubtitle": "Accelerate contract review and legal discovery.",
+    "feature1Title": "Clause Extraction",
+    "feature1Desc": "Identify and categorize critical legal clauses automatically.",
+    "feature2Title": "Risk Scoring",
+    "feature2Desc": "Flag non-standard terms and potential liabilities.",
+    "feature3Title": "Cross-Referencing",
+    "feature3Desc": "Link definitions and related terms across massive documents."
   },
   {
     "id": "ocean-management",
@@ -1900,7 +1980,15 @@ module.exports = [
           28000
         ]
       }
-    }
+    },
+    "featuresTitle": "Ocean Freight Features",
+    "featuresSubtitle": "End-to-end visibility for maritime logistics.",
+    "feature1Title": "BOL Processing",
+    "feature1Desc": "Extract cargo details from complex Bills of Lading.",
+    "feature2Title": "Customs Compliance",
+    "feature2Desc": "Automate the generation of necessary import/export forms.",
+    "feature3Title": "Vessel Tracking",
+    "feature3Desc": "Monitor shipment progress and predict arrival times."
   },
   {
     "id": "real-estate",
@@ -2073,7 +2161,15 @@ module.exports = [
           96
         ]
       }
-    }
+    },
+    "featuresTitle": "Real Estate Features",
+    "featuresSubtitle": "Intelligent property and lease management.",
+    "feature1Title": "Lease Abstraction",
+    "feature1Desc": "Extract critical dates, rent schedules, and clauses.",
+    "feature2Title": "Tenant Screening",
+    "feature2Desc": "Automate background checks and financial verification.",
+    "feature3Title": "Portfolio Analytics",
+    "feature3Desc": "Track occupancy and revenue trends across all properties."
   },
   {
     "id": "rnd",
@@ -2246,7 +2342,15 @@ module.exports = [
           85
         ]
       }
-    }
+    },
+    "featuresTitle": "R&D Acceleration Features",
+    "featuresSubtitle": "Tools to speed up scientific discovery.",
+    "feature1Title": "Literature Review",
+    "feature1Desc": "Parse thousands of scientific papers to find relevant data.",
+    "feature2Title": "Experiment Tracking",
+    "feature2Desc": "Extract methodologies and results from lab notebooks.",
+    "feature3Title": "Data Synthesis",
+    "feature3Desc": "Combine insights from disparate studies into cohesive reports."
   },
   {
     "id": "trade-agent",
@@ -2419,6 +2523,14 @@ module.exports = [
           28
         ]
       }
-    }
+    },
+    "featuresTitle": "Trade Finance Features",
+    "featuresSubtitle": "Secure and fast international trade processing.",
+    "feature1Title": "LC Checking",
+    "feature1Desc": "Verify documents against Letter of Credit rules instantly.",
+    "feature2Title": "UCP 600 Compliance",
+    "feature2Desc": "Ensure all transactions meet international banking standards.",
+    "feature3Title": "Discrepancy Flagging",
+    "feature3Desc": "Highlight errors in trade documents before submission."
   }
 ];

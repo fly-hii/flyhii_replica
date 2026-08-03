@@ -944,15 +944,15 @@ export default function EnterpriseStrategyAgent() {
         <section style={{ background: "white", padding: "80px 0" }}>
           <div className="container">
             <div className="text-center mb-5" data-aos="fade-up">
-              <h2 style={{ fontSize: "clamp(1.8rem,3vw,2.5rem)", fontWeight: 900, color: B.text1 }}>undefined</h2>
-              <p style={{ color: B.text2, fontSize: "1.05rem", maxWidth: "600px", margin: "10px auto 0" }}>undefined</p>
+              <h2 style={{ fontSize: "clamp(1.8rem,3vw,2.5rem)", fontWeight: 900, color: B.text1 }}>Strategic Planning Features</h2>
+              <p style={{ color: B.text2, fontSize: "1.05rem", maxWidth: "600px", margin: "10px auto 0" }}>Data-driven insights for executive decision making.</p>
             </div>
 
             <div className="row g-4">
               {[
-                { step: "01", title: "undefined", icon: "bi-exclamation-triangle", color: "#EF4444", desc: "undefined" },
-                { step: "02", title: "undefined", icon: "bi-cpu", color: B.orange, desc: "undefined" },
-                { step: "03", title: "undefined", icon: "bi-graph-up-arrow", color: "#10B981", desc: "undefined" }
+                { step: "01", title: "Market Analysis", icon: "bi-exclamation-triangle", color: "#EF4444", desc: "Synthesize thousands of reports into clear market trends." },
+                { step: "02", title: "Competitor Tracking", icon: "bi-cpu", color: B.orange, desc: "Monitor competitors' activities and strategic moves." },
+                { step: "03", title: "Scenario Modeling", icon: "bi-graph-up-arrow", color: "#10B981", desc: "Test business strategies against multiple economic scenarios." }
               ].map((c, i) => (
                 <div key={i} className="col-md-4" data-aos="fade-up" data-aos-delay={i * 100}>
                   <div className="etl-hovcard" style={{ background: B.bg, border: `1px solid ${B.border}`, borderRadius: "12px", padding: "30px", height: "100%" }}>

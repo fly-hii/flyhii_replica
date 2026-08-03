@@ -944,15 +944,15 @@ export default function TradeAgent() {
         <section style={{ background: "white", padding: "80px 0" }}>
           <div className="container">
             <div className="text-center mb-5" data-aos="fade-up">
-              <h2 style={{ fontSize: "clamp(1.8rem,3vw,2.5rem)", fontWeight: 900, color: B.text1 }}>undefined</h2>
-              <p style={{ color: B.text2, fontSize: "1.05rem", maxWidth: "600px", margin: "10px auto 0" }}>undefined</p>
+              <h2 style={{ fontSize: "clamp(1.8rem,3vw,2.5rem)", fontWeight: 900, color: B.text1 }}>Trade Finance Features</h2>
+              <p style={{ color: B.text2, fontSize: "1.05rem", maxWidth: "600px", margin: "10px auto 0" }}>Secure and fast international trade processing.</p>
             </div>
 
             <div className="row g-4">
               {[
-                { step: "01", title: "undefined", icon: "bi-exclamation-triangle", color: "#EF4444", desc: "undefined" },
-                { step: "02", title: "undefined", icon: "bi-cpu", color: B.orange, desc: "undefined" },
-                { step: "03", title: "undefined", icon: "bi-graph-up-arrow", color: "#10B981", desc: "undefined" }
+                { step: "01", title: "LC Checking", icon: "bi-exclamation-triangle", color: "#EF4444", desc: "Verify documents against Letter of Credit rules instantly." },
+                { step: "02", title: "UCP 600 Compliance", icon: "bi-cpu", color: B.orange, desc: "Ensure all transactions meet international banking standards." },
+                { step: "03", title: "Discrepancy Flagging", icon: "bi-graph-up-arrow", color: "#10B981", desc: "Highlight errors in trade documents before submission." }
               ].map((c, i) => (
                 <div key={i} className="col-md-4" data-aos="fade-up" data-aos-delay={i * 100}>
                   <div className="etl-hovcard" style={{ background: B.bg, border: `1px solid ${B.border}`, borderRadius: "12px", padding: "30px", height: "100%" }}>

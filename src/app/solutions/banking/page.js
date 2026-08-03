@@ -944,15 +944,15 @@ export default function BankingAgent() {
         <section style={{ background: "white", padding: "80px 0" }}>
           <div className="container">
             <div className="text-center mb-5" data-aos="fade-up">
-              <h2 style={{ fontSize: "clamp(1.8rem,3vw,2.5rem)", fontWeight: 900, color: B.text1 }}>undefined</h2>
-              <p style={{ color: B.text2, fontSize: "1.05rem", maxWidth: "600px", margin: "10px auto 0" }}>undefined</p>
+              <h2 style={{ fontSize: "clamp(1.8rem,3vw,2.5rem)", fontWeight: 900, color: B.text1 }}>Banking Automation Features</h2>
+              <p style={{ color: B.text2, fontSize: "1.05rem", maxWidth: "600px", margin: "10px auto 0" }}>Core capabilities that streamline financial operations.</p>
             </div>
 
             <div className="row g-4">
               {[
-                { step: "01", title: "undefined", icon: "bi-exclamation-triangle", color: "#EF4444", desc: "undefined" },
-                { step: "02", title: "undefined", icon: "bi-cpu", color: B.orange, desc: "undefined" },
-                { step: "03", title: "undefined", icon: "bi-graph-up-arrow", color: "#10B981", desc: "undefined" }
+                { step: "01", title: "KYC Extraction", icon: "bi-exclamation-triangle", color: "#EF4444", desc: "Instantly pull data from IDs, passports, and utility bills." },
+                { step: "02", title: "Fraud Detection", icon: "bi-cpu", color: B.orange, desc: "AI algorithms detect anomalies and suspicious patterns." },
+                { step: "03", title: "Loan Processing", icon: "bi-graph-up-arrow", color: "#10B981", desc: "Automate credit checks and loan application approvals." }
               ].map((c, i) => (
                 <div key={i} className="col-md-4" data-aos="fade-up" data-aos-delay={i * 100}>
                   <div className="etl-hovcard" style={{ background: B.bg, border: `1px solid ${B.border}`, borderRadius: "12px", padding: "30px", height: "100%" }}>

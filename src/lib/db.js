@@ -28,6 +28,21 @@ export async function initDb() {
         created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
       )
     `);
+
+    // Create ETL demo requests table
+    await connection.query(`
+      CREATE TABLE IF NOT EXISTS etl_demo_requests (
+        id INT AUTO_INCREMENT PRIMARY KEY,
+        name VARCHAR(255) NOT NULL,
+        company VARCHAR(255) NOT NULL,
+        email VARCHAR(255) NOT NULL,
+        phone VARCHAR(50),
+        industry VARCHAR(100),
+        doc_type VARCHAR(100),
+        volume VARCHAR(100),
+        created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+      )
+    `);
     
     connection.release();
     console.log("Database tables checked/initialized.");

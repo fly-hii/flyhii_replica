@@ -18,8 +18,7 @@ export default function ServicesPage() {
           overflow: "hidden"
         }}>
           {/* Decorative background elements */}
-          <div style={{ position: "absolute", top: "-100px", left: "-100px", width: "400px", height: "400px", borderRadius: "50%", background: "rgba(254,122,39,0.04)", filter: "blur(60px)", zIndex: 0 }} />
-          <div style={{ position: "absolute", bottom: "-50px", right: "-50px", width: "300px", height: "300px", borderRadius: "50%", background: "rgba(2,132,199,0.04)", filter: "blur(50px)", zIndex: 0 }} />
+          <div style={{ position: "absolute", top: "-80px", right: "-80px", width: "400px", height: "400px", borderRadius: "50%", background: "rgba(254,122,39,0.06)", zIndex: 0 }} />
           
           <div className="container" style={{ position: "relative", zIndex: 1 }}>
             <div style={{ textAlign: "center", maxWidth: "900px", margin: "0 auto" }}>

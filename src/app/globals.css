@@ -1721,18 +1721,21 @@
 .text-gradient-orange {
   background: linear-gradient(135deg, #FE7A27 0%, #FF9854 100%);
   -webkit-background-clip: text;
+  background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
 .text-gradient-blue {
   background: linear-gradient(135deg, #0284C7 0%, #38BDF8 100%);
   -webkit-background-clip: text;
+  background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
 .text-gradient-dark {
   background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
   -webkit-background-clip: text;
+  background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
@@ -2582,6 +2585,7 @@
   margin: 0;
   display: -webkit-box;
   -webkit-line-clamp: 2;
+  line-clamp: 2;
   -webkit-box-orient: vertical;
   overflow: hidden;
   font-family: var(--font-default);
@@ -3002,16 +3006,6 @@ body {
 
 /* 4. Section Paddings and Gaps Scaledown */
 @media (max-width: 768px) {
-
-  .py-5,
-  .pt-5,
-  .pb-5,
-  .mt-5,
-  .mb-5,
-  .my-5 {
-    /* Map Bootstrap's 5 (3rem) down to 3 (1rem) or 4 (1.5rem) on mobile */
-  }
-
   .py-5 {
     padding-top: 2rem !important;
     padding-bottom: 2rem !important;

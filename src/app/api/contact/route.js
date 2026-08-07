@@ -1,5 +1,7 @@
 import { NextResponse } from "next/server";
 import pool, { initDb } from "@/lib/db";
+import fs from "fs/promises";
+import path from "path";
 
 // Flag to track database initialization
 let dbInitialized = false;
@@ -34,12 +36,36 @@ export async function POST(request) {
     }
 
     // Insert the submission details into the contact_submissions table
-    await pool.query(
-      "INSERT INTO contact_submissions (name, email, subject, message) VALUES (?, ?, ?, ?)",
-      [name, email, subject, message]
-    );
-
-    console.log("Contact submission saved to MySQL database:", { name, email, subject, message });
+    try {
+      await pool.query(
+        "INSERT INTO contact_submissions (name, email, subject, message) VALUES (?, ?, ?, ?)",
+        [name, email, subject, message]
+      );
+      console.log("Contact submission saved to MySQL database:", { name, email, subject, message });
+    } catch (dbError) {
+      console.error("MySQL database error, falling back to local JSON file:", dbError);
+      
+      const fallbackFilePath = path.join(process.cwd(), "contact_submissions.json");
+      const newSubmission = {
+        name,
+        email,
+        subject,
+        message,
+        timestamp: new Date().toISOString()
+      };
+      
+      let submissions = [];
+      try {
+        const fileContent = await fs.readFile(fallbackFilePath, 'utf8');
+        submissions = JSON.parse(fileContent);
+      } catch (fileError) {
+        // File might not exist yet, which is fine
+      }
+      
+      submissions.push(newSubmission);
+      await fs.writeFile(fallbackFilePath, JSON.stringify(submissions, null, 2));
+      console.log("Contact submission saved to local JSON file.");
+    }
 
     // Return success to the client
     return NextResponse.json({

@@ -161,7 +161,7 @@ export default function ServicePage() {
                       top: '-40px',
                       height: '240px',
                       width: 'auto',
-                      objectFit: 'cover',
+                      objectFit: 'contain',
                       objectPosition: 'top center',
                       filter: 'grayscale(100%)',
                       zIndex: 0

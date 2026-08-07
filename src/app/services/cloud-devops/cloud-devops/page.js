@@ -232,9 +232,9 @@ export default function ServicePage() {
                   We help organizations move from experimentation to execution, transforming AI prototypes into production-ready solutions. Backed by deep expertise, our teams deliver enterprise-grade solutions that integrate with your existing systems.
                 </p>
                 <div style={{ display: 'flex' }}>
-                  <Link href="/#contact" className="btn text-white fw-bold px-5 py-3 rounded-pill shadow-sm border-0" style={{ backgroundColor: '#10B981', fontSize: '1.05rem' }}>
+                  <a href="#" onClick={(e) => { e.preventDefault(); setShowContact(true); }} className="btn text-white fw-bold px-5 py-3 rounded-pill shadow-sm border-0" style={{ backgroundColor: '#10B981', fontSize: '1.05rem' }}>
                     Speak With Our Team
-                  </Link>
+                  </a>
                 </div>
               </div>
 

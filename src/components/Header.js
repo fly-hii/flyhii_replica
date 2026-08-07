@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
@@ -11,6 +11,14 @@ export default function Header() {
   const [mobileNavActive, setMobileNavActive] = useState(false);
   const [solutionsActive, setSolutionsActive] = useState(false);
   const [moreActive, setMoreActive] = useState(false);
+  const [currentHash, setCurrentHash] = useState("");
+
+  useEffect(() => {
+    setCurrentHash(window.location.hash);
+    const onHashChange = () => setCurrentHash(window.location.hash);
+    window.addEventListener("hashchange", onHashChange);
+    return () => window.removeEventListener("hashchange", onHashChange);
+  }, [pathname]); // also trigger on pathname change since hashchange doesn't fire on router.push without hash
 
   const toggleMobileNav = () => {
     setMobileNavActive(!mobileNavActive);
@@ -65,21 +73,21 @@ export default function Header() {
         <nav id="navmenu" className="navmenu">
           <ul>
             <li>
-              <Link href="/#hero" onClick={closeMobileNav}>Home</Link>
+              <Link href="/#hero" onClick={() => { closeMobileNav(); setCurrentHash(''); }} style={pathname === '/' && currentHash !== '#contact' ? { color: '#FE7A27', textDecoration: 'none' } : {}}>Home</Link>
             </li>
 
             <li>
-              <Link href="/about" onClick={closeMobileNav}>About</Link>
+              <Link href="/about" onClick={closeMobileNav} style={pathname === '/about' ? { color: '#FE7A27', textDecoration: 'none' } : {}}>About</Link>
             </li>
 
             <li>
-              <Link href="/services" onClick={closeMobileNav}>Services</Link>
+              <Link href="/services" onClick={closeMobileNav} style={pathname?.startsWith('/services') ? { color: '#FE7A27', textDecoration: 'none' } : {}}>Services</Link>
             </li>
 
 
             {/* Solutions Mega Dropdown */}
             <li className={`dropdown mega-dropdown ${solutionsActive ? "active" : ""}`}>
-              <a href="#" onClick={toggleSolutionsMobile}>
+              <a href="#" onClick={toggleSolutionsMobile} style={pathname?.startsWith('/solutions') ? { color: '#FE7A27', textDecoration: 'none' } : {}}>
                 <span>Solutions</span>
               </a>
               <div className={`mega-dropdown-menu solutions-mega-menu ${solutionsActive ? "show" : ""}`}>
@@ -269,7 +277,7 @@ export default function Header() {
 
             {/* More Mega Dropdown */}
             <li className={`dropdown mega-dropdown ${moreActive ? "active" : ""}`}>
-              <a href="#" onClick={toggleMoreMobile}>
+              <a href="#" onClick={toggleMoreMobile} style={pathname?.startsWith('/more') ? { color: '#FE7A27', textDecoration: 'none' } : {}}>
                 <span>More</span>
               </a>
               <div className={`mega-dropdown-menu more-mega-menu ${moreActive ? "show" : ""}`}>
@@ -338,7 +346,7 @@ export default function Header() {
             </li>
 
             <li>
-              <Link href="/#contact" onClick={closeMobileNav}>Contact</Link>
+              <Link href="/#contact" onClick={() => { closeMobileNav(); setCurrentHash('#contact'); }} style={currentHash === '#contact' ? { color: '#FE7A27', textDecoration: 'none' } : {}}>Contact</Link>
             </li>
           </ul>
           <i

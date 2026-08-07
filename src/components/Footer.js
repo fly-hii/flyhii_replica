@@ -38,9 +38,6 @@ export default function Footer() {
               <a href="https://twitter.com/flyhii" target="_blank" rel="noopener noreferrer">
                 <i className="bi bi-twitter-x"></i>
               </a>
-              <a href="https://facebook.com/flyhii" target="_blank" rel="noopener noreferrer">
-                <i className="bi bi-facebook"></i>
-              </a>
               <a href="https://instagram.com/flyhiipvtltd" target="_blank" rel="noopener noreferrer">
                 <i className="bi bi-instagram"></i>
               </a>

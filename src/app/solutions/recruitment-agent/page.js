@@ -648,6 +648,7 @@ function Dashboard({ ind }) {
 export default function RecruitmentAgentPage() {
   const [tab, setTab] = useState("tech");
   const [step, setStep] = useState(0);
+  const [isAutoPlay, setIsAutoPlay] = useState(true);
   const [scanned, setScanned] = useState(0);
   const [toast, setToast] = useState(null);
   const [form, setForm] = useState({ name: "", company: "", email: "", phone: "", industry: "", docType: "", volume: "" });
@@ -715,6 +716,7 @@ export default function RecruitmentAgentPage() {
 
   // Auto-advance through the pipeline steps
   useEffect(() => {
+    if (!isAutoPlay) return;
     let t;
     if (step === 0) {
       t = setTimeout(() => setStep(1), 4000); // Wait on Source Candidate
@@ -1058,7 +1060,7 @@ export default function RecruitmentAgentPage() {
             {/* Industry Tabs */}
             <div style={{ display: "flex", justifyContent: "center", gap: "8px", marginBottom: "28px", overflowX: "auto" }}>
               {Object.entries(INDUSTRIES).map(([key, v]) => (
-                <button key={key} className="etl-tabbtn" onClick={() => { setTab(key); setStep(0); setScanned(0); }} style={{
+                <button key={key} className="etl-tabbtn" onClick={() => { setIsAutoPlay(false); setTab(key); setStep(0); setScanned(0); }} style={{
                   display: "flex", alignItems: "center", gap: "7px", padding: "10px 22px", border: "none", borderRadius: "50px",
                   background: tab === key ? `rgba(254,122,39,0.1)` : "transparent",
                   color: tab === key ? B.orange : B.text3, fontWeight: tab === key ? 700 : 600, fontSize: "0.88rem", cursor: "pointer", whiteSpace: "nowrap",
@@ -1077,7 +1079,7 @@ export default function RecruitmentAgentPage() {
                 { s: 2, label: "Candidate Tracker", icon: "bi-table" },
                 { s: 3, label: "Analytics", icon: "bi-bar-chart-line" },
               ].map((btn, i) => (
-                <button key={i} className="etl-stepbtn" onClick={() => { setStep(btn.s); if (btn.s === 1) setScanned(0); }} style={{
+                <button key={i} className="etl-stepbtn" onClick={() => { setIsAutoPlay(false); setStep(btn.s); if (btn.s === 1) setScanned(0); }} style={{
                   flex: 1, display: "flex", alignItems: "center", justifyContent: "center", gap: "8px", padding: "10px 20px",
                   border: `none`, borderRadius: "50px",
                   background: step === btn.s ? B.orange : "transparent",
@@ -1118,7 +1120,7 @@ export default function RecruitmentAgentPage() {
                         </div>
                       ))}
                     </div>
-                    <button onClick={() => setStep(1)} className="etl-primary" style={{ width: "100%", background: B.orange, color: "white", border: "none", borderRadius: "8px", padding: "14px", fontWeight: 800, fontSize: "0.95rem", cursor: "pointer", display: "flex", alignItems: "center", justifyContent: "center", gap: "8px", boxShadow: `0 8px 20px rgba(254,122,39,0.3)` }}>
+                    <button onClick={() => { setIsAutoPlay(false); setStep(1); }} className="etl-primary" style={{ width: "100%", background: B.orange, color: "white", border: "none", borderRadius: "8px", padding: "14px", fontWeight: 800, fontSize: "0.95rem", cursor: "pointer", display: "flex", alignItems: "center", justifyContent: "center", gap: "8px", boxShadow: `0 8px 20px rgba(254,122,39,0.3)` }}>
                       <i className="bi bi-cpu-fill" />Start AI Screening
                     </button>
                     <p style={{ color: B.text3, fontSize: "0.75rem", textAlign: "center", marginTop: "10px" }}>
@@ -1162,7 +1164,7 @@ export default function RecruitmentAgentPage() {
                   <span style={{ fontSize: "0.82rem", fontWeight: 600, color: B.green }}>
                     Screening complete — {ind.document.fields.length} signals captured with 99.8% confidence. Validated and ready.
                   </span>
-                  <button onClick={() => setStep(3)} style={{ marginLeft: "auto", background: B.orange, color: "white", border: "none", borderRadius: "5px", padding: "5px 16px", fontSize: "0.78rem", fontWeight: 700, cursor: "pointer" }}>
+                  <button onClick={() => { setIsAutoPlay(false); setStep(3); }} style={{ marginLeft: "auto", background: B.orange, color: "white", border: "none", borderRadius: "5px", padding: "5px 16px", fontSize: "0.78rem", fontWeight: 700, cursor: "pointer" }}>
                     View Analytics →
                   </button>
                 </div>

@@ -123,10 +123,29 @@ export default function LaunchLab() {
     setFormData({ ...formData, [e.target.name]: e.target.value });
   };
 
-  const handleFormSubmit = (e) => {
+  const [isSubmitting, setIsSubmitting] = useState(false);
+
+  const handleFormSubmit = async (e) => {
     e.preventDefault();
     if (formData.name && formData.college && formData.email) {
-      setSubmitted(true);
+      setIsSubmitting(true);
+      try {
+        const res = await fetch("/api/launch-lab", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(formData)
+        });
+        if (res.ok) {
+          setSubmitted(true);
+        } else {
+          alert("Failed to submit request. Please try again.");
+        }
+      } catch (err) {
+        console.error("Submission error:", err);
+        alert("An error occurred. Please try again.");
+      } finally {
+        setIsSubmitting(false);
+      }
     }
   };
 
@@ -1105,8 +1124,8 @@ export default function LaunchLab() {
                       />
                     </div>
 
-                    <button type="submit" className="btn btn-primary w-100 py-3.5 font-bold rounded-xl shadow-md hover:scale-[1.02] transition-transform" style={{ background: "#FE7A27", borderColor: "#FE7A27" }}>
-                      Submit Partner Request <i className="bi bi-chevron-right ms-1"></i>
+                    <button disabled={isSubmitting} type="submit" className="btn btn-primary w-100 py-3.5 font-bold rounded-xl shadow-md hover:scale-[1.02] transition-transform" style={{ background: "#FE7A27", borderColor: "#FE7A27", opacity: isSubmitting ? 0.7 : 1 }}>
+                      {isSubmitting ? "Submitting..." : <><>Submit Partner Request</> <i className="bi bi-chevron-right ms-1"></i></>}
                     </button>
                   </form>
                 )}

@@ -1,9 +1,12 @@
 "use client";
 
+import { useState } from "react";
 import Header from "@/components/Header";
 import Link from "next/link";
+import ContactForm from "@/components/ContactForm";
 
 export default function ServicesPage() {
+  const [showContact, setShowContact] = useState(false);
   return (
     <>
       <Header />
@@ -103,9 +106,9 @@ export default function ServicesPage() {
                   We help organizations move from experimentation to execution, transforming AI prototypes into production-ready solutions. Backed by deep expertise, our teams deliver enterprise-grade solutions that integrate with your existing systems.
                 </p>
                 <div style={{ display: 'flex' }}>
-                  <Link href="/#contact" className="btn text-white fw-bold px-5 py-3 rounded-pill shadow-sm border-0" style={{ backgroundColor: '#10B981', fontSize: '1.05rem' }}>
+                  <a href="#" onClick={(e) => { e.preventDefault(); setShowContact(true); }} className="btn text-white fw-bold px-5 py-3 rounded-pill shadow-sm border-0" style={{ backgroundColor: '#10B981', fontSize: '1.05rem' }}>
                     Speak With Our Team
-                  </Link>
+                  </a>
                 </div>
               </div>
 
@@ -334,6 +337,15 @@ export default function ServicesPage() {
         </section>
 
       </main>
+
+      {/* Contact Form Modal */}
+      {showContact && (
+        <div className="fixed inset-0 z-[9999] flex items-center justify-center bg-black/60 backdrop-blur-sm p-4 overflow-y-auto">
+          <div className="relative w-full max-w-5xl my-8">
+            <ContactForm onClose={() => setShowContact(false)} />
+          </div>
+        </div>
+      )}
     </>
   );
 }

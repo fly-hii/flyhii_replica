@@ -44,6 +44,19 @@ export async function initDb() {
       )
     `);
     
+    // Create Launch Lab requests table
+    await connection.query(`
+      CREATE TABLE IF NOT EXISTS launch_lab_requests (
+        id INT AUTO_INCREMENT PRIMARY KEY,
+        college VARCHAR(255) NOT NULL,
+        name VARCHAR(255) NOT NULL,
+        email VARCHAR(255) NOT NULL,
+        phone VARCHAR(50),
+        role VARCHAR(100),
+        created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+      )
+    `);
+
     connection.release();
     console.log("Database tables checked/initialized.");
   } catch (error) {

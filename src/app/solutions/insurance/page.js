@@ -1,4 +1,6 @@
 "use client";
+import KickOffSection from "@/components/KickOffSection";
+
 
 import ContactForm from "@/components/ContactForm";
 import Header from "@/components/Header";
@@ -1287,6 +1289,8 @@ export default function InsuranceAgent() {
         </section>
 
       </main>
-    </>
+    
+      <KickOffSection title="Kick off your project in 2-4 weeks." />
+</>
   );
 }

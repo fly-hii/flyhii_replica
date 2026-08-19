@@ -1,4 +1,6 @@
 "use client";
+import KickOffSection from "@/components/KickOffSection";
+
 
 import ContactForm from "@/components/ContactForm";
 import Header from "@/components/Header";
@@ -1505,6 +1507,8 @@ export default function ETLProductPage() {
           .etl-form-grid { grid-template-columns:1fr !important; }
         }
       `}</style>
-    </>
+    
+      <KickOffSection title="Kick off your project in 2-4 weeks." />
+</>
   );
 }

@@ -1,4 +1,6 @@
 "use client";
+import KickOffSection from "@/components/KickOffSection";
+
 
 import { useState } from "react";
 import Link from "next/link";
@@ -145,6 +147,8 @@ export default function ServicePage() {
         </div>
       </div>
     </section>
-    </>
+    
+      <KickOffSection title="Kick off your project in 2-4 weeks." />
+</>
   );
 }

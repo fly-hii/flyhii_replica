@@ -49,6 +49,7 @@ export default function RootLayout({ children }) {
   return (
     <html
       lang="en"
+      data-scroll-behavior="smooth"
       className={`${roboto.variable} ${poppins.variable} ${quicksand.variable} h-full`}
     >
       <head>
@@ -60,7 +61,7 @@ export default function RootLayout({ children }) {
         <link href="/assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet" />
         <link href="/assets/vendor/aos/aos.css" rel="stylesheet" />
         <link href="/assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet" />
-        <link href="/assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet" />
+
 
         {/* Main CSS File */}
         <link href="/assets/css/main.css?v=1.2" rel="stylesheet" />
@@ -99,10 +100,7 @@ export default function RootLayout({ children }) {
           src="/assets/vendor/swiper/swiper-bundle.min.js"
           strategy="afterInteractive"
         />
-        <Script
-          src="/assets/vendor/glightbox/js/glightbox.min.js"
-          strategy="afterInteractive"
-        />
+
       </body>
     </html>
   );

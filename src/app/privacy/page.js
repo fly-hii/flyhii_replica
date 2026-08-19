@@ -1,8 +1,14 @@
+"use client";
 import Link from "next/link";
+import { useEffect } from "react";
 
 export default function Privacy() {
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
+
   return (
-    <section id="privacy" className="privacy section">
+    <section id="privacy" className="privacy section" style={{ paddingTop: '120px' }}>
       <div className="container" data-aos="fade-up">
         {/* Header */}
         <div className="privacy-header" data-aos="fade-up">

@@ -7,8 +7,8 @@ export default function AosInit() {
   const initAos = () => {
     if (typeof window !== "undefined" && window.AOS) {
       window.AOS.init({
-        duration: 600,
-        easing: "ease-in-out",
+        duration: 800,
+        easing: "ease-out-cubic",
         once: true,
         mirror: false,
       });

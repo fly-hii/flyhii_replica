@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import pool, { initDb } from "@/lib/db";
 import fs from "fs/promises";
 import path from "path";
+import os from "os";
 
 // Flag to track database initialization
 let dbInitialized = false;
@@ -45,7 +46,7 @@ export async function POST(request) {
     } catch (dbError) {
       console.error("MySQL database error, falling back to local JSON file:", dbError);
       
-      const fallbackFilePath = path.join(process.cwd(), "contact_submissions.json");
+      const fallbackFilePath = path.join(os.tmpdir(), "contact_submissions.json");
       const newSubmission = {
         name,
         email,

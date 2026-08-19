@@ -4213,8 +4213,12 @@ section,
 }
 
 .privacy .privacy-header .header-content .last-updated {
+  display: inline-block;
+  padding: 8px 20px;
+  background-color: color-mix(in srgb, var(--accent-color), transparent 90%);
+  border-radius: 30px;
+  color: var(--accent-color);
   font-size: 0.95rem;
-  color: color-mix(in srgb, var(--default-color), transparent 40%);
   margin-bottom: 20px;
 }
 

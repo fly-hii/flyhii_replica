@@ -1,6 +1,13 @@
+"use client";
+import { useEffect } from "react";
+
 export default function Terms() {
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
+
   return (
-    <section id="terms-of-service" className="terms-of-service section">
+    <section id="terms-of-service" className="terms-of-service section" style={{ paddingTop: '120px' }}>
       <div className="container" data-aos="fade-up">
         {/* Page Header */}
         <div className="tos-header text-center" data-aos="fade-up">

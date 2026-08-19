@@ -678,10 +678,10 @@ export default function Home() {
               { name: "Yaswanth Bonthu", role: "Infra Lead", img: "/assets/img/team/Yawanth.png", imgStyle: { objectPosition: "center bottom", transform: "scale(1.1)" } },
               { name: "Ganesh Datti", role: "DevOps Engineer", img: "/assets/img/team/ganesh.png", imgStyle: { objectPosition: "center bottom", transform: "scale(1.0)" } },
               { name: "Veera Chakradhar Pampanaboyina", role: "Associate Software Engineer", img: "/assets/img/team/Veera.png", imgStyle: { objectPosition: "center bottom", transform: "scale(1.0)" } },
-              { name: "Sai Sathish Dunna", role: "Associate Software Engineer", img: "/assets/img/team/Sathish.png", imgStyle: { objectPosition: "center bottom", transform: "scale(1.18)" } },
-              { name: "Sai Munjeti", role: "Associate Software Engineer", img: "/assets/img/team/Sai.png", imgStyle: { objectPosition: "center bottom", transform: "scale(1.0)" } },
+              { name: "Sai Sathish Dunna", role: "Associate Software Engineer", img: "/assets/img/team/Sathish.png", imgStyle: { objectPosition: "center bottom", transform: "scale(1.0)" } },
+              { name: "Sai Munjeti", role: "Associate Software Engineer", img: "/assets/img/team/Sai.png", imgStyle: { objectPosition: "center bottom", transform: "scale(1.12)" } },
               { name: "Aravind Bontha", role: "Associate Software Engineer", img: "/assets/img/team/Aravind.png", imgStyle: { objectPosition: "center bottom", transform: "scale(1.2)" } },
-              { name: "Nandini Mannam", role: "Quality Assurance", img: "/assets/img/team/Nandhini Mannam.png", imgStyle: { objectPosition: "center bottom", transform: "scale(0.98) translateY(6%)" } },
+              { name: "Nandini Mannam", role: "Quality Assurance", img: "/assets/img/team/Nandhini Mannam.png", imgStyle: { objectPosition: "center bottom", transform: "scale(1.21) translateY(6%)" } },
             ].map((member, idx) => {
               // First two in a row of 4 come from left (fade-right)
               // Last two in a row of 4 come from right (fade-left)

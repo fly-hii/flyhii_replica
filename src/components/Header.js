@@ -70,7 +70,7 @@ export default function Header() {
           <img src="/assets/img/logo.png" alt="Flyhii Solutions Logo" style={{ maxHeight: "52px", height: "auto", width: "auto", objectFit: "contain" }} />
         </a>
 
-        <nav id="navmenu" className="navmenu">
+        <nav id="navmenu" className="navmenu" style={{ margin: "0 auto" }}>
           <ul>
             <li>
               <Link href="/#hero" onClick={() => { closeMobileNav(); setCurrentHash(''); }} style={pathname === '/' && currentHash !== '#contact' ? { color: '#FE7A27', textDecoration: 'none' } : {}}>Home</Link>
@@ -355,10 +355,6 @@ export default function Header() {
             onClick={toggleMobileNav}
           ></i>
         </nav>
-
-        <a className="btn-getstarted" href="#" onClick={showCalendar}>
-          Schedule a Demo
-        </a>
       </div>
     </header>
   );

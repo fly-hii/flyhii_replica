@@ -128,7 +128,7 @@ export default function ServicePage() {
             <div className="col-lg-6 pe-lg-5">
               <div className="d-flex align-items-start">
                 <span className="text-orange me-3" style={{ fontSize: '4rem', lineHeight: '0.8', fontFamily: 'serif', fontWeight: 'bold', color: '#ff7a00' }}>
-                  “
+                  â€œ
                 </span>
                 <h2 className="fw-bold text-dark m-0" style={{ fontSize: '2rem', lineHeight: '1.4' }}>
                   Their engineers perform at very high standards. We've had a strong relationship for almost 7 years."
@@ -173,7 +173,7 @@ export default function ServicePage() {
                   {/* Content over the gradient */}
                   <div className="position-relative" style={{ zIndex: 1, width: '60%' }}>
                     <h5 className="fw-bold text-dark mb-1" style={{ fontSize: '1.25rem' }}>Bhavya Pilliboina</h5>
-                    <p className="text-secondary small mb-3">HR Manager</p>
+                    <p className="text-secondary small mb-3">HR Manager · Team Perspective</p>
                     <div className="company-logo text-danger fw-bold fs-5">
                       <i className="bi bi-layers-fill me-2"></i>Flyhii
                     </div>
@@ -182,7 +182,7 @@ export default function ServicePage() {
 
                 <div className="mt-3 text-end w-100 pe-2">
                   <a href="#" onClick={(e) => { e.preventDefault(); setShowVideo(true); }} className="text-dark text-decoration-none fw-semibold">
-                    Watch Bhavya's Testimonial <i className="bi bi-play-circle text-orange ms-1 fs-5 align-middle" style={{ color: '#ff7a00' }}></i>
+                    Watch Team Perspective <i className="bi bi-play-circle text-orange ms-1 fs-5 align-middle" style={{ color: '#ff7a00' }}></i>
                   </a>
                 </div>
               </div>

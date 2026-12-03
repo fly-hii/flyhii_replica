@@ -25,19 +25,27 @@ export default function AboutPage() {
                 <span style={{ fontSize: "12px", fontWeight: 700, color: "#FE7A27", textTransform: "uppercase", letterSpacing: "0.1em" }}>Our Identity</span>
               </div>
               <h1 style={{ fontSize: "clamp(2.2rem, 5vw, 3.5rem)", fontWeight: 900, color: "#0F172A", lineHeight: 1.15, marginBottom: "20px" }}>
-                Pioneering AI-Driven Enterprise Solutions
+                Practical Software, Cloud &amp; AI Engineering
               </h1>
               <p style={{ fontSize: "1.15rem", color: "#64748B", lineHeight: 1.75, marginBottom: "48px" }}>
-                Flyhii Solutions was founded on the belief that world-class AI and cloud technology should be accessible to every growing business. We build intelligent, scalable software ecosystems that drive real business outcomes.
+                Flyhii Solutions Private Limited is a Hyderabad-based software engineering company. We design and build custom web applications, cloud platforms, and workflow automation for growing businesses.
               </p>
-              <div style={{ display: "flex", justifyContent: "center", gap: "48px", flexWrap: "wrap", padding: "32px 40px", background: "rgba(255,255,255,0.85)", backdropFilter: "blur(12px)", borderRadius: "20px", border: "1px solid rgba(226,232,240,0.8)", boxShadow: "0 20px 40px -10px rgba(0,0,0,0.05)" }}>
-                {[["2023", "ESTABLISHED"], ["150+", "PROJECTS DELIVERED"], ["98%", "CLIENT SATISFACTION"], ["50+", "GLOBAL CLIENTS"]].map(([val, lbl]) => (
-                  <div key={lbl} style={{ textAlign: "center", minWidth: "100px" }}>
-                    <div style={{ fontSize: "2rem", fontWeight: 900, color: "#FE7A27", lineHeight: 1, marginBottom: "6px" }}>{val}</div>
-                    <div style={{ fontSize: "11px", fontWeight: 700, color: "#94A3B8", letterSpacing: "0.1em" }}>{lbl}</div>
+              <div style={{ display: "flex", justifyContent: "center", gap: "28px", flexWrap: "wrap", padding: "28px 32px", background: "rgba(255,255,255,0.85)", backdropFilter: "blur(12px)", borderRadius: "20px", border: "1px solid rgba(226,232,240,0.8)", boxShadow: "0 20px 40px -10px rgba(0,0,0,0.05)" }}>
+                {[
+                  ["18 Sep 2025", "INCORPORATED (MCA)"],
+                  ["Hyderabad", "OPERATIONAL HQ"],
+                  ["Vizianagaram", "REGISTERED OFFICE"],
+                  ["AI & Cloud", "CORE ENGINEERING"],
+                ].map(([val, lbl]) => (
+                  <div key={lbl} style={{ textAlign: "center", minWidth: "110px" }}>
+                    <div style={{ fontSize: "1.3rem", fontWeight: 900, color: "#FE7A27", lineHeight: 1.2, marginBottom: "6px", whiteSpace: "nowrap" }}>{val}</div>
+                    <div style={{ fontSize: "11px", fontWeight: 700, color: "#94A3B8", letterSpacing: "0.08em", whiteSpace: "nowrap" }}>{lbl}</div>
                   </div>
                 ))}
               </div>
+              <p style={{ fontSize: "0.85rem", color: "#64748B", marginTop: "16px" }}>
+                Legal Entity: <strong>Flyhii Solutions Private Limited</strong> | CIN: <strong>U62013AP2025PTC121341</strong>
+              </p>
             </div>
           </div>
         </section>
@@ -163,19 +171,19 @@ export default function AboutPage() {
                 Who We Are
               </h2>
               <p style={{ color: "#64748B", maxWidth: "520px", margin: "0 auto", fontSize: "1.05rem", lineHeight: 1.7 }}>
-                Building Intelligent Solutions for Tomorrow's Enterprises
+                Practical Software, Cloud &amp; AI Engineering from Hyderabad
               </p>
             </div>
             <div className="row align-items-center gy-5">
               <div className="col-lg-6" data-aos="fade-right">
                 <p style={{ color: "#64748B", lineHeight: 1.8, fontSize: "1rem", marginBottom: "16px" }}>
-                  Flyhii Solutions Private Limited is a next-generation AI and cloud engineering company headquartered in Hyderabad, India. We combine cutting-edge machine learning, cloud-native architecture, and enterprise-grade software engineering to deliver transformational results.
+                  Flyhii Solutions Private Limited is a software and AI engineering company operating out of Madhapur, Hyderabad, with its registered office in Vizianagaram, Andhra Pradesh.
                 </p>
                 <p style={{ color: "#64748B", lineHeight: 1.8, fontSize: "1rem", marginBottom: "28px" }}>
-                  Our team of 50+ expert engineers, AI researchers, and product specialists work across AI automation, cloud DevOps, enterprise solutions, and custom product development — serving clients from fast-growing startups to Fortune 500 enterprises.
+                  Our engineering team builds custom web applications, cloud infrastructure, workflow automation, and practical AI integrations for businesses that need reliable, maintainable software.
                 </p>
                 <div style={{ display: "flex", flexWrap: "wrap", gap: "10px" }}>
-                  {["AI-First Engineering", "Cloud Native", "Agile Delivery", "24/7 Support", "ISO Compliant", "Data Driven", "Secure by Design", "Scalable Systems"].map((tag) => (
+                  {["Custom Software", "Cloud Engineering", "Workflow Automation", "AI Integration", "Iterative Delivery", "Long-Term Support"].map((tag) => (
                     <span key={tag} style={{ padding: "8px 18px", background: "#FFFFFF", border: "1px solid #E2E8F0", borderRadius: "9999px", fontSize: "13px", fontWeight: 600, color: "#475569", boxShadow: "0 2px 8px rgba(0,0,0,0.04)" }}>{tag}</span>
                   ))}
                 </div>
@@ -183,9 +191,9 @@ export default function AboutPage() {
               <div className="col-lg-6" data-aos="fade-left">
                 <div className="d-flex flex-column gap-3">
                   {[
-                    { icon: "bi-rocket-takeoff-fill", color: "#FE7A27", bg: "rgba(254,122,39,0.1)", title: "Mission", text: "To empower businesses of all sizes with AI-driven technology that accelerates growth, reduces operational friction, and unlocks new revenue streams." },
-                    { icon: "bi-eye-fill", color: "#0284C7", bg: "rgba(2,132,199,0.1)", title: "Vision", text: "To become the most trusted AI engineering partner for enterprises across South Asia, the Middle East, and beyond — by 2030." },
-                    { icon: "bi-shield-check-fill", color: "#059669", bg: "rgba(5,150,105,0.1)", title: "Values", text: "Innovation, integrity, and impact. We build with purpose, ship with precision, and support with commitment." },
+                    { icon: "bi-rocket-takeoff-fill", color: "#FE7A27", bg: "rgba(254,122,39,0.1)", title: "Mission", text: "To help businesses solve operational problems with reliable custom software, cloud platforms, and practical automation." },
+                    { icon: "bi-eye-fill", color: "#0284C7", bg: "rgba(2,132,199,0.1)", title: "Vision", text: "To be a dependable long-term engineering partner for growing companies that value clear communication and maintainable systems." },
+                    { icon: "bi-shield-check-fill", color: "#059669", bg: "rgba(5,150,105,0.1)", title: "Values", text: "Clarity, accountability, and craft. We scope honestly, build maintainable code, and support what we ship." },
                   ].map(({ icon, color, bg, title, text }) => (
                     <div key={title} style={{ background: "#FFFFFF", border: "1px solid #E2E8F0", borderRadius: "20px", padding: "24px 28px", display: "flex", gap: "18px", alignItems: "flex-start", boxShadow: "0 8px 24px -8px rgba(0,0,0,0.05)" }}>
                       <div style={{ width: "48px", height: "48px", borderRadius: "14px", background: bg, color, display: "flex", alignItems: "center", justifyContent: "center", fontSize: "1.4rem", flexShrink: 0 }}>
@@ -294,7 +302,7 @@ export default function AboutPage() {
                       />
 
                       <Link href={href} className="live-demo-btn" style={{ position: "absolute", bottom: "20px", left: "50%", transform: "translate(-50%, 20px)", opacity: 0, transition: "all 0.3s cubic-bezier(0.16, 1, 0.3, 1)", background: "#FE7A27", color: "#FFFFFF", fontSize: "12px", fontWeight: 700, padding: "6px 16px", borderRadius: "9999px", textDecoration: "none", boxShadow: "0 8px 16px rgba(254,122,39,0.3)", display: "flex", alignItems: "center", gap: "6px", whiteSpace: "nowrap" }}>
-                        <i className="bi bi-play-circle-fill"></i> Live Demo
+                        <i className="bi bi-box-arrow-up-right"></i> Visit Website
                       </Link>
                     </div>
                     <div style={{ padding: "24px", display: "flex", flexDirection: "column", flexGrow: 1 }}>
@@ -316,9 +324,9 @@ export default function AboutPage() {
         {/* CTA BANNER */}
         <section style={{ background: "linear-gradient(135deg, #0F172A 0%, #1E293B 100%)", padding: "80px 0" }}>
           <div className="container" style={{ textAlign: "center" }}>
-            <h2 style={{ fontSize: "clamp(1.8rem, 4vw, 2.75rem)", fontWeight: 900, color: "#FFFFFF", marginBottom: "16px" }}>Ready to Transform Your Business?</h2>
-            <p style={{ color: "#94A3B8", fontSize: "1.1rem", maxWidth: "480px", margin: "0 auto 36px" }}>
-              Let's discuss how Flyhii's AI and cloud solutions can accelerate your growth.
+            <h2 style={{ fontSize: "clamp(1.8rem, 4vw, 2.75rem)", fontWeight: 900, color: "#FFFFFF", marginBottom: "16px" }}>Build What&apos;s Next With Flyhii</h2>
+            <p style={{ color: "#94A3B8", fontSize: "1.1rem", maxWidth: "540px", margin: "0 auto 36px" }}>
+              From custom web platforms to practical AI workflows, let&apos;s turn your operational challenges into reliable software.
             </p>
             <div style={{ display: "flex", gap: "16px", justifyContent: "center", flexWrap: "wrap" }}>
               <Link href="/#contact" style={{ display: "inline-flex", alignItems: "center", gap: "10px", background: "linear-gradient(135deg, #FE7A27, #FF9854)", color: "#FFFFFF", fontWeight: 700, fontSize: "1rem", padding: "16px 36px", borderRadius: "9999px", textDecoration: "none", boxShadow: "0 12px 30px rgba(254,122,39,0.5)" }}>

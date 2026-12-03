@@ -89,7 +89,7 @@ export default function ServicePage() {
     <div className="title-wrapper">
       <h1 className="fw-bold text-gradient-orange mb-3">Infra with DevOps Management</h1>
       <p className="lead text-secondary opacity-90 mx-auto" style={{ "maxWidth": "800px" }}>
-        Accelerate development cycles with Flyhii’s DevOps management solutions. We automate integration, testing, deployment, and monitoring processes to deliver software faster, more reliably, and with fewer errors.
+        Accelerate development cycles with Flyhiiâ€™s DevOps management solutions. We automate integration, testing, deployment, and monitoring processes to deliver software faster, more reliably, and with fewer errors.
       </p>
     </div>
   </div>
@@ -172,7 +172,7 @@ export default function ServicePage() {
           <div className="col-md-3"><i className="bi bi-code-slash fs-1 text-orange mb-3"></i><h6 className="text-secondary fw-semibold">Modern DevOps Toolchains</h6></div>
           <div className="col-md-3"><i className="bi bi-shield-lock fs-1 text-orange mb-3"></i><h6 className="text-secondary fw-semibold">Secure & Scalable Frameworks</h6></div>
           <div className="col-md-3"><i className="bi bi-speedometer2 fs-1 text-orange mb-3"></i><h6 className="text-secondary fw-semibold">Faster Release Cycles</h6></div>
-          <div className="col-md-3"><i className="bi bi-people-fill fs-1 text-orange mb-3"></i><h6 className="text-secondary fw-semibold">Strong Dev–Ops Collaboration</h6></div>
+          <div className="col-md-3"><i className="bi bi-people-fill fs-1 text-orange mb-3"></i><h6 className="text-secondary fw-semibold">Strong Devâ€“Ops Collaboration</h6></div>
         </div>
       </div>
 
@@ -180,7 +180,7 @@ export default function ServicePage() {
       <div className="business-value text-center mt-5" data-aos="fade-up" data-aos-delay="250">
         <h4 className="text-gradient-orange mb-3"><i className="bi bi-rocket-takeoff-fill"></i> Business Value</h4>
         <p className="text-secondary opacity-90 mx-auto" style={{ "maxWidth": "700px" }}>
-          Deliver faster, deploy safer, and scale smarter — ensuring your software delivery pipeline drives business success.
+          Deliver faster, deploy safer, and scale smarter â€” ensuring your software delivery pipeline drives business success.
         </p>
 
         <style>{`

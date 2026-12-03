@@ -87,7 +87,7 @@ export default function ServicePage() {
       <div className="title-wrapper">
         <h1 className="fw-bold text-gradient-orange mb-3">Cloud Migration & Management</h1>
         <p className="lead text-secondary opacity-90 mx-auto" style={{ "maxWidth": "800px" }}>
-          Seamlessly migrate and manage your cloud workloads with Flyhii’s certified cloud experts. We ensure
+          Seamlessly migrate and manage your cloud workloads with Flyhiiâ€™s certified cloud experts. We ensure
           cost-efficiency, security, and uninterrupted performance across all major cloud platforms.
         </p>
       </div>
@@ -139,7 +139,7 @@ export default function ServicePage() {
             <p className="text-secondary">
               We leverage top-tier cloud-native tools to ensure smooth deployments, automation, monitoring, and
               scalability
-              across environments — from infrastructure provisioning to CI/CD pipelines.
+              across environments â€” from infrastructure provisioning to CI/CD pipelines.
             </p>
           </div>
           <div className="col-lg-6 text-center">

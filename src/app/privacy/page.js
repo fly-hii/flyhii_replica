@@ -13,7 +13,7 @@ export default function Privacy() {
         {/* Header */}
         <div className="privacy-header" data-aos="fade-up">
           <div className="header-content">
-            <div className="last-updated">Effective Date: February 27, 2025</div>
+            <div className="last-updated">Effective Date: December 2, 2026</div>
             <h1>Privacy Policy</h1>
             <p className="intro-text">
               This Privacy Policy describes how we collect, use, process, and disclose your

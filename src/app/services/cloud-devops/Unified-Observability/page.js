@@ -87,7 +87,7 @@ export default function ServicePage() {
     <div className="title-wrapper">
       <h1 className="fw-bold text-gradient-orange mb-3">Unified Observability & Alerting</h1>
       <p className="lead text-secondary opacity-90 mx-auto" style={{ "maxWidth": "800px" }}>
-        Gain complete visibility into your systems, applications, and infrastructure through Flyhii’s observability solutions.
+        Gain complete visibility into your systems, applications, and infrastructure through Flyhiiâ€™s observability solutions.
         We integrate metrics, logs, and traces into a unified view to help you detect and resolve issues before they impact performance.
       </p>
     </div>
@@ -194,7 +194,7 @@ export default function ServicePage() {
         <h4 className="text-gradient-orange mb-3"><i className="bi bi-rocket-takeoff-fill"></i> Business Value</h4>
         <p className="text-secondary opacity-90 mx-auto" style={{ "maxWidth": "700px" }}>
           Stay ahead of outages, ensure application reliability, and deliver superior user experiences 
-          with Flyhii’s unified observability and intelligent alerting solutions.
+          with Flyhiiâ€™s unified observability and intelligent alerting solutions.
         </p>
 
         <style>{`

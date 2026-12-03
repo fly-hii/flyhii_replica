@@ -112,9 +112,9 @@ const STATUS_COLOR = {
   }
 };
 
-/* ────────────────────────────────────────────────────────────
+/* â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
    INDUSTRY DATA
-──────────────────────────────────────────────────────────── */
+â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 const INDUSTRIES = {
   "po": {
     "icon": "bi-cart",
@@ -251,12 +251,12 @@ const INDUSTRIES = {
 
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
-/* ────────────────────────────────────────────────────────────
+/* â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
    REAL PAPER INVOICE / DOCUMENT COMPONENT
-──────────────────────────────────────────────────────────── */
+â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 function PaperDocument({ ind, scannedFields, isScanning }) {
   const doc = ind.document;
-  const fmt = (n) => "₹ " + (n || 0).toLocaleString("en-IN") + ".00";
+  const fmt = (n) => "â‚¹ " + (n || 0).toLocaleString("en-IN") + ".00";
 
   return (
     <div style={{
@@ -283,7 +283,7 @@ function PaperDocument({ ind, scannedFields, isScanning }) {
           <div style={{ position: "relative" }}>
             <div style={{ fontSize: "16px", fontWeight: 700, color: "#1a1a1a", letterSpacing: "0.03em", textTransform: "uppercase" }}>{doc.companyName}</div>
             <div style={{ color: "#555", fontSize: "9.5px", marginTop: "4px", lineHeight: 1.5, maxWidth: "240px" }}>{doc.companyAddr}</div>
-            <div style={{ color: "#555", fontSize: "9.5px", marginTop: "2px" }}>📞 {doc.companyPhone} &nbsp;|&nbsp; {doc.companyGST}</div>
+            <div style={{ color: "#555", fontSize: "9.5px", marginTop: "2px" }}>ðŸ“ž {doc.companyPhone} &nbsp;|&nbsp; {doc.companyGST}</div>
             {isScanning && scannedFields > 0 && <div className="scan-highlight" style={{ animationDelay: "0s" }} />}
           </div>
           <div style={{ textAlign: "right", position: "relative" }}>
@@ -397,9 +397,9 @@ function PaperDocument({ ind, scannedFields, isScanning }) {
   );
 }
 
-/* ────────────────────────────────────────────────────────────
+/* â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
    EXTRACTION LOG PANEL
-──────────────────────────────────────────────────────────── */
+â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 function ExtractionPanel({ ind, scannedFields }) {
   const fields = ind.document.fields;
   return (
@@ -423,7 +423,7 @@ function ExtractionPanel({ ind, scannedFields }) {
         <div style={{ display: "flex", flexDirection: "column", gap: "6px" }}>
           {fields.map((f, i) => (
             <div key={i} style={{ display: "flex", gap: "8px", alignItems: "flex-start", opacity: scannedFields > i ? 1 : 0.18, transition: "opacity 0.35s ease" }}>
-              <span style={{ color: scannedFields > i ? "#10B981" : "#334155", minWidth: "14px", transition: "color 0.3s", flexShrink: 0 }}>{scannedFields > i ? "✓" : "○"}</span>
+              <span style={{ color: scannedFields > i ? "#10B981" : "#334155", minWidth: "14px", transition: "color 0.3s", flexShrink: 0 }}>{scannedFields > i ? "âœ“" : "â—‹"}</span>
               <span style={{ color: "#8896AB" }}>{f.label.toLowerCase().replace(/ /g, "_").replace(/\./g, "").replace(/[()%]/g, "")}:</span>
               <span style={{ color: scannedFields > i ? "#93C5FD" : "#334155", fontWeight: 600, transition: "color 0.3s", wordBreak: "break-all" }}>
                 {scannedFields > i ? `"${f.value}"` : "..."}
@@ -433,7 +433,7 @@ function ExtractionPanel({ ind, scannedFields }) {
         </div>
         {scannedFields >= fields.length && (
           <div style={{ marginTop: "12px", padding: "8px 12px", background: "rgba(16,185,129,0.08)", border: "1px solid rgba(16,185,129,0.25)", borderRadius: "6px", color: "#10B981", fontSize: "0.7rem", fontWeight: 700, animation: "fadeUp 0.3s ease" }}>
-            ✓ DONE — {fields.length} fields | Confidence 99.2% | 1.8s
+            âœ“ DONE — {fields.length} fields | Confidence 99.2% | 1.8s
           </div>
         )}
       </div>
@@ -441,9 +441,9 @@ function ExtractionPanel({ ind, scannedFields }) {
   );
 }
 
-/* ────────────────────────────────────────────────────────────
+/* â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
    DATA TABLE / EXCEL PREVIEW
-──────────────────────────────────────────────────────────── */
+â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 function ExcelPreview({ ind, onToast }) {
   return (
     <div style={{ background: "white", border: `1px solid ${B.border}`, borderRadius: "8px", overflow: "hidden" }}>
@@ -451,11 +451,11 @@ function ExcelPreview({ ind, onToast }) {
         <div style={{ display: "flex", gap: "5px" }}>
           {["#EF4444", "#F59E0B", "#10B981"].map(c => <div key={c} style={{ width: "10px", height: "10px", borderRadius: "50%", background: c }} />)}
         </div>
-        <span style={{ flex: 1, fontSize: "0.72rem", color: B.text3, fontFamily: "monospace" }}>📊 extracted_records.xlsx — Sheet 1</span>
-        <button onClick={() => onToast("✓ CSV exported successfully.")} style={{ display: "flex", alignItems: "center", gap: "5px", background: "white", border: `1px solid ${B.border}`, borderRadius: "5px", padding: "4px 12px", fontSize: "0.72rem", fontWeight: 600, color: B.text2, cursor: "pointer" }}>
+        <span style={{ flex: 1, fontSize: "0.72rem", color: B.text3, fontFamily: "monospace" }}>ðŸ“Š extracted_records.xlsx — Sheet 1</span>
+        <button onClick={() => onToast("âœ“ CSV exported successfully.")} style={{ display: "flex", alignItems: "center", gap: "5px", background: "white", border: `1px solid ${B.border}`, borderRadius: "5px", padding: "4px 12px", fontSize: "0.72rem", fontWeight: 600, color: B.text2, cursor: "pointer" }}>
           <i className="bi bi-download" style={{ fontSize: "0.75rem" }} />Export CSV
         </button>
-        <button onClick={() => onToast("✓ Records pushed to database.")} style={{ display: "flex", alignItems: "center", gap: "5px", background: B.orange, border: "none", borderRadius: "5px", padding: "4px 12px", fontSize: "0.72rem", fontWeight: 700, color: "white", cursor: "pointer", transition: "transform 0.1s" }}>
+        <button onClick={() => onToast("âœ“ Records pushed to database.")} style={{ display: "flex", alignItems: "center", gap: "5px", background: B.orange, border: "none", borderRadius: "5px", padding: "4px 12px", fontSize: "0.72rem", fontWeight: 700, color: "white", cursor: "pointer", transition: "transform 0.1s" }}>
           <i className="bi bi-cloud-upload" style={{ fontSize: "0.75rem" }} />Push to DB
         </button>
       </div>
@@ -488,17 +488,17 @@ function ExcelPreview({ ind, onToast }) {
         </table>
       </div>
       <div style={{ padding: "8px 16px", background: "#F8FAFC", borderTop: `1px solid ${B.border}`, display: "flex", gap: "16px", alignItems: "center" }}>
-        <span style={{ fontSize: "0.7rem", color: B.text3 }}>{ind.tableRows.length} records • AI extracted</span>
-        <span style={{ fontSize: "0.7rem", color: B.green, fontWeight: 600 }}>● Validation passed</span>
+        <span style={{ fontSize: "0.7rem", color: B.text3 }}>{ind.tableRows.length} records â€¢ AI extracted</span>
+        <span style={{ fontSize: "0.7rem", color: B.green, fontWeight: 600 }}>â— Validation passed</span>
         <span style={{ fontSize: "0.7rem", color: B.text3, marginLeft: "auto" }}>Confidence: 99.2%</span>
       </div>
     </div>
   );
 }
 
-/* ────────────────────────────────────────────────────────────
+/* â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
    ANALYTICS DASHBOARD
-──────────────────────────────────────────────────────────── */
+â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 function Dashboard({ ind }) {
   const max = Math.max(...ind.chartBars);
   return (
@@ -602,7 +602,7 @@ function Dashboard({ ind }) {
             <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
               {[
                 ["Just now", "Processing complete", "#10B981"],
-                ["2m ago", "3 records → DB", "#10B981"],
+                ["2m ago", "3 records â†’ DB", "#10B981"],
                 ["5m ago", "Duplicate merged", "#F59E0B"],
                 ["8m ago", "Export to Excel", "#10B981"],
                 ["12m ago", "Schema validated", "#10B981"],
@@ -621,9 +621,9 @@ function Dashboard({ ind }) {
   );
 }
 
-/* ────────────────────────────────────────────────────────────
+/* â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
    MAIN PAGE
-──────────────────────────────────────────────────────────── */
+â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 export default function EDIAgent() {
   const [tab, setTab] = useState("po");
   const [step, setStep] = useState(0);
@@ -791,7 +791,7 @@ export default function EDIAgent() {
 
       <main style={{ background: "white", fontFamily: "var(--font-poppins,'Poppins',sans-serif)" }}>
 
-        {/* ══════════════ HERO ════════════════════════════════════════ */}
+        {/* â•â•â•â•â•â•â•â•â•â•â•â•â•â• HERO â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */}
         <section style={{ background: "white", padding: "140px 0 60px", position: "relative", overflow: "hidden" }}>
           <div style={{ position: "absolute", inset: 0, backgroundImage: `linear-gradient(rgba(0,0,0,0.04) 1px,transparent 1px),linear-gradient(90deg,rgba(0,0,0,0.04) 1px,transparent 1px)`, backgroundSize: "44px 44px", zIndex: 0 }} />
 
@@ -810,7 +810,7 @@ export default function EDIAgent() {
                     <i className="bi bi-play-circle-fill" />See Live Demo
                   </a>
                   <a href="#contact-form" style={{ background: "transparent", color: B.navy, border: `1px solid ${B.border}`, padding: "14px 32px", borderRadius: "50px", fontWeight: 600, textDecoration: "none", fontSize: "1rem", transition: "all 0.2s" }}>
-                    Book Enterprise Trial →
+                    Book Enterprise Trial â†’
                   </a>
                 </div>
                 <div style={{ display: "flex", alignItems: "center", gap: "15px", color: "#64748B", fontSize: "0.8rem" }}>
@@ -821,7 +821,7 @@ export default function EDIAgent() {
                       </div>
                     ))}
                   </div>
-                  <span>Join <strong>340+</strong> companies automating their workflow</span>
+                  <span>Automate your workflow with <strong>practical AI</strong></span>
                 </div>
               </div>
 
@@ -906,7 +906,7 @@ export default function EDIAgent() {
                     transition: "all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1)"
                   }}>
                     <div style={{ color: B.green, fontSize: "0.8rem", fontWeight: 700, marginBottom: "15px", textTransform: "uppercase", display: "flex", justifyContent: "space-between" }}>
-                      <span><i className="bi bi-check-circle-fill me-1" /> AI Output (1.2s)</span>
+                      <span><i className="bi bi-check-circle-fill me-1" /> AI Output (Simulated Demo)</span>
                       <span style={{ background: "rgba(16,185,129,0.2)", padding: "2px 8px", borderRadius: "10px", color: B.green }}>99.8% Accuracy</span>
                     </div>
                     <table style={{ width: "100%", fontSize: "0.75rem", color: "white" }}>
@@ -943,7 +943,7 @@ export default function EDIAgent() {
           </div>
         </section>
 
-        {/* ══════════════ FEATURES ════════════════════════════════════ */}
+        {/* â•â•â•â•â•â•â•â•â•â•â•â•â•â• FEATURES â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */}
         <section style={{ background: "white", padding: "80px 0" }}>
           <div className="container">
             <div className="text-center mb-5" data-aos="fade-up">
@@ -974,7 +974,7 @@ export default function EDIAgent() {
           </div>
         </section>
 
-        {/* ══════════════ LIVE DEMO ═══════════════════════════════════ */}
+        {/* â•â•â•â•â•â•â•â•â•â•â•â•â•â• LIVE DEMO â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */}
         <section id="demo-section" style={{ background: "white", padding: "80px 0" }}>
           <div className="container">
             <div style={{ marginBottom: "40px", textAlign: "center", display: "flex", flexDirection: "column", alignItems: "center" }} data-aos="fade-up">
@@ -1027,7 +1027,7 @@ export default function EDIAgent() {
               <div className="row g-4" data-aos="fade-up">
                 <div className="col-lg-7">
                   <div style={{ marginBottom: "10px", display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-                    <span style={{ fontSize: "0.82rem", fontWeight: 600, color: B.text2 }}>📄 Source Data Preview</span>
+                    <span style={{ fontSize: "0.82rem", fontWeight: 600, color: B.text2 }}>ðŸ“„ Source Data Preview</span>
                     <span style={{ fontSize: "0.72rem", color: B.text3, background: B.bg, padding: "3px 10px", borderRadius: "4px", border: `1px solid ${B.border}` }}>Data Record</span>
                   </div>
                   <PaperDocument ind={ind} scannedFields={0} isScanning={false} />
@@ -1040,7 +1040,7 @@ export default function EDIAgent() {
                         { l: "Record Category", v: ind.label },
                         { l: "Fields to Process", v: `${ind.document.fields.length} fields` },
                         { l: "Engine Engine", v: "Vision AI + NLP" },
-                        { l: "Expected Accuracy", v: "99.8%" },
+                        { l: "Demo Mode", v: "Illustrative" },
                         { l: "Processing Time", v: "< 2 seconds" },
                       ].map(r => (
                         <div key={r.l} style={{ display: "flex", justifyContent: "space-between", alignItems: "center", paddingBottom: "10px", borderBottom: `1px solid ${B.bg}` }}>
@@ -1068,16 +1068,16 @@ export default function EDIAgent() {
                     AI Processing Engine Running — {ind.document.invoiceNo} — Field {Math.min(scanned, ind.document.fields.length)} of {ind.document.fields.length} processed
                   </span>
                   {scanned >= ind.document.fields.length && (
-                    <span style={{ marginLeft: "auto", fontSize: "0.78rem", fontWeight: 700, color: B.green }}>✓ Complete</span>
+                    <span style={{ marginLeft: "auto", fontSize: "0.78rem", fontWeight: 700, color: B.green }}>âœ“ Complete</span>
                   )}
                 </div>
                 <div className="row g-4 align-items-stretch">
                   <div className="col-lg-7">
-                    <div style={{ marginBottom: "8px", fontSize: "0.82rem", fontWeight: 600, color: B.text2 }}>📄 Source Data — AI Active</div>
+                    <div style={{ marginBottom: "8px", fontSize: "0.82rem", fontWeight: 600, color: B.text2 }}>ðŸ“„ Source Data — AI Active</div>
                     <PaperDocument ind={ind} scannedFields={scanned} isScanning={true} />
                   </div>
                   <div className="col-lg-5">
-                    <div style={{ marginBottom: "8px", fontSize: "0.82rem", fontWeight: 600, color: B.text2 }}>🖥 Engine Log</div>
+                    <div style={{ marginBottom: "8px", fontSize: "0.82rem", fontWeight: 600, color: B.text2 }}>ðŸ–¥ Engine Log</div>
                     <ExtractionPanel ind={ind} scannedFields={scanned} />
                   </div>
                 </div>
@@ -1089,13 +1089,13 @@ export default function EDIAgent() {
                 <div style={{ background: B.greenBg, border: `1px solid rgba(5,150,105,0.25)`, borderRadius: "6px", padding: "10px 18px", marginBottom: "24px", display: "flex", alignItems: "center", gap: "10px" }}>
                   <i className="bi bi-check-circle-fill" style={{ color: B.green }} />
                   <span style={{ fontSize: "0.82rem", fontWeight: 600, color: B.green }}>
-                    Processing complete — {ind.document.fields.length} fields captured with 99.8% confidence. Validated and ready.
+                    Processing complete — {ind.document.fields.length} fields captured (illustrative demo data — not a real customer). Validated and ready.
                   </span>
                   <button onClick={() => { setIsAutoPlay(false); setStep(3); }} style={{ marginLeft: "auto", background: B.orange, color: "white", border: "none", borderRadius: "5px", padding: "5px 16px", fontSize: "0.78rem", fontWeight: 700, cursor: "pointer" }}>
-                    View Analytics →
+                    View Analytics â†’
                   </button>
                 </div>
-                <div style={{ marginBottom: "10px", fontSize: "0.82rem", fontWeight: 600, color: B.text2 }}>📊 Structured Data — Spreadsheet View</div>
+                <div style={{ marginBottom: "10px", fontSize: "0.82rem", fontWeight: 600, color: B.text2 }}>ðŸ“Š Structured Data — Spreadsheet View</div>
                 <ExcelPreview ind={ind} onToast={setToast} />
               </div>
             )}
@@ -1107,7 +1107,7 @@ export default function EDIAgent() {
                   <span style={{ fontSize: "0.82rem", fontWeight: 600, color: B.blue }}>
                     Sample analytics view. Your production dashboard aggregates all records in real time.
                   </span>
-                  <a href="#contact-form" style={{ marginLeft: "auto", fontSize: "0.78rem", fontWeight: 700, color: B.orange, textDecoration: "none" }}>Request Access →</a>
+                  <a href="#contact-form" style={{ marginLeft: "auto", fontSize: "0.78rem", fontWeight: 700, color: B.orange, textDecoration: "none" }}>Request Access â†’</a>
                 </div>
                 <Dashboard ind={ind} />
               </div>
@@ -1115,7 +1115,7 @@ export default function EDIAgent() {
           </div>
         </section>
 
-        {/* ══════════════ ROI CALCULATOR ════════════════════════ */}
+        {/* â•â•â•â•â•â•â•â•â•â•â•â•â•â• ROI CALCULATOR â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */}
         <section style={{ background: "white", padding: "80px 0" }}>
           <div className="container">
             <div className="row align-items-center g-5">
@@ -1189,7 +1189,7 @@ export default function EDIAgent() {
           </div>
         </section>
 
-        {/* ══════════════ IMPACT NUMBERS ══════════════════════════════ */}
+        {/* â•â•â•â•â•â•â•â•â•â•â•â•â•â• IMPACT NUMBERS â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */}
         <section ref={counterRef} style={{ background: "white", padding: "72px 0" }}>
           <div className="container">
             <div className="resp-grid-4 impact-grid" style={{ display: "grid", gridTemplateColumns: "repeat(4,1fr)", gap: "0", background: "white", border: `1px solid ${B.border}`, borderRadius: "8px", overflow: "hidden", boxShadow: "0 4px 20px rgba(0,0,0,0.03)" }}>
@@ -1210,7 +1210,7 @@ export default function EDIAgent() {
           </div>
         </section>
 
-        {/* ══════════════ LEAD FORM ═══════════════════════════════════ */}
+        {/* â•â•â•â•â•â•â•â•â•â•â•â•â•â• LEAD FORM â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */}
         <section id="contact-form" style={{ background: "white", padding: "80px 0" }}>
           <div className="container">
             <div className="text-center mb-5" data-aos="fade-up">

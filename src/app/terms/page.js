@@ -11,7 +11,7 @@ export default function Terms() {
       <div className="container" data-aos="fade-up">
         {/* Page Header */}
         <div className="tos-header text-center" data-aos="fade-up">
-          <span className="last-updated">Last Updated: February 27, 2025</span>
+          <span className="last-updated">Last Updated: December 2, 2026</span>
           <h2>Terms of Service</h2>
           <p>Please read these terms of service carefully before using our services</p>
         </div>

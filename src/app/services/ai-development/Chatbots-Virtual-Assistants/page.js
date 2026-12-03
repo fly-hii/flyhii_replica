@@ -102,7 +102,7 @@ export default function ServicePage() {
             <div className="col-lg-6" data-aos="fade-right">
               <h4 className="fw-semibold mb-3">Overview</h4>
               <p className="text-secondary opacity-85">
-                AI chatbots are no longer just automated responders-they’re full-fledged digital concierges.
+                AI chatbots are no longer just automated responders-theyâ€™re full-fledged digital concierges.
                 Our NLP-powered assistants deliver 24/7 customer interaction, capable of understanding tone,
                 intent, and even sentiment.
               </p>

@@ -37,7 +37,6 @@ const initialColabLogos = [
   { id: 7, src: "/assets/img/colab-companies/srinivas-car-removebg-preview.png", alt: "Srinivas Car" },
   { id: 8, src: "/assets/img/colab-companies/triaright-removebg-preview.png", alt: "Triaright" },
   { id: 9, src: "/assets/img/colab-companies/twillo-removebg-preview.png", alt: "Twilio" },
-  { id: 10, src: "/assets/img/colab-companies/gethub.png", alt: "GitHub" },
   { id: 11, src: "/assets/img/colab-companies/wati-removebg-preview.png", alt: "Wati" },
   { id: 12, src: "/assets/img/colab-companies/vijetha.png", alt: "Vijetha" },
   { id: 13, src: "/assets/img/colab-companies/brandcarft.png", alt: "Brandcraft" },
@@ -55,12 +54,6 @@ const initialColabLogos = [
   { id: 26, src: "/assets/img/colab-companies/pgconnect.jpg", alt: "PG Connect" },
   { id: 27, src: "/assets/img/colab-companies/plankart.jpg", alt: "Plankart" },
   { id: 28, src: "/assets/img/colab-companies/stocks.png", alt: "AgentAI Stocks" },
-  { id: 29, src: "/assets/img/colab-companies/image (1).png", alt: "Company 1" },
-  { id: 30, src: "/assets/img/colab-companies/image (2).png", alt: "Company 2" },
-  { id: 31, src: "/assets/img/colab-companies/image (3).png", alt: "Company 3" },
-  { id: 32, src: "/assets/img/colab-companies/image (4).png", alt: "Company 4" },
-  { id: 33, src: "/assets/img/colab-companies/image (5).png", alt: "Company 5" },
-  { id: 34, src: "/assets/img/colab-companies/image (6).png", alt: "Company 6" },
   { id: 35, src: "/assets/img/colab-companies/Co-Linked Group logo design (1)-7ICwr4U8.png", alt: "Co-Linked Group" },
   { id: 36, src: "/assets/img/colab-companies/Ustav.png", alt: "Ustav" }
 ];
@@ -159,20 +152,20 @@ const WHY_US_DATA = [
   },
   {
     heading: "Proven Results",
-    desc: "15+ products delivered, 10+ industries served, and measurable impact for clients in education, consultancy, travel, e-commerce, recruitment, and entertainment.",
+    desc: "End-to-end digital products and custom platforms delivered across education, consultancy, travel, e-commerce, recruitment, and entertainment.",
     avatar: "/assets/img/avatars/dp_elena.png",
-    name: "Elena",
-    statNum: "15+",
-    statLabel: "Products Delivered",
+    name: "Product Engineering",
+    statNum: "Full-Cycle",
+    statLabel: "Product Delivery",
     bgClass: "bg-blue-card"
   },
   {
     heading: "Expert Team",
     desc: "Our team combines deep expertise in AI, cloud, and enterprise solutions with a customer-first approach, ensuring secure, scalable, and future-ready results for every project.",
     avatar: "/assets/img/avatars/dp_david.png",
-    name: "David",
-    statNum: "10+",
-    statLabel: "Industries Served",
+    name: "Engineering Team",
+    statNum: "Multi-Domain",
+    statLabel: "Engineering",
     bgClass: "bg-light-card"
   },
   {
@@ -195,20 +188,20 @@ const WHY_US_DATA = [
   },
   {
     heading: "Scalable Architectures",
-    desc: "From rapid startups to robust enterprise ecosystems, we design cloud-native architectures that seamlessly scale with your user base, preventing bottlenecks before they occur.",
+    desc: "From rapid startups to robust enterprise ecosystems, we design cloud-native architectures that scale with your user base, preventing bottlenecks before they occur.",
     avatar: "/assets/img/avatars/dp_michael.png",
-    name: "Michael",
-    statNum: "99.9%",
-    statLabel: "Uptime SLA",
+    name: "Cloud Engineering",
+    statNum: "Cloud",
+    statLabel: "Native Architecture",
     bgClass: "bg-orange-card"
   },
   {
     heading: "Agile Delivery",
-    desc: "Experience rapid time-to-market with our streamlined agile methodologies. We ensure continuous delivery, iterative feedback, and flexible adaptation to changing business requirements.",
+    desc: "Experience structured time-to-market with our streamlined agile methodologies. We ensure continuous delivery, iterative feedback, and flexible adaptation to changing business requirements.",
     avatar: "/assets/img/avatars/dp_emily.png",
-    name: "Emily",
-    statNum: "2x",
-    statLabel: "Faster Deployments",
+    name: "Delivery Team",
+    statNum: "CI/CD",
+    statLabel: "Iterative Delivery",
     bgClass: "bg-pink-card"
   }
 ];
@@ -376,9 +369,9 @@ export default function Home() {
         <div className="container relative z-10">
           <div className="hero-split-container">
             {/* Left Column: Left-aligned content matching BairesDev hero layout */}
-            <div className="hero-left-content w-full max-w-xl lg:max-w-2xl flex flex-col items-center lg:items-start justify-center text-center lg:text-left my-auto px-2 sm:px-0">
+            <div className="hero-left-content w-full max-w-xl lg:max-w-2xl flex flex-col items-start justify-center text-left my-auto px-2 sm:px-0" style={{ alignItems: "flex-start", textAlign: "left" }}>
               {/* Premium Capsule Badge with Static Border */}
-              <div className="flyhii-hero-badge-wrap cursor-pointer hover:scale-105 transition-transform duration-300 self-center lg:self-start">
+              <div className="flyhii-hero-badge-wrap cursor-pointer hover:scale-105 transition-transform duration-300 self-start" style={{ alignSelf: "flex-start", marginLeft: 0 }}>
                 <Link href="/ai">
                   <div className="flyhii-hero-badge">
                     <span className="ai-pill">AI</span>
@@ -390,32 +383,38 @@ export default function Home() {
 
               {/* Headline */}
               <h1 className="hero-title font-bold text-[#111111]" style={{ fontFamily: "var(--font-poppins)", letterSpacing: "-0.5px" }}>
-                <span className="block lg:whitespace-nowrap">Build Intelligent Products</span>
-                <span className="block lg:whitespace-nowrap">Accelerate Business Growth</span>
+                <span className="block lg:whitespace-nowrap">Custom Software &amp;</span>
+                <span className="block lg:whitespace-nowrap">Practical AI Systems</span>
                 <span className={`block text-solid-orange lg:whitespace-nowrap ${fadeState}`}>
                   {rotatingTalents[talentIndex]}
                 </span>
               </h1>
 
               {/* Subtext */}
-              <p className="mt-3 text-base md:text-[18px] text-[#545f66] font-medium max-w-xl mx-auto lg:mx-0" style={{ lineHeight: "1.6" }}>
-                Access timezone-aligned, AI-augmented software engineers and enterprise solutions across 100+ technologies.
+              <p className="mt-3 text-base md:text-[18px] text-[#545f66] font-medium max-w-xl mx-0" style={{ lineHeight: "1.6", marginLeft: 0 }}>
+                Flyhii Solutions Private Limited is a Hyderabad-based software engineering company. We design and build custom web applications, cloud platforms, and workflow automation for growing businesses.
               </p>
 
-              {/* CTA Button & Dream Product Capsule */}
+              {/* CTA Button & Secondary Action */}
               <div className="hero-actions mt-8 flex flex-col sm:flex-row flex-wrap items-center justify-center lg:justify-start gap-3 w-full sm:w-auto">
-                <a href="#" onClick={showCalendar} className="btn-orange-theme shadow-none w-full sm:w-auto">
-                  Schedule a Call
+                <a
+                  href="#contact"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    setIsContactModalOpen(true);
+                  }}
+                  className="btn-orange-theme shadow-none w-full sm:w-auto"
+                >
+                  Discuss a Project
                 </a>
 
                 {/* Secondary Capsule */}
-                <div
+                <a
+                  href="#portfolio"
                   className="cta-dream-capsule cursor-pointer hover:opacity-80 transition-opacity w-full sm:w-auto justify-center"
-                  onClick={() => setIsContactModalOpen(true)}
                 >
-                  <span className="sparkle-emoji" style={{ marginRight: "6px" }}>✨</span>
-                  <span className="dream-text">Start building your dream product now!</span>
-                </div>
+                  <span className="dream-text">Explore Our Work</span>
+                </a>
 
                 {/* Social Icons */}
                 <div className="flex items-center gap-2">
@@ -471,8 +470,8 @@ export default function Home() {
         <div className="container" data-aos="fade-up">
           <div className="text-center mb-16">
             <h3 className="colab-title text-[22px] sm:text-[26px] md:text-[32px] font-bold text-[#1D1D1F] max-w-3xl mx-auto" style={{ fontFamily: "var(--font-poppins)", letterSpacing: "-0.5px", lineHeight: "1.3" }}>
-              500+ companies rely on our <span className="colab-underline">top 1%</span> <br className="hidden md:inline" />
-              <span className="colab-underline">talent</span> to scale their dev teams<span className="colab-dot">.</span>
+              Platforms and <span className="colab-underline">Technologies</span> <br className="hidden md:inline" />
+              We <span className="colab-underline">Work With</span><span className="colab-dot">.</span>
             </h3>
           </div>
           <div className="colab-grid">
@@ -670,18 +669,18 @@ export default function Home() {
           `}</style>
           <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "24px", marginTop: "30px" }}>
             {[
-              { name: "Dr. Vamsi Krishna Raja", role: "Director of Research & Innovation", img: "/assets/img/team/vamsi-new-tall.png", imgStyle: { objectPosition: "center bottom", transform: "scale(1.26)" } },
+              // { name: "Dr. Vamsi Krishna Raja", role: "Director of Research & Innovation", img: "/assets/img/team/vamsi-new-tall.png", imgStyle: { objectPosition: "center bottom", transform: "scale(1.26)" } },
               { name: "Mohan Ganta", role: "CEO & Founder", img: "/assets/img/team/mohan.png", imgStyle: { objectPosition: "center bottom", transform: "scale(1.26)" } },
               { name: "Neharika Vatadi", role: "Chief Operating Officer", img: "/assets/img/team/neharika.png", imgStyle: { objectPosition: "center bottom", transform: "scale(1.15)" } },
               { name: "Bhavya Pilliboina", role: "HR Manager", img: "/assets/img/team/Bhavya.png", imgStyle: { objectPosition: "center bottom", transform: "scale(1.19) translateY(4%)" } },
-              { name: "Pavan Tirumalasetti", role: "Project Manager", img: "/assets/img/team/PavanT.png", imgStyle: { objectPosition: "center bottom", transform: "scale(1.15)" } },
-              { name: "Yaswanth Bonthu", role: "Infra Lead", img: "/assets/img/team/Yawanth.png", imgStyle: { objectPosition: "center bottom", transform: "scale(1.1)" } },
-              { name: "Ganesh Datti", role: "DevOps Engineer", img: "/assets/img/team/ganesh.png", imgStyle: { objectPosition: "center bottom", transform: "scale(1.0)" } },
-              { name: "Veera Chakradhar Pampanaboyina", role: "Associate Software Engineer", img: "/assets/img/team/Veera.png", imgStyle: { objectPosition: "center bottom", transform: "scale(1.0)" } },
-              { name: "Sai Sathish Dunna", role: "Associate Software Engineer", img: "/assets/img/team/Sathish.png", imgStyle: { objectPosition: "center bottom", transform: "scale(1.0)" } },
-              { name: "Sai Munjeti", role: "Associate Software Engineer", img: "/assets/img/team/Sai.png", imgStyle: { objectPosition: "center bottom", transform: "scale(1.12)" } },
-              { name: "Aravind Bontha", role: "Associate Software Engineer", img: "/assets/img/team/Aravind.png", imgStyle: { objectPosition: "center bottom", transform: "scale(1.2)" } },
-              { name: "Nandini Mannam", role: "Quality Assurance", img: "/assets/img/team/Nandhini Mannam.png", imgStyle: { objectPosition: "center bottom", transform: "scale(1.21) translateY(6%)" } },
+              // { name: "Pavan Tirumalasetti", role: "Project Manager", img: "/assets/img/team/PavanT.png", imgStyle: { objectPosition: "center bottom", transform: "scale(1.15)" } },
+              // { name: "Yaswanth Bonthu", role: "Infra Lead", img: "/assets/img/team/Yawanth.png", imgStyle: { objectPosition: "center bottom", transform: "scale(1.1)" } },
+              // { name: "Ganesh Datti", role: "DevOps Engineer", img: "/assets/img/team/ganesh.png", imgStyle: { objectPosition: "center bottom", transform: "scale(1.0)" } },
+              // { name: "Veera Chakradhar Pampanaboyina", role: "Associate Software Engineer", img: "/assets/img/team/Veera.png", imgStyle: { objectPosition: "center bottom", transform: "scale(1.0)" } },
+              // { name: "Sai Sathish Dunna", role: "Associate Software Engineer", img: "/assets/img/team/Sathish.png", imgStyle: { objectPosition: "center bottom", transform: "scale(1.0)" } },
+              // { name: "Sai Munjeti", role: "Associate Software Engineer", img: "/assets/img/team/Sai.png", imgStyle: { objectPosition: "center bottom", transform: "scale(1.12)" } },
+              // { name: "Aravind Bontha", role: "Associate Software Engineer", img: "/assets/img/team/Aravind.png", imgStyle: { objectPosition: "center bottom", transform: "scale(1.2)" } },
+              // { name: "Nandini Mannam", role: "Quality Assurance", img: "/assets/img/team/Nandhini Mannam.png", imgStyle: { objectPosition: "center bottom", transform: "scale(1.21) translateY(6%)" } },
             ].map((member, idx) => {
               // First two in a row of 4 come from left (fade-right)
               // Last two in a row of 4 come from right (fade-left)
@@ -889,7 +888,12 @@ export default function Home() {
       <section id="products" className="products-section" style={{ paddingTop: "40px" }}>
         <div className="container" data-aos="fade-up">
           <div className="products-header">
-            <h2 className="products-title">Our Products and Clients</h2>
+            <div>
+              <h2 className="products-title">Our Products and Clients</h2>
+              <p className="text-[#64748B] text-sm md:text-base mt-2 max-w-2xl" style={{ marginBottom: 0 }}>
+                Selected digital products, client platforms, and internal solutions engineered by Flyhii across AI, EdTech, Business Automation, and Travel.
+              </p>
+            </div>
             <div className="product-filters">
               {["All", "AI", "Business", "Creative", "EdTech"].map(filter => (
                 <button
@@ -1021,9 +1025,9 @@ export default function Home() {
           </div>
 
           <div className="container text-center unified-section-header" data-aos="fade-up" style={{ marginTop: "80px", marginBottom: "40px" }}>
-            <h2 className="unified-section-title">Why Leading Brands Choose Us</h2>
+            <h2 className="unified-section-title">How We Work With Clients</h2>
             <p className="unified-section-tagline mx-auto">
-              Flyhii Solutions delivers strategic, AI-powered innovation, measurable results, and dedicated support for every client.
+              Flyhii Solutions Private Limited focuses on practical software engineering, transparent delivery, and long-term technical support.
             </p>
           </div>
 
@@ -1046,10 +1050,10 @@ export default function Home() {
                       <i className="bi bi-check-circle-fill"></i>
                     </div>
                     <div className="feature-text">
-                      <h5>Strategic AI Solutions</h5>
+                      <h5>Practical AI &amp; Automation</h5>
                       <p>
-                        We design and implement intelligent platforms that streamline operations, boost
-                        productivity, and drive business growth.
+                        We build workflow automation and AI integrations that solve concrete operational
+                        bottlenecks without unnecessary complexity.
                       </p>
                     </div>
                   </div>
@@ -1059,10 +1063,10 @@ export default function Home() {
                       <i className="bi bi-check-circle-fill"></i>
                     </div>
                     <div className="feature-text">
-                      <h5>Data-Driven Innovation</h5>
+                      <h5>Custom Software Engineering</h5>
                       <p>
-                        Our research-driven approach ensures every solution is backed by advanced
-                        analytics, automation, and measurable impact.
+                        From web applications to cloud-native backends, we design maintainable systems
+                        tailored to your business requirements.
                       </p>
                     </div>
                   </div>
@@ -1072,10 +1076,10 @@ export default function Home() {
                       <i className="bi bi-check-circle-fill"></i>
                     </div>
                     <div className="feature-text">
-                      <h5>Dedicated Support</h5>
+                      <h5>Ongoing Support &amp; Maintenance</h5>
                       <p>
-                        Our expert team provides ongoing guidance, maintenance, and rapid response to
-                        keep your business secure and future-ready.
+                        Our Hyderabad engineering team provides structured post-launch maintenance,
+                        updates, and technical support.
                       </p>
                     </div>
                   </div>
@@ -1101,51 +1105,7 @@ export default function Home() {
 
 
       {/* Trusted Partners Section */}
-      <section id="colab-companies" className="colab-companies section py-12 bg-gray-50">
-        <div className="container" data-aos="fade-up">
-          <h2 className="text-center mb-5" style={{ fontFamily: "var(--font-poppins)", fontWeight: 700, color: "#1F2937", fontSize: "2rem" }}>Our Trusted Partners</h2>
-          <div className="marquee-wrapper overflow-hidden relative">
-            <div className="marquee flex gap-8 animate-marquee">
-              <img src="/assets/img/colab-companies/zoho-Photoroom.png" alt="Zoho" />
-              <img src="/assets/img/colab-companies/aws.png" alt="AWS" />
-              <img src="/assets/img/colab-companies/azure-removebg-preview.png" alt="Azure" />
-              <img src="/assets/img/colab-companies/wati-removebg-preview.png" alt="Wati" />
-              <img src="/assets/img/colab-companies/aisensy.png" alt="AiSensy" />
-              <img src="/assets/img/colab-companies/twillo-removebg-preview.png" alt="Twilio" />
-              <img src="/assets/img/colab-companies/infolumi-removebg-preview.png" alt="Infolumi" />
-              <img src="/assets/img/colab-companies/brandcarft.png" alt="Brandcraft" />
-              <img src="/assets/img/colab-companies/triaright.png" alt="Triaright" />
-              <img src="/assets/img/colab-companies/image (1).png" alt="Company 1" />
-              <img src="/assets/img/colab-companies/image (2).png" alt="Company 2" />
-              <img src="/assets/img/colab-companies/image (3).png" alt="Company 3" />
-              <img src="/assets/img/colab-companies/image (4).png" alt="Company 4" />
-              <img src="/assets/img/colab-companies/image (5).png" alt="Company 5" />
-              <img src="/assets/img/colab-companies/image (6).png" alt="Company 6" />
-              <img src="/assets/img/colab-companies/Co-Linked Group logo design (1)-7ICwr4U8.png" alt="Co-Linked Group" />
-              <img src="/assets/img/colab-companies/Ustav.png" alt="Ustav" />
 
-              {/* Duplicate logos for seamless scroll */}
-              <img src="/assets/img/colab-companies/zoho-Photoroom.png" alt="Zoho" />
-              <img src="/assets/img/colab-companies/aws.png" alt="AWS" />
-              <img src="/assets/img/colab-companies/azure-removebg-preview.png" alt="Azure" />
-              <img src="/assets/img/colab-companies/wati-removebg-preview.png" alt="Wati" />
-              <img src="/assets/img/colab-companies/aisensy.png" alt="AiSensy" />
-              <img src="/assets/img/colab-companies/twillo-removebg-preview.png" alt="Twilio" />
-              <img src="/assets/img/colab-companies/infolumi-removebg-preview.png" alt="Infolumi" />
-              <img src="/assets/img/colab-companies/brandcarft.png" alt="Brandcraft" />
-              <img src="/assets/img/colab-companies/triaright.png" alt="Triaright" />
-              <img src="/assets/img/colab-companies/image (1).png" alt="Company 1" />
-              <img src="/assets/img/colab-companies/image (2).png" alt="Company 2" />
-              <img src="/assets/img/colab-companies/image (3).png" alt="Company 3" />
-              <img src="/assets/img/colab-companies/image (4).png" alt="Company 4" />
-              <img src="/assets/img/colab-companies/image (5).png" alt="Company 5" />
-              <img src="/assets/img/colab-companies/image (6).png" alt="Company 6" />
-              <img src="/assets/img/colab-companies/Co-Linked Group logo design (1)-7ICwr4U8.png" alt="Co-Linked Group" />
-              <img src="/assets/img/colab-companies/Ustav.png" alt="Ustav" />
-            </div>
-          </div>
-        </div>
-      </section>
 
       {/* Contact Section */}
       <section id="contact" style={{ background: "linear-gradient(to bottom, #FFFFFF 0%, #FFF4ED 30%, #FFF4ED 70%, #FFFFFF 100%)", padding: "100px 0 100px" }}>

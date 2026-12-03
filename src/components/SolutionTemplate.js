@@ -56,7 +56,7 @@ const INDUSTRIES = {
       companyPhone: "+91 22 4891 7700",
       billTo: "Nexus Enterprises Pvt. Ltd.",
       billToAddr: "Level 12, Prestige Tower, MG Road, Bangalore – 560 001",
-      sampleOrgRef: "29AABCN4521B1ZR",
+      billToGST: "29AABCN4521B1ZR",
       invoiceNo: "INV-2025-00847",
       invoiceDate: "28 July 2025",
       dueDate: "27 August 2025",
@@ -112,7 +112,7 @@ const INDUSTRIES = {
       companyPhone: "+91 44 2829 0200",
       billTo: "Ramesh Kumar Sharma",
       billToAddr: "14/B, Saket Colony, Anna Nagar, Chennai – 600 040",
-      sampleOrgRef: "Patient – Self",
+      billToGST: "Patient – Self",
       invoiceNo: "MRN-20250728-4892",
       invoiceDate: "28 July 2025",
       dueDate: "Admitted: 21 Jul 2025",
@@ -165,7 +165,7 @@ const INDUSTRIES = {
       companyPhone: "+91 44 6900 6900",
       billTo: "Priya Suresh Nair",
       billToAddr: "301, Silver Arch Apartments, Powai, Mumbai – 400 076",
-      sampleOrgRef: "Policy No: HLT-2022-INM-44891",
+      billToGST: "Policy No: HLT-2022-INM-44891",
       invoiceNo: "CLM-2025-HLT-77421",
       invoiceDate: "29 July 2025",
       dueDate: "Incident: 21 Jul 2025",
@@ -194,7 +194,7 @@ const INDUSTRIES = {
     },
     tableHeaders: ["Claim ID", "Policy Holder", "Policy No.", "Claim Type", "Claim Amount", "Deductible", "Approved", "Status"],
     tableRows: [
-      ["DEMO-REC-01", "Priya Nair", "HLT-2022-44891", "Hospitalization", "₹1,24,800", "₹10,000", "₹1,14,800", "Approved"],
+      ["CLM-77421", "Priya Nair", "HLT-2022-44891", "Hospitalization", "₹1,24,800", "₹10,000", "₹1,14,800", "Approved"],
       ["CLM-77398", "Sandeep Joshi", "MTR-2021-88234", "Motor Accident", "₹85,000", "₹5,000", "₹80,000", "Processing"],
       ["CLM-77356", "Asha Pillai", "LFE-2020-33121", "Critical Illness", "₹5,00,000", "₹25,000", "₹4,75,000", "Approved"],
       ["CLM-77310", "Rohit Shetty", "HLT-2023-67442", "Outpatient", "₹22,400", "₹2,000", "₹20,400", "Rejected"],
@@ -218,7 +218,7 @@ const INDUSTRIES = {
       companyPhone: "+91 80 4120 9900",
       billTo: "Nexus Enterprises Pvt. Ltd.",
       billToAddr: "Level 12, Prestige Tower, MG Road, Bangalore – 560 001",
-      sampleOrgRef: "29AABCN4521B1ZR",
+      billToGST: "29AABCN4521B1ZR",
       invoiceNo: "CR-2025-ENT-00342",
       invoiceDate: "01 August 2025",
       dueDate: "31 July 2027",
@@ -254,7 +254,7 @@ const INDUSTRIES = {
       ["CR-00275", "CloudNet India", "₹18,50,000", "24 Months", "15 Jun 2024", "14 Jun 2026", "Auto", "Active"],
       ["CR-00250", "Apex Solutions", "₹6,40,000", "6 Months", "01 Mar 2024", "31 Aug 2024", "Manual", "Expired"],
       ["CR-00234", "Stellar Media", "₹32,00,000", "36 Months", "10 Jan 2024", "09 Jan 2027", "Auto", "Active"],
-      ["DEMO-REF-01", "Prime Logistics", "₹15,00,000", "12 Months", "01 Dec 2023", "30 Nov 2024", "Manual", "Expired"],
+      ["CR-00210", "Prime Logistics", "₹15,00,000", "12 Months", "01 Dec 2023", "30 Nov 2024", "Manual", "Expired"],
       ["CR-00188", "Urban Retail", "₹9,75,000", "12 Months", "15 Sep 2023", "14 Sep 2024", "Auto", "Expired"],
       ["CR-00165", "Alpha Banking", "₹55,00,000", "48 Months", "01 Apr 2023", "31 Mar 2027", "Auto", "Active"],
     ],
@@ -331,7 +331,7 @@ function PaperDocument({ ind, scannedFields, isScanning }) {
             <div style={{ fontSize: "8px", fontWeight: 700, color: "#888", textTransform: "uppercase", letterSpacing: "0.1em", marginBottom: "4px" }}>Bill To</div>
             <div style={{ fontWeight: 700, fontSize: "10.5px" }}>{doc.billTo}</div>
             <div style={{ color: "#555", fontSize: "9px", marginTop: "3px", lineHeight: 1.5 }}>{doc.billToAddr}</div>
-            <div style={{ color: "#666", fontSize: "9px", marginTop: "2px" }}>{doc.sampleOrgRef}</div>
+            <div style={{ color: "#666", fontSize: "9px", marginTop: "2px" }}>{doc.billToGST}</div>
             {isScanning && scannedFields > 2 && <div className="scan-highlight" style={{ animationDelay: "0.6s" }} />}
           </div>
           <div style={{ position: "relative", border: "1px solid #ccc", borderRadius: "2px", padding: "8px 10px", background: "#FAFAFA" }}>
@@ -878,7 +878,7 @@ export default function SolutionTemplate({ config }) {
                       </div>
                     ))}
                   </div>
-                  <span>Join <strong>34—</strong> companies automating data entry</span>
+                  <span>Join <strong>340+</strong> companies automating data entry</span>
                 </div>
               </div>
 
@@ -1467,7 +1467,7 @@ export default function SolutionTemplate({ config }) {
 
                       <div style={{ borderTop: `1px solid ${B.border}`, paddingTop: "20px" }}>
                         <div style={{ fontSize: "0.7rem", fontWeight: 700, color: B.text3, textTransform: "uppercase", letterSpacing: "0.08em", marginBottom: "12px" }}>Security Assurance</div>
-                        {["Isolated sandbox — your data never shared", "NDA available before any documents are shared", "Enterprise Security Compliant infrastructure"].map(item => (
+                        {["Isolated sandbox — your data never shared", "NDA available before any documents are shared", "SOC 2 & HIPAA Compliant infrastructure"].map(item => (
                           <div key={item} style={{ display: "flex", gap: "8px", alignItems: "flex-start", fontSize: "0.75rem", color: B.text2, marginBottom: "7px" }}>
                             <i className="bi bi-shield-fill-check" style={{ color: "#10B981", flexShrink: 0, marginTop: "2px" }} />{item}
                           </div>

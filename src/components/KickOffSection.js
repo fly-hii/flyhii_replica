@@ -32,6 +32,7 @@ export default function KickOffSection({ title = "Kick off your project in 2-4 w
             <div className="avatar-group d-flex mb-4">
               <img src="/assets/img/team/mohan.png" alt="Rep" className="rounded-circle border border-3 border-white shadow-sm bg-warning bg-opacity-25" style={{ width: '80px', height: '80px', objectFit: 'cover', zIndex: 3 }} />
               <img src="/assets/img/team/neharika.png" alt="Rep" className="rounded-circle border border-3 border-white shadow-sm bg-info bg-opacity-25" style={{ width: '80px', height: '80px', objectFit: 'cover', marginLeft: '-25px', zIndex: 2 }} />
+              <img src="/assets/img/team/vamsi-new-tall.png" alt="Rep" className="rounded-circle border border-3 border-white shadow-sm bg-danger bg-opacity-25" style={{ width: '80px', height: '80px', objectFit: 'cover', marginLeft: '-25px', zIndex: 1 }} />
             </div>
             <h5 className="fw-bold text-dark mb-3 text-center text-lg-start" style={{ fontSize: '1.2rem', lineHeight: '1.4' }}>
               We have reps<br />across the US.

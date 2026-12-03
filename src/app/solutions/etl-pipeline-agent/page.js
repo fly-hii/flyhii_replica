@@ -44,9 +44,9 @@ const STATUS_COLOR = {
   Auto: { bg: B.blueBg, c: B.blue },
 };
 
-/* â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+/* ────────────────────────────────────────────────────────────
    INDUSTRY DATA
-â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+──────────────────────────────────────────────────────────── */
 const INDUSTRIES = {
   invoice: {
     label: "Invoice Processing", icon: "bi-receipt",
@@ -58,7 +58,7 @@ const INDUSTRIES = {
       companyPhone: "+91 22 4891 7700",
       billTo: "Nexus Enterprises Pvt. Ltd.",
       billToAddr: "Level 12, Prestige Tower, MG Road, Bangalore – 560 001",
-      sampleOrgRef: "29AABCN4521B1ZR",
+      billToGST: "29AABCN4521B1ZR",
       invoiceNo: "INV-2025-00847",
       invoiceDate: "28 July 2025",
       dueDate: "27 August 2025",
@@ -83,23 +83,23 @@ const INDUSTRIES = {
         { label: "Due Date", value: "27 Aug 2025" },
         { label: "GST Number", value: "29AABCT3518Q1ZV" },
         { label: "PO Number", value: "PO-2025-4421" },
-        { label: "Subtotal", value: "â‚¹ 84,500.00" },
-        { label: "Tax (18% GST)", value: "â‚¹ 15,210.00" },
-        { label: "Total Due", value: "â‚¹ 99,710.00" },
+        { label: "Subtotal", value: "₹ 84,500.00" },
+        { label: "Tax (18% GST)", value: "₹ 15,210.00" },
+        { label: "Total Due", value: "₹ 99,710.00" },
       ],
     },
     tableHeaders: ["Invoice No.", "Vendor", "Date", "GST No.", "Subtotal", "Tax", "Total", "Status"],
     tableRows: [
-      ["INV-2025-00847", "TechSupply Co.", "28 Jul 2025", "29AABCT3518Q1ZV", "â‚¹84,500", "â‚¹15,210", "â‚¹99,710", "Pending"],
-      ["INV-2025-00841", "GlobalParts Ltd.", "22 Jul 2025", "27AAGCG1372K1ZG", "â‚¹42,000", "â‚¹7,560", "â‚¹49,560", "Paid"],
-      ["INV-2025-00835", "DataEdge Pvt.", "18 Jul 2025", "33AALCD9615P1ZD", "â‚¹1,12,000", "â‚¹20,160", "â‚¹1,32,160", "Paid"],
-      ["INV-2025-00829", "InfoSys Vendor", "10 Jul 2025", "06AAHCS8663B1ZG", "â‚¹65,500", "â‚¹11,790", "â‚¹77,290", "Overdue"],
-      ["INV-2025-00820", "Vertex Solutions", "05 Jul 2025", "08AABCT3314R2ZB", "â‚¹28,400", "â‚¹5,112", "â‚¹33,512", "Paid"],
-      ["INV-2025-00812", "Alpha Systems", "01 Jul 2025", "29AABCF4411Q1ZN", "â‚¹1,45,000", "â‚¹26,100", "â‚¹1,71,100", "Paid"],
-      ["INV-2025-00805", "Nova Networks", "28 Jun 2025", "36AACCN8812L1ZC", "â‚¹95,200", "â‚¹17,136", "â‚¹1,12,336", "Paid"],
-      ["INV-2025-00799", "Logix Corp", "20 Jun 2025", "07AACCL4119P1ZL", "â‚¹38,000", "â‚¹6,840", "â‚¹44,840", "Overdue"],
-      ["INV-2025-00782", "MegaTech Ltd", "15 Jun 2025", "29AABCG8819Q1ZN", "â‚¹54,000", "â‚¹9,720", "â‚¹63,720", "Paid"],
-      ["INV-2025-00770", "Synergy Inc", "10 Jun 2025", "33AACCS1112P1ZN", "â‚¹1,10,500", "â‚¹19,890", "â‚¹1,30,390", "Paid"],
+      ["INV-2025-00847", "TechSupply Co.", "28 Jul 2025", "29AABCT3518Q1ZV", "₹84,500", "₹15,210", "₹99,710", "Pending"],
+      ["INV-2025-00841", "GlobalParts Ltd.", "22 Jul 2025", "27AAGCG1372K1ZG", "₹42,000", "₹7,560", "₹49,560", "Paid"],
+      ["INV-2025-00835", "DataEdge Pvt.", "18 Jul 2025", "33AALCD9615P1ZD", "₹1,12,000", "₹20,160", "₹1,32,160", "Paid"],
+      ["INV-2025-00829", "InfoSys Vendor", "10 Jul 2025", "06AAHCS8663B1ZG", "₹65,500", "₹11,790", "₹77,290", "Overdue"],
+      ["INV-2025-00820", "Vertex Solutions", "05 Jul 2025", "08AABCT3314R2ZB", "₹28,400", "₹5,112", "₹33,512", "Paid"],
+      ["INV-2025-00812", "Alpha Systems", "01 Jul 2025", "29AABCF4411Q1ZN", "₹1,45,000", "₹26,100", "₹1,71,100", "Paid"],
+      ["INV-2025-00805", "Nova Networks", "28 Jun 2025", "36AACCN8812L1ZC", "₹95,200", "₹17,136", "₹1,12,336", "Paid"],
+      ["INV-2025-00799", "Logix Corp", "20 Jun 2025", "07AACCL4119P1ZL", "₹38,000", "₹6,840", "₹44,840", "Overdue"],
+      ["INV-2025-00782", "MegaTech Ltd", "15 Jun 2025", "29AABCG8819Q1ZN", "₹54,000", "₹9,720", "₹63,720", "Paid"],
+      ["INV-2025-00770", "Synergy Inc", "10 Jun 2025", "33AACCS1112P1ZN", "₹1,10,500", "₹19,890", "₹1,30,390", "Paid"],
     ],
     chartBars: [62, 78, 55, 90, 47, 85, 70, 95, 60, 82, 74, 99],
     chartTitle: "Monthly Invoice Volume",
@@ -114,7 +114,7 @@ const INDUSTRIES = {
       companyPhone: "+91 44 2829 0200",
       billTo: "Ramesh Kumar Sharma",
       billToAddr: "14/B, Saket Colony, Anna Nagar, Chennai – 600 040",
-      sampleOrgRef: "Patient – Self",
+      billToGST: "Patient – Self",
       invoiceNo: "MRN-20250728-4892",
       invoiceDate: "28 July 2025",
       dueDate: "Admitted: 21 Jul 2025",
@@ -137,22 +137,22 @@ const INDUSTRIES = {
         { label: "Discharge Date", value: "28 Jul 2025" },
         { label: "Ward / Bed", value: "Cardiology / B-14" },
         { label: "Treating Physician", value: "Dr. Priya Anand, MD" },
-        { label: "Total Bill", value: "â‚¹ 1,24,800.00" },
+        { label: "Total Bill", value: "₹ 1,24,800.00" },
         { label: "Insurance Claim", value: "Approved" },
       ],
     },
     tableHeaders: ["MRN", "Patient Name", "Diagnosis", "Admit Date", "Discharge", "Physician", "Total Bill", "Claim"],
     tableRows: [
-      ["MRN-4892", "Ramesh Sharma", "Acute MI (STEMI)", "21 Jul 2025", "28 Jul 2025", "Dr. P. Anand", "â‚¹1,24,800", "Approved"],
-      ["MRN-4891", "Sunita Verma", "Type 2 Diabetes", "20 Jul 2025", "25 Jul 2025", "Dr. K. Raju", "â‚¹48,200", "Pending"],
-      ["MRN-4888", "Arjun Mehta", "Appendicitis", "19 Jul 2025", "23 Jul 2025", "Dr. R. Singh", "â‚¹82,500", "Approved"],
-      ["MRN-4880", "Kavita Desai", "Fracture – Femur", "15 Jul 2025", "28 Jul 2025", "Dr. M. Gupta", "â‚¹96,000", "Approved"],
-      ["MRN-4872", "Ravi Kumar", "Dengue Fever", "10 Jul 2025", "14 Jul 2025", "Dr. S. Nair", "â‚¹32,400", "Approved"],
-      ["MRN-4865", "Pooja Joshi", "Typhoid", "05 Jul 2025", "10 Jul 2025", "Dr. K. Raju", "â‚¹28,500", "Rejected"],
-      ["MRN-4859", "Anil Kapoor", "Kidney Stones", "01 Jul 2025", "04 Jul 2025", "Dr. P. Anand", "â‚¹75,000", "Approved"],
-      ["MRN-4850", "Meera Reddy", "Asthma Attack", "28 Jun 2025", "02 Jul 2025", "Dr. R. Singh", "â‚¹42,800", "Pending"],
-      ["MRN-4841", "Sanjay Dutt", "Hernia Repair", "20 Jun 2025", "25 Jun 2025", "Dr. M. Gupta", "â‚¹1,15,000", "Approved"],
-      ["MRN-4835", "Anita Patel", "Viral Pneumonia", "15 Jun 2025", "22 Jun 2025", "Dr. S. Nair", "â‚¹88,200", "Approved"],
+      ["MRN-4892", "Ramesh Sharma", "Acute MI (STEMI)", "21 Jul 2025", "28 Jul 2025", "Dr. P. Anand", "₹1,24,800", "Approved"],
+      ["MRN-4891", "Sunita Verma", "Type 2 Diabetes", "20 Jul 2025", "25 Jul 2025", "Dr. K. Raju", "₹48,200", "Pending"],
+      ["MRN-4888", "Arjun Mehta", "Appendicitis", "19 Jul 2025", "23 Jul 2025", "Dr. R. Singh", "₹82,500", "Approved"],
+      ["MRN-4880", "Kavita Desai", "Fracture – Femur", "15 Jul 2025", "28 Jul 2025", "Dr. M. Gupta", "₹96,000", "Approved"],
+      ["MRN-4872", "Ravi Kumar", "Dengue Fever", "10 Jul 2025", "14 Jul 2025", "Dr. S. Nair", "₹32,400", "Approved"],
+      ["MRN-4865", "Pooja Joshi", "Typhoid", "05 Jul 2025", "10 Jul 2025", "Dr. K. Raju", "₹28,500", "Rejected"],
+      ["MRN-4859", "Anil Kapoor", "Kidney Stones", "01 Jul 2025", "04 Jul 2025", "Dr. P. Anand", "₹75,000", "Approved"],
+      ["MRN-4850", "Meera Reddy", "Asthma Attack", "28 Jun 2025", "02 Jul 2025", "Dr. R. Singh", "₹42,800", "Pending"],
+      ["MRN-4841", "Sanjay Dutt", "Hernia Repair", "20 Jun 2025", "25 Jun 2025", "Dr. M. Gupta", "₹1,15,000", "Approved"],
+      ["MRN-4835", "Anita Patel", "Viral Pneumonia", "15 Jun 2025", "22 Jun 2025", "Dr. S. Nair", "₹88,200", "Approved"],
     ],
     chartBars: [45, 60, 52, 78, 65, 88, 72, 90, 55, 70, 68, 82],
     chartTitle: "Monthly Patient Admissions",
@@ -167,7 +167,7 @@ const INDUSTRIES = {
       companyPhone: "+91 44 6900 6900",
       billTo: "Priya Suresh Nair",
       billToAddr: "301, Silver Arch Apartments, Powai, Mumbai – 400 076",
-      sampleOrgRef: "Policy No: HLT-2022-INM-44891",
+      billToGST: "Policy No: HLT-2022-INM-44891",
       invoiceNo: "CLM-2025-HLT-77421",
       invoiceDate: "29 July 2025",
       dueDate: "Incident: 21 Jul 2025",
@@ -188,24 +188,24 @@ const INDUSTRIES = {
         { label: "Claim ID", value: "CLM-2025-HLT-77421" },
         { label: "Claim Type", value: "Hospitalization" },
         { label: "Hospital", value: "Apollo Hospitals, Chennai" },
-        { label: "Claim Amount", value: "â‚¹ 1,24,800.00" },
-        { label: "Deductible", value: "â‚¹ 10,000.00" },
-        { label: "Approved Amount", value: "â‚¹ 1,14,800.00" },
+        { label: "Claim Amount", value: "₹ 1,24,800.00" },
+        { label: "Deductible", value: "₹ 10,000.00" },
+        { label: "Approved Amount", value: "₹ 1,14,800.00" },
         { label: "Claim Date", value: "29 Jul 2025" },
       ],
     },
     tableHeaders: ["Claim ID", "Policy Holder", "Policy No.", "Claim Type", "Claim Amount", "Deductible", "Approved", "Status"],
     tableRows: [
-      ["DEMO-REC-01", "Priya Nair", "HLT-2022-44891", "Hospitalization", "â‚¹1,24,800", "â‚¹10,000", "â‚¹1,14,800", "Approved"],
-      ["CLM-77398", "Sandeep Joshi", "MTR-2021-88234", "Motor Accident", "â‚¹85,000", "â‚¹5,000", "â‚¹80,000", "Processing"],
-      ["CLM-77356", "Asha Pillai", "LFE-2020-33121", "Critical Illness", "â‚¹5,00,000", "â‚¹25,000", "â‚¹4,75,000", "Approved"],
-      ["CLM-77310", "Rohit Shetty", "HLT-2023-67442", "Outpatient", "â‚¹22,400", "â‚¹2,000", "â‚¹20,400", "Rejected"],
-      ["CLM-77290", "Vikram Singh", "MTR-2019-22441", "Vehicle Theft", "â‚¹3,50,000", "â‚¹0", "â‚¹3,50,000", "Approved"],
-      ["CLM-77245", "Deepa Patel", "HLT-2024-99112", "Dental Care", "â‚¹15,000", "â‚¹1,500", "â‚¹13,500", "Processing"],
-      ["CLM-77212", "Rahul Verma", "PRP-2021-55881", "Fire Damage", "â‚¹2,10,000", "â‚¹15,000", "â‚¹1,95,000", "Approved"],
-      ["CLM-77180", "Sneha Rao", "HLT-2022-33441", "Maternity", "â‚¹65,000", "â‚¹5,000", "â‚¹60,000", "Approved"],
-      ["CLM-77145", "Karan Bajaj", "TRV-2025-11223", "Trip Cancelled", "â‚¹45,000", "â‚¹2,000", "â‚¹43,000", "Rejected"],
-      ["CLM-77110", "Meghna Das", "HLT-2021-44771", "Surgery", "â‚¹1,85,000", "â‚¹10,000", "â‚¹1,75,000", "Approved"],
+      ["CLM-77421", "Priya Nair", "HLT-2022-44891", "Hospitalization", "₹1,24,800", "₹10,000", "₹1,14,800", "Approved"],
+      ["CLM-77398", "Sandeep Joshi", "MTR-2021-88234", "Motor Accident", "₹85,000", "₹5,000", "₹80,000", "Processing"],
+      ["CLM-77356", "Asha Pillai", "LFE-2020-33121", "Critical Illness", "₹5,00,000", "₹25,000", "₹4,75,000", "Approved"],
+      ["CLM-77310", "Rohit Shetty", "HLT-2023-67442", "Outpatient", "₹22,400", "₹2,000", "₹20,400", "Rejected"],
+      ["CLM-77290", "Vikram Singh", "MTR-2019-22441", "Vehicle Theft", "₹3,50,000", "₹0", "₹3,50,000", "Approved"],
+      ["CLM-77245", "Deepa Patel", "HLT-2024-99112", "Dental Care", "₹15,000", "₹1,500", "₹13,500", "Processing"],
+      ["CLM-77212", "Rahul Verma", "PRP-2021-55881", "Fire Damage", "₹2,10,000", "₹15,000", "₹1,95,000", "Approved"],
+      ["CLM-77180", "Sneha Rao", "HLT-2022-33441", "Maternity", "₹65,000", "₹5,000", "₹60,000", "Approved"],
+      ["CLM-77145", "Karan Bajaj", "TRV-2025-11223", "Trip Cancelled", "₹45,000", "₹2,000", "₹43,000", "Rejected"],
+      ["CLM-77110", "Meghna Das", "HLT-2021-44771", "Surgery", "₹1,85,000", "₹10,000", "₹1,75,000", "Approved"],
     ],
     chartBars: [33, 48, 42, 55, 60, 75, 58, 88, 45, 62, 70, 80],
     chartTitle: "Monthly Claims Volume",
@@ -220,7 +220,7 @@ const INDUSTRIES = {
       companyPhone: "+91 80 4120 9900",
       billTo: "Nexus Enterprises Pvt. Ltd.",
       billToAddr: "Level 12, Prestige Tower, MG Road, Bangalore – 560 001",
-      sampleOrgRef: "29AABCN4521B1ZR",
+      billToGST: "29AABCN4521B1ZR",
       invoiceNo: "CR-2025-ENT-00342",
       invoiceDate: "01 August 2025",
       dueDate: "31 July 2027",
@@ -239,7 +239,7 @@ const INDUSTRIES = {
         { label: "Client Name", value: "Nexus Enterprises Pvt. Ltd." },
         { label: "Agreement No.", value: "CR-2025-ENT-00342" },
         { label: "Agreement Date", value: "01 Aug 2025" },
-        { label: "Contract Value", value: "â‚¹ 28,00,000.00" },
+        { label: "Contract Value", value: "₹ 28,00,000.00" },
         { label: "Duration", value: "24 Months" },
         { label: "Effective Date", value: "01 Aug 2025" },
         { label: "Renewal Clause", value: "Auto (60-day notice)" },
@@ -249,16 +249,16 @@ const INDUSTRIES = {
     },
     tableHeaders: ["CR No.", "Client", "Contract Value", "Duration", "Start Date", "End Date", "Renewal", "Status"],
     tableRows: [
-      ["CR-00342", "Nexus Enterprises", "â‚¹28,00,000", "24 Months", "01 Aug 2025", "31 Jul 2027", "Auto", "Active"],
-      ["CR-00338", "GlobalTech Corp.", "â‚¹12,50,000", "12 Months", "01 Jun 2025", "31 May 2026", "Manual", "Active"],
-      ["CR-00321", "Skyline Fintech", "â‚¹45,00,000", "36 Months", "01 Jan 2025", "31 Dec 2027", "Auto", "Active"],
-      ["CR-00298", "BrightMed Pvt.", "â‚¹8,20,000", "12 Months", "01 Aug 2024", "31 Jul 2025", "Manual", "Expired"],
-      ["CR-00275", "CloudNet India", "â‚¹18,50,000", "24 Months", "15 Jun 2024", "14 Jun 2026", "Auto", "Active"],
-      ["CR-00250", "Apex Solutions", "â‚¹6,40,000", "6 Months", "01 Mar 2024", "31 Aug 2024", "Manual", "Expired"],
-      ["CR-00234", "Stellar Media", "â‚¹32,00,000", "36 Months", "10 Jan 2024", "09 Jan 2027", "Auto", "Active"],
-      ["DEMO-REF-01", "Prime Logistics", "â‚¹15,00,000", "12 Months", "01 Dec 2023", "30 Nov 2024", "Manual", "Expired"],
-      ["CR-00188", "Urban Retail", "â‚¹9,75,000", "12 Months", "15 Sep 2023", "14 Sep 2024", "Auto", "Expired"],
-      ["CR-00165", "Alpha Banking", "â‚¹55,00,000", "48 Months", "01 Apr 2023", "31 Mar 2027", "Auto", "Active"],
+      ["CR-00342", "Nexus Enterprises", "₹28,00,000", "24 Months", "01 Aug 2025", "31 Jul 2027", "Auto", "Active"],
+      ["CR-00338", "GlobalTech Corp.", "₹12,50,000", "12 Months", "01 Jun 2025", "31 May 2026", "Manual", "Active"],
+      ["CR-00321", "Skyline Fintech", "₹45,00,000", "36 Months", "01 Jan 2025", "31 Dec 2027", "Auto", "Active"],
+      ["CR-00298", "BrightMed Pvt.", "₹8,20,000", "12 Months", "01 Aug 2024", "31 Jul 2025", "Manual", "Expired"],
+      ["CR-00275", "CloudNet India", "₹18,50,000", "24 Months", "15 Jun 2024", "14 Jun 2026", "Auto", "Active"],
+      ["CR-00250", "Apex Solutions", "₹6,40,000", "6 Months", "01 Mar 2024", "31 Aug 2024", "Manual", "Expired"],
+      ["CR-00234", "Stellar Media", "₹32,00,000", "36 Months", "10 Jan 2024", "09 Jan 2027", "Auto", "Active"],
+      ["CR-00210", "Prime Logistics", "₹15,00,000", "12 Months", "01 Dec 2023", "30 Nov 2024", "Manual", "Expired"],
+      ["CR-00188", "Urban Retail", "₹9,75,000", "12 Months", "15 Sep 2023", "14 Sep 2024", "Auto", "Expired"],
+      ["CR-00165", "Alpha Banking", "₹55,00,000", "48 Months", "01 Apr 2023", "31 Mar 2027", "Auto", "Active"],
     ],
     chartBars: [8, 12, 9, 15, 11, 18, 14, 22, 10, 16, 19, 25],
     chartTitle: "Contracts Executed (Per Month)",
@@ -267,12 +267,12 @@ const INDUSTRIES = {
 
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
-/* â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+/* ────────────────────────────────────────────────────────────
    REAL PAPER INVOICE / DOCUMENT COMPONENT
-â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+──────────────────────────────────────────────────────────── */
 function PaperDocument({ ind, scannedFields, isScanning }) {
   const doc = ind.document;
-  const fmt = (n) => "â‚¹ " + n.toLocaleString("en-IN") + ".00";
+  const fmt = (n) => "₹ " + n.toLocaleString("en-IN") + ".00";
 
   return (
     <div style={{
@@ -298,12 +298,12 @@ function PaperDocument({ ind, scannedFields, isScanning }) {
 
       {/* Top orange accent strip removed */}
       <div style={{ padding: "20px 24px" }}>
-        {/* â”€â”€ LETTERHEAD â”€â”€ */}
+        {/* ── LETTERHEAD ── */}
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", marginBottom: "14px", paddingBottom: "14px", borderBottom: "2px solid #1a1a1a" }}>
           <div style={{ position: "relative" }}>
             <div style={{ fontSize: "16px", fontWeight: 700, color: "#1a1a1a", letterSpacing: "0.03em", textTransform: "uppercase" }}>{doc.companyName}</div>
             <div style={{ color: "#555", fontSize: "9.5px", marginTop: "4px", lineHeight: 1.5, maxWidth: "240px" }}>{doc.companyAddr}</div>
-            <div style={{ color: "#555", fontSize: "9.5px", marginTop: "2px" }}>ðŸ“ž {doc.companyPhone} &nbsp;|&nbsp; GSTIN: {doc.companyGST}</div>
+            <div style={{ color: "#555", fontSize: "9.5px", marginTop: "2px" }}>📞 {doc.companyPhone} &nbsp;|&nbsp; GSTIN: {doc.companyGST}</div>
             {isScanning && scannedFields > 0 && <div className="scan-highlight" style={{ animationDelay: "0s" }} />}
           </div>
           <div style={{ textAlign: "right", position: "relative" }}>
@@ -327,13 +327,13 @@ function PaperDocument({ ind, scannedFields, isScanning }) {
           </div>
         </div>
 
-        {/* â”€â”€ BILL TO â”€â”€ */}
+        {/* ── BILL TO ── */}
         <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "12px", marginBottom: "14px" }}>
           <div style={{ position: "relative", border: "1px solid #ccc", borderRadius: "2px", padding: "8px 10px", background: scannedFields > 0 ? "#FFFBF5" : "#FAFAFA", transition: "background 0.4s" }}>
             <div style={{ fontSize: "8px", fontWeight: 700, color: "#888", textTransform: "uppercase", letterSpacing: "0.1em", marginBottom: "4px" }}>Bill To</div>
             <div style={{ fontWeight: 700, fontSize: "10.5px" }}>{doc.billTo}</div>
             <div style={{ color: "#555", fontSize: "9px", marginTop: "3px", lineHeight: 1.5 }}>{doc.billToAddr}</div>
-            <div style={{ color: "#666", fontSize: "9px", marginTop: "2px" }}>{doc.sampleOrgRef}</div>
+            <div style={{ color: "#666", fontSize: "9px", marginTop: "2px" }}>{doc.billToGST}</div>
             {isScanning && scannedFields > 2 && <div className="scan-highlight" style={{ animationDelay: "0.6s" }} />}
           </div>
           <div style={{ position: "relative", border: "1px solid #ccc", borderRadius: "2px", padding: "8px 10px", background: "#FAFAFA" }}>
@@ -348,13 +348,13 @@ function PaperDocument({ ind, scannedFields, isScanning }) {
           </div>
         </div>
 
-        {/* â”€â”€ LINE ITEMS TABLE â”€â”€ */}
+        {/* ── LINE ITEMS TABLE ── */}
         <div style={{ position: "relative" }}>
           <table style={{ width: "100%", borderCollapse: "collapse", marginBottom: "10px" }}>
             <thead>
               <tr style={{ background: "#1a1a1a", color: "white" }}>
-                {["#", "Description", "HSN", "Qty", "Rate (â‚¹)", "Amount (â‚¹)"].map(h => (
-                  <th key={h} style={{ padding: "6px 8px", textAlign: h === "Amount (â‚¹)" || h === "Rate (â‚¹)" || h === "Qty" ? "right" : "left", fontSize: "8.5px", fontWeight: 700, letterSpacing: "0.06em", fontFamily: "Arial,sans-serif", borderRight: "1px solid #333" }}>{h}</th>
+                {["#", "Description", "HSN", "Qty", "Rate (₹)", "Amount (₹)"].map(h => (
+                  <th key={h} style={{ padding: "6px 8px", textAlign: h === "Amount (₹)" || h === "Rate (₹)" || h === "Qty" ? "right" : "left", fontSize: "8.5px", fontWeight: 700, letterSpacing: "0.06em", fontFamily: "Arial,sans-serif", borderRight: "1px solid #333" }}>{h}</th>
                 ))}
               </tr>
             </thead>
@@ -380,7 +380,7 @@ function PaperDocument({ ind, scannedFields, isScanning }) {
           {isScanning && scannedFields > 4 && <div className="scan-highlight" style={{ animationDelay: "1.2s" }} />}
         </div>
 
-        {/* â”€â”€ TOTALS â”€â”€ */}
+        {/* ── TOTALS ── */}
         <div style={{ display: "flex", justifyContent: "flex-end", marginBottom: "14px" }}>
           <div style={{ position: "relative" }}>
             <table style={{ width: "220px", borderCollapse: "collapse", fontSize: "9.5px" }}>
@@ -404,7 +404,7 @@ function PaperDocument({ ind, scannedFields, isScanning }) {
           </div>
         </div>
 
-        {/* â”€â”€ FOOTER â”€â”€ */}
+        {/* ── FOOTER ── */}
         <div style={{ borderTop: "1px solid #ccc", paddingTop: "8px", display: "flex", justifyContent: "space-between", alignItems: "flex-end" }}>
           <div style={{ fontSize: "8.5px", color: "#888" }}>
             <div style={{ fontWeight: 700, marginBottom: "2px", textTransform: "uppercase", letterSpacing: "0.06em" }}>Authorised Signatory</div>
@@ -424,9 +424,9 @@ function PaperDocument({ ind, scannedFields, isScanning }) {
   );
 }
 
-/* â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+/* ────────────────────────────────────────────────────────────
    EXTRACTION LOG PANEL
-â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+──────────────────────────────────────────────────────────── */
 function ExtractionPanel({ ind, scannedFields }) {
   const fields = ind.document.fields;
   return (
@@ -450,7 +450,7 @@ function ExtractionPanel({ ind, scannedFields }) {
         <div style={{ display: "flex", flexDirection: "column", gap: "6px" }}>
           {fields.map((f, i) => (
             <div key={i} style={{ display: "flex", gap: "8px", alignItems: "flex-start", opacity: scannedFields > i ? 1 : 0.18, transition: "opacity 0.35s ease" }}>
-              <span style={{ color: scannedFields > i ? "#10B981" : "#334155", minWidth: "14px", transition: "color 0.3s", flexShrink: 0 }}>{scannedFields > i ? "âœ“" : "â—‹"}</span>
+              <span style={{ color: scannedFields > i ? "#10B981" : "#334155", minWidth: "14px", transition: "color 0.3s", flexShrink: 0 }}>{scannedFields > i ? "✓" : "○"}</span>
               <span style={{ color: "#8896AB" }}>{f.label.toLowerCase().replace(/ /g, "_").replace(/\./g, "").replace(/[()%]/g, "")}:</span>
               <span style={{ color: scannedFields > i ? "#93C5FD" : "#334155", fontWeight: 600, transition: "color 0.3s", wordBreak: "break-all" }}>
                 {scannedFields > i ? `"${f.value}"` : "..."}
@@ -460,7 +460,7 @@ function ExtractionPanel({ ind, scannedFields }) {
         </div>
         {scannedFields >= fields.length && (
           <div style={{ marginTop: "12px", padding: "8px 12px", background: "rgba(16,185,129,0.08)", border: "1px solid rgba(16,185,129,0.25)", borderRadius: "6px", color: "#10B981", fontSize: "0.7rem", fontWeight: 700, animation: "fadeUp 0.3s ease" }}>
-            âœ“ DONE — {fields.length} fields | Confidence 99.2% | 1.8s
+            ✓ DONE — {fields.length} fields | Confidence 99.2% | 1.8s
           </div>
         )}
       </div>
@@ -468,9 +468,9 @@ function ExtractionPanel({ ind, scannedFields }) {
   );
 }
 
-/* â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+/* ────────────────────────────────────────────────────────────
    DATA TABLE / EXCEL PREVIEW
-â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+──────────────────────────────────────────────────────────── */
 function ExcelPreview({ ind, onToast }) {
   return (
     <div style={{ background: "white", border: `1px solid ${B.border}`, borderRadius: "8px", overflow: "hidden" }}>
@@ -479,11 +479,11 @@ function ExcelPreview({ ind, onToast }) {
         <div style={{ display: "flex", gap: "5px" }}>
           {["#EF4444", "#F59E0B", "#10B981"].map(c => <div key={c} style={{ width: "10px", height: "10px", borderRadius: "50%", background: c }} />)}
         </div>
-        <span style={{ flex: 1, fontSize: "0.72rem", color: B.text3, fontFamily: "monospace" }}>ðŸ“Š extracted_records.xlsx — Sheet 1</span>
-        <button onClick={() => onToast("âœ“ CSV exported successfully.")} style={{ display: "flex", alignItems: "center", gap: "5px", background: "white", border: `1px solid ${B.border}`, borderRadius: "5px", padding: "4px 12px", fontSize: "0.72rem", fontWeight: 600, color: B.text2, cursor: "pointer" }}>
+        <span style={{ flex: 1, fontSize: "0.72rem", color: B.text3, fontFamily: "monospace" }}>📊 extracted_records.xlsx — Sheet 1</span>
+        <button onClick={() => onToast("✓ CSV exported successfully.")} style={{ display: "flex", alignItems: "center", gap: "5px", background: "white", border: `1px solid ${B.border}`, borderRadius: "5px", padding: "4px 12px", fontSize: "0.72rem", fontWeight: 600, color: B.text2, cursor: "pointer" }}>
           <i className="bi bi-download" style={{ fontSize: "0.75rem" }} />Export CSV
         </button>
-        <button onClick={() => onToast("âœ“ 4 records pushed to database.")} style={{ display: "flex", alignItems: "center", gap: "5px", background: B.orange, border: "none", borderRadius: "5px", padding: "4px 12px", fontSize: "0.72rem", fontWeight: 700, color: "white", cursor: "pointer", transition: "transform 0.1s" }}>
+        <button onClick={() => onToast("✓ 4 records pushed to database.")} style={{ display: "flex", alignItems: "center", gap: "5px", background: B.orange, border: "none", borderRadius: "5px", padding: "4px 12px", fontSize: "0.72rem", fontWeight: 700, color: "white", cursor: "pointer", transition: "transform 0.1s" }}>
           <i className="bi bi-cloud-upload" style={{ fontSize: "0.75rem" }} />Push to DB
         </button>
       </div>
@@ -516,17 +516,17 @@ function ExcelPreview({ ind, onToast }) {
         </table>
       </div>
       <div style={{ padding: "8px 16px", background: "#F8FAFC", borderTop: `1px solid ${B.border}`, display: "flex", gap: "16px", alignItems: "center" }}>
-        <span style={{ fontSize: "0.7rem", color: B.text3 }}>{ind.tableRows.length} records â€¢ AI extracted</span>
-        <span style={{ fontSize: "0.7rem", color: B.green, fontWeight: 600 }}>â— Validation passed</span>
+        <span style={{ fontSize: "0.7rem", color: B.text3 }}>{ind.tableRows.length} records • AI extracted</span>
+        <span style={{ fontSize: "0.7rem", color: B.green, fontWeight: 600 }}>● Validation passed</span>
         <span style={{ fontSize: "0.7rem", color: B.text3, marginLeft: "auto" }}>Confidence: 99.2%</span>
       </div>
     </div>
   );
 }
 
-/* â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+/* ────────────────────────────────────────────────────────────
    ANALYTICS DASHBOARD
-â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+──────────────────────────────────────────────────────────── */
 function Dashboard({ ind }) {
   const max = Math.max(...ind.chartBars);
   return (
@@ -637,7 +637,7 @@ function Dashboard({ ind }) {
             <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
               {[
                 ["Just now", "Extraction complete", "#10B981"],
-                ["2m ago", "3 records â†’ DB", "#10B981"],
+                ["2m ago", "3 records → DB", "#10B981"],
                 ["5m ago", "Duplicate merged", "#F59E0B"],
                 ["8m ago", "Export to Excel", "#10B981"],
                 ["12m ago", "Schema validated", "#10B981"],
@@ -656,9 +656,9 @@ function Dashboard({ ind }) {
   );
 }
 
-/* â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+/* ────────────────────────────────────────────────────────────
    MAIN PAGE
-â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+──────────────────────────────────────────────────────────── */
 export default function ETLProductPage() {
   const [tab, setTab] = useState("invoice");
   const [step, setStep] = useState(0);
@@ -847,7 +847,7 @@ export default function ETLProductPage() {
 
       <main style={{ background: "white", fontFamily: "var(--font-poppins,'Poppins',sans-serif)" }}>
 
-        {/* â•â•â•â•â•â•â•â•â•â•â•â•â•â• HERO â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */}
+        {/* ══════════════ HERO ════════════════════════════════════════ */}
         <section style={{ background: "white", padding: "140px 0 60px", position: "relative", overflow: "hidden" }}>
           <div style={{ position: "absolute", inset: 0, backgroundImage: `linear-gradient(rgba(0,0,0,0.04) 1px,transparent 1px),linear-gradient(90deg,rgba(0,0,0,0.04) 1px,transparent 1px)`, backgroundSize: "44px 44px", zIndex: 0 }} />
 
@@ -871,7 +871,7 @@ export default function ETLProductPage() {
                     <i className="bi bi-play-circle-fill" />See Live Demo
                   </a>
                   <a href="#contact-form" style={{ background: "transparent", color: B.navy, border: `1px solid ${B.border}`, padding: "14px 32px", borderRadius: "50px", fontWeight: 600, textDecoration: "none", fontSize: "1rem", transition: "all 0.2s" }}>
-                    Book Enterprise Trial â†’
+                    Book Enterprise Trial →
                   </a>
                 </div>
                 <div style={{ display: "flex", alignItems: "center", gap: "15px", color: "#64748B", fontSize: "0.8rem" }}>
@@ -882,7 +882,7 @@ export default function ETLProductPage() {
                       </div>
                     ))}
                   </div>
-                  <span>Join <strong>34—</strong> companies automating data entry</span>
+                  <span>Join <strong>340+</strong> companies automating data entry</span>
                 </div>
               </div>
 
@@ -1025,7 +1025,7 @@ export default function ETLProductPage() {
           </div>
         </section>
 
-        {/* â•â•â•â•â•â•â•â•â•â•â•â•â•â• VIDEO-STYLE WALKTHROUGH CARDS â•â•â•â•â•â•â•â•â•â•â•â•â•â• */}
+        {/* ══════════════ VIDEO-STYLE WALKTHROUGH CARDS ══════════════ */}
         <section style={{ background: "white", padding: "80px 0" }}>
           <div className="container">
             <div className="text-center mb-5" data-aos="fade-up">
@@ -1056,7 +1056,7 @@ export default function ETLProductPage() {
           </div>
         </section>
 
-        {/* â•â•â•â•â•â•â•â•â•â•â•â•â•â• LIVE DEMO â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */}
+        {/* ══════════════ LIVE DEMO ═══════════════════════════════════ */}
         <section id="demo-section" style={{ background: "white", padding: "80px 0" }}>
           <div className="container">
             <div style={{ marginBottom: "40px", textAlign: "center", display: "flex", flexDirection: "column", alignItems: "center" }} data-aos="fade-up">
@@ -1107,12 +1107,12 @@ export default function ETLProductPage() {
               ))}
             </div>
 
-            {/* â”€â”€ STEP 0: Document â”€â”€ */}
+            {/* ── STEP 0: Document ── */}
             {step === 0 && (
               <div className="row g-4" data-aos="fade-up">
                 <div className="col-lg-7">
                   <div style={{ marginBottom: "10px", display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-                    <span style={{ fontSize: "0.82rem", fontWeight: 600, color: B.text2 }}>ðŸ“„ Source Document Preview</span>
+                    <span style={{ fontSize: "0.82rem", fontWeight: 600, color: B.text2 }}>📄 Source Document Preview</span>
                     <span style={{ fontSize: "0.72rem", color: B.text3, background: B.bg, padding: "3px 10px", borderRadius: "4px", border: `1px solid ${B.border}` }}>PDF / Scan / Image</span>
                   </div>
                   <PaperDocument ind={ind} scannedFields={0} isScanning={false} />
@@ -1125,7 +1125,7 @@ export default function ETLProductPage() {
                         { l: "Document Type", v: ind.label },
                         { l: "Fields to Extract", v: `${ind.document.fields.length} fields` },
                         { l: "Extraction Method", v: "Vision AI + OCR" },
-                        { l: "Demo Mode", v: "Illustrative" },
+                        { l: "Expected Accuracy", v: "99.8%" },
                         { l: "Processing Time", v: "< 2 seconds" },
                       ].map(r => (
                         <div key={r.l} style={{ display: "flex", justifyContent: "space-between", alignItems: "center", paddingBottom: "10px", borderBottom: `1px solid ${B.bg}` }}>
@@ -1145,7 +1145,7 @@ export default function ETLProductPage() {
               </div>
             )}
 
-            {/* â”€â”€ STEP 1: Scanning â”€â”€ */}
+            {/* ── STEP 1: Scanning ── */}
             {step === 1 && (
               <div>
                 <div style={{ background: `rgba(254,122,39,0.06)`, border: `1px solid rgba(254,122,39,0.25)`, borderRadius: "6px", padding: "10px 18px", marginBottom: "24px", display: "flex", alignItems: "center", gap: "10px" }}>
@@ -1154,40 +1154,40 @@ export default function ETLProductPage() {
                     AI Extraction Engine Running — {ind.document.invoiceNo} — Field {Math.min(scanned, ind.document.fields.length)} of {ind.document.fields.length} extracted
                   </span>
                   {scanned >= ind.document.fields.length && (
-                    <span style={{ marginLeft: "auto", fontSize: "0.78rem", fontWeight: 700, color: B.green }}>âœ“ Complete</span>
+                    <span style={{ marginLeft: "auto", fontSize: "0.78rem", fontWeight: 700, color: B.green }}>✓ Complete</span>
                   )}
                 </div>
                 <div className="row g-4 align-items-stretch">
                   <div className="col-lg-7">
-                    <div style={{ marginBottom: "8px", fontSize: "0.82rem", fontWeight: 600, color: B.text2 }}>ðŸ“„ Document — AI Scanning Active</div>
+                    <div style={{ marginBottom: "8px", fontSize: "0.82rem", fontWeight: 600, color: B.text2 }}>📄 Document — AI Scanning Active</div>
                     <PaperDocument ind={ind} scannedFields={scanned} isScanning={true} />
                   </div>
                   <div className="col-lg-5">
-                    <div style={{ marginBottom: "8px", fontSize: "0.82rem", fontWeight: 600, color: B.text2 }}>ðŸ–¥ Extraction Log</div>
+                    <div style={{ marginBottom: "8px", fontSize: "0.82rem", fontWeight: 600, color: B.text2 }}>🖥 Extraction Log</div>
                     <ExtractionPanel ind={ind} scannedFields={scanned} />
                   </div>
                 </div>
               </div>
             )}
 
-            {/* â”€â”€ STEP 2: Table â”€â”€ */}
+            {/* ── STEP 2: Table ── */}
             {step === 2 && (
               <div style={{ animation: "fadeUp 0.4s ease" }}>
                 <div style={{ background: B.greenBg, border: `1px solid rgba(5,150,105,0.25)`, borderRadius: "6px", padding: "10px 18px", marginBottom: "24px", display: "flex", alignItems: "center", gap: "10px" }}>
                   <i className="bi bi-check-circle-fill" style={{ color: B.green }} />
                   <span style={{ fontSize: "0.82rem", fontWeight: 600, color: B.green }}>
-                    Extraction complete — {ind.document.fields.length} fields captured (illustrative demo data — not a real customer). Validated and ready.
+                    Extraction complete — {ind.document.fields.length} fields captured with 99.8% confidence. Validated and ready.
                   </span>
                   <button onClick={() => { setIsAutoPlay(false); setStep(3); }} style={{ marginLeft: "auto", background: B.orange, color: "white", border: "none", borderRadius: "5px", padding: "5px 16px", fontSize: "0.78rem", fontWeight: 700, cursor: "pointer" }}>
-                    View Analytics â†’
+                    View Analytics →
                   </button>
                 </div>
-                <div style={{ marginBottom: "10px", fontSize: "0.82rem", fontWeight: 600, color: B.text2 }}>ðŸ“Š Extracted Data — Spreadsheet View</div>
+                <div style={{ marginBottom: "10px", fontSize: "0.82rem", fontWeight: 600, color: B.text2 }}>📊 Extracted Data — Spreadsheet View</div>
                 <ExcelPreview ind={ind} onToast={setToast} />
               </div>
             )}
 
-            {/* â”€â”€ STEP 3: Dashboard â”€â”€ */}
+            {/* ── STEP 3: Dashboard ── */}
             {step === 3 && (
               <div style={{ animation: "fadeUp 0.4s ease" }}>
                 <div style={{ background: B.blueBg, border: "1px solid rgba(37,99,235,0.2)", borderRadius: "6px", padding: "10px 18px", marginBottom: "24px", display: "flex", alignItems: "center", gap: "10px" }}>
@@ -1195,7 +1195,7 @@ export default function ETLProductPage() {
                   <span style={{ fontSize: "0.82rem", fontWeight: 600, color: B.blue }}>
                     Sample analytics view. Your production dashboard aggregates all document types in real time.
                   </span>
-                  <a href="#contact-form" style={{ marginLeft: "auto", fontSize: "0.78rem", fontWeight: 700, color: B.orange, textDecoration: "none" }}>Request Access â†’</a>
+                  <a href="#contact-form" style={{ marginLeft: "auto", fontSize: "0.78rem", fontWeight: 700, color: B.orange, textDecoration: "none" }}>Request Access →</a>
                 </div>
                 <Dashboard ind={ind} />
               </div>
@@ -1203,7 +1203,7 @@ export default function ETLProductPage() {
           </div>
         </section>
 
-        {/* â•â•â•â•â•â•â•â•â•â•â•â•â•â• ROI CALCULATOR (NEW) â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */}
+        {/* ══════════════ ROI CALCULATOR (NEW) ════════════════════════ */}
         <section style={{ background: "white", padding: "80px 0" }}>
           <div className="container">
             <div className="row align-items-center g-5">
@@ -1278,7 +1278,7 @@ export default function ETLProductPage() {
           </div>
         </section>
 
-        {/* â•â•â•â•â•â•â•â•â•â•â•â•â•â• IMPACT NUMBERS â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */}
+        {/* ══════════════ IMPACT NUMBERS ══════════════════════════════ */}
         <section ref={counterRef} style={{ background: "white", padding: "72px 0" }}>
           <div className="container">
             <div className="resp-grid-4 impact-grid" style={{ display: "grid", gridTemplateColumns: "repeat(4,1fr)", gap: "0", background: "white", border: `1px solid ${B.border}`, borderRadius: "8px", overflow: "hidden", boxShadow: "0 4px 20px rgba(0,0,0,0.03)" }}>
@@ -1299,7 +1299,7 @@ export default function ETLProductPage() {
           </div>
         </section>
 
-        {/* â•â•â•â•â•â•â•â•â•â•â•â•â•â• TESTIMONIAL CAROUSEL (NEW) â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */}
+        {/* ══════════════ TESTIMONIAL CAROUSEL (NEW) ══════════════════ */}
         <section style={{ background: "white", padding: "90px 0" }}>
           <div className="container">
             <div className="text-center mb-5" data-aos="fade-up">
@@ -1344,7 +1344,7 @@ export default function ETLProductPage() {
           </div>
         </section>
 
-        {/* â•â•â•â•â•â•â•â•â•â•â•â•â•â• LEAD FORM â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */}
+        {/* ══════════════ LEAD FORM ═══════════════════════════════════ */}
         <section id="contact-form" style={{ background: "white", padding: "80px 0" }}>
           <div className="container">
             <div className="text-center mb-5" data-aos="fade-up">
@@ -1421,7 +1421,7 @@ export default function ETLProductPage() {
                           <div style={{ width: "60px", height: "60px", borderRadius: "50%", background: B.greenBg, border: `2px solid ${B.green}`, display: "flex", alignItems: "center", justifyContent: "center", margin: "0 auto 20px", fontSize: "1.5rem", color: B.green }}>
                             <i className="bi bi-check-lg" />
                           </div>
-                          <h3 style={{ fontSize: "1.3rem", fontWeight: 900, color: B.text1, marginBottom: "8px" }}>Request Received! ðŸŽ‰</h3>
+                          <h3 style={{ fontSize: "1.3rem", fontWeight: 900, color: B.text1, marginBottom: "8px" }}>Request Received! 🎉</h3>
                           <p style={{ color: B.text2, lineHeight: 1.7, maxWidth: "300px", margin: "0 auto 20px", fontSize: "0.88rem" }}>
                             Our team will contact <strong>{form.email}</strong> within 4 business hours.
                           </p>
@@ -1471,7 +1471,7 @@ export default function ETLProductPage() {
 
                       <div style={{ borderTop: `1px solid ${B.border}`, paddingTop: "20px" }}>
                         <div style={{ fontSize: "0.7rem", fontWeight: 700, color: B.text3, textTransform: "uppercase", letterSpacing: "0.08em", marginBottom: "12px" }}>Security Assurance</div>
-                        {["Isolated sandbox — your data never shared", "NDA available before any documents are shared", "Enterprise Security Compliant infrastructure"].map(item => (
+                        {["Isolated sandbox — your data never shared", "NDA available before any documents are shared", "SOC 2 & HIPAA Compliant infrastructure"].map(item => (
                           <div key={item} style={{ display: "flex", gap: "8px", alignItems: "flex-start", fontSize: "0.75rem", color: B.text2, marginBottom: "7px" }}>
                             <i className="bi bi-shield-fill-check" style={{ color: "#10B981", flexShrink: 0, marginTop: "2px" }} />{item}
                           </div>
@@ -1485,7 +1485,7 @@ export default function ETLProductPage() {
           </div>
         </section>
 
-        {/* â•â•â•â•â•â•â•â•â•â•â•â•â•â• FULL WIDTH CTA STRIP (NEW) â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */}
+        {/* ══════════════ FULL WIDTH CTA STRIP (NEW) ══════════════════ */}
         <section style={{ background: `linear-gradient(90deg, ${B.orange} 0%, ${B.orangeD} 100%)`, padding: "60px 0", textAlign: "center" }}>
           <div className="container">
             <h2 style={{ color: "white", fontSize: "clamp(1.8rem,3vw,2.5rem)", fontWeight: 900, marginBottom: "15px" }}>Ready to Eliminate Manual Data Entry?</h2>

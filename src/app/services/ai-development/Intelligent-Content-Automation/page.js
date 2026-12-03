@@ -101,7 +101,7 @@ export default function ServicePage() {
           <div className="col-lg-6" data-aos="fade-right">
             <h4 className="fw-semibold mb-3">Overview</h4>
             <p className="text-secondary opacity-85">
-              AI-driven content automation enables your brand to create, refresh, and optimize copy effortlessly â€” from landing pages to social captions â€” all in your unique voice.
+              AI-driven content automation enables your brand to create, refresh, and optimize copy effortlessly — from landing pages to social captions — all in your unique voice.
             </p>
           </div>
           <div className="col-lg-6" data-aos="fade-left">

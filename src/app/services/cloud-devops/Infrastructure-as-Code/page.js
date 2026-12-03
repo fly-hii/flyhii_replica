@@ -88,7 +88,7 @@ export default function ServicePage() {
     <div className="title-wrapper">
       <h1 className="fw-bold text-gradient-orange mb-3">Infrastructure as Code (IaC)</h1>
       <p className="lead text-secondary opacity-90 mx-auto" style={{ "maxWidth": "800px" }}>
-        Transform your infrastructure provisioning with code-driven automation. Flyhii Solutions ensures consistency, repeatability, and security across environments â€” from development to production.
+        Transform your infrastructure provisioning with code-driven automation. Flyhii Solutions ensures consistency, repeatability, and security across environments — from development to production.
       </p>
     </div>
   </div>
@@ -101,7 +101,7 @@ export default function ServicePage() {
         <div className="col-lg-6 mb-4 mb-lg-0">
           <h4 className="fw-bold text-gradient-orange mb-3"><i className="bi bi-file-code"></i> Overview</h4>
           <p className="text-secondary">
-            We bring automation-first infrastructure with IaC principles â€” enabling predictable, version-controlled, and secure provisioning of your cloud infrastructure.
+            We bring automation-first infrastructure with IaC principles — enabling predictable, version-controlled, and secure provisioning of your cloud infrastructure.
           </p>
         </div>
         <div className="col-lg-6 text-center">

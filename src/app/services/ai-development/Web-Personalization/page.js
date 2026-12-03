@@ -104,8 +104,8 @@ export default function ServicePage() {
         <h4 className="fw-semibold mb-3">Overview</h4>
         <p className="text-secondary opacity-85">
           AI-Powered Web Personalization transforms static websites into dynamic, user-aware experiences.
-          By leveraging machine learning algorithms, our system studies real-time user behavior â€” clicks,
-          scrolls, time on page, and interaction patterns â€” to deliver customized experiences unique to each visitor.
+          By leveraging machine learning algorithms, our system studies real-time user behavior — clicks,
+          scrolls, time on page, and interaction patterns — to deliver customized experiences unique to each visitor.
         </p>
       </div>
       <div className="col-lg-6 text-center" data-aos="fade-left">

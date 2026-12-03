@@ -119,11 +119,11 @@ export default function TechnologyPage() {
               </span>
 
               <h1 className="text-3xl md:text-5xl font-extrabold text-[#1E1B18] tracking-tight mb-6 leading-tight">
-                Practical <span className="text-[#FE7A27]">{techTitle}</span> Engineering &amp; Product Delivery.
+                Scale Your Engineering Teams with Vetted <span className="text-[#FE7A27]">{techTitle}</span> Developers.
               </h1>
 
               <p className="text-lg text-gray-600 leading-relaxed mb-8">
-                We apply {techTitle} across custom application development, API integrations, and cloud-native platforms. Our engineering team focuses on maintainable architecture, clean code, and reliable delivery tailored to your business requirements.
+                Access senior, timezone-aligned {techTitle} engineers curated for your specific roadmap requirements. From high-throughput APIs and cloud infrastructure to complex frontend interfaces, our developers integrate seamlessly into your engineering workflows to deliver high-quality, production-ready code.
               </p>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
@@ -131,7 +131,7 @@ export default function TechnologyPage() {
                   <h5 className="font-bold text-gray-900 mb-2 flex items-center gap-2">
                     <i className="bi bi-shield-check text-blue-600"></i> Strict Quality Assurance
                   </h5>
-                  <p className="text-sm text-gray-500">Structured code reviews, automated testing, and architecture standards aligned with your product requirements.</p>
+                  <p className="text-sm text-gray-500">Only the top 1% of developers pass our technical screening, code challenges, and architecture reviews.</p>
                 </div>
                 <div className="bg-white p-6 rounded-2xl border border-gray-100">
                   <h5 className="font-bold text-gray-900 mb-2 flex items-center gap-2">

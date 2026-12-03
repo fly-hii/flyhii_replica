@@ -24,10 +24,6 @@ const quicksand = Quicksand({
 });
 
 export const metadata = {
-  metadataBase: new URL("https://www.flyhii.in"),
-  alternates: {
-    canonical: "/",
-  },
   title: "Flyhii Solutions Private Limited | AI, Cloud & Full-Stack Software Company",
   description:
     "Flyhii Solutions is an innovation-driven software company specializing in AI research, intelligent product development, and enterprise-grade digital solutions. We combine R&D, automation, and full-stack expertise to deliver scalable, secure, and future-ready applications.",

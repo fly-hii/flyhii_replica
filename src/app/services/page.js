@@ -36,7 +36,7 @@ export default function ServicesPage() {
               <h1 style={{ fontSize: "clamp(2.2rem, 5vw, 3.5rem)", fontWeight: 900, color: "#0F172A", lineHeight: 1.15, marginBottom: "20px" }}>
                 Idea to MVP in <br />
                 <span style={{ color: "#FE7A27" }}>
-                  36 Working Hours.
+                  Structured MVP Prototyping.
                 </span>
               </h1>
 
@@ -96,7 +96,7 @@ export default function ServicesPage() {
                   </div>
                   <div className="ms-3 lh-sm">
                     <span className="fw-bold text-dark d-block" style={{ fontSize: '0.9rem' }}>Backed by</span>
-                    <span className="fw-bolder text-dark" style={{ fontSize: '0.9rem' }}>50+ devs</span>
+                    <span className="fw-bolder text-dark" style={{ fontSize: '0.9rem' }}>Dedicated Engineers</span>
                   </div>
                 </div>
 
@@ -138,7 +138,7 @@ export default function ServicesPage() {
                       <div className="icon mb-4">
                         <i className="bi bi-patch-check fs-4" style={{ color: '#ff7a00' }}></i>
                       </div>
-                      <h5 className="fw-semibold text-dark m-0" style={{ fontSize: '1.1rem' }}>Top 1% Senior AI Talent</h5>
+                      <h5 className="fw-semibold text-dark m-0" style={{ fontSize: '1.1rem' }}>Experienced Senior AI Talent</h5>
                     </div>
                   </div>
                   <div className="col-md-4">

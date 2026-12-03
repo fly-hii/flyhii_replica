@@ -117,21 +117,21 @@ export default function IndustryPage() {
               </h1>
 
               <p className="text-lg text-gray-600 leading-relaxed mb-8">
-                Access timezone-aligned engineering talent specialized in the unique compliance, architectural, and user experience requirements of the {industryTitle} sector. From legacy system modernization to cloud-native platforms, we provide vetted developers who understand your domain.
+                We design and build custom software, intelligent automation, and cloud platforms tailored to the operational workflows of the {industryTitle} sector—from legacy system modernisation to data-driven applications.
               </p>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
                 <div className="bg-white p-6 rounded-2xl border border-gray-100">
                   <h5 className="font-bold text-gray-900 mb-2 flex items-center gap-2">
-                    <i className="bi bi-gear-fill text-blue-600"></i> Domain Expertise
+                    <i className="bi bi-gear-fill text-blue-600"></i> Domain-Aligned Engineering
                   </h5>
-                  <p className="text-sm text-gray-500">Our engineers are selected based on practical experience building secure, regulatory-compliant systems in your industry.</p>
+                  <p className="text-sm text-gray-500">Practical software architecture designed around the data, security, and workflow needs of {industryTitle} teams.</p>
                 </div>
                 <div className="bg-white p-6 rounded-2xl border border-gray-100">
                   <h5 className="font-bold text-gray-900 mb-2 flex items-center gap-2">
-                    <i className="bi bi-speedometer2 text-blue-600"></i> Scalable Delivery
+                    <i className="bi bi-speedometer2 text-blue-600"></i> Structured Delivery
                   </h5>
-                  <p className="text-sm text-gray-500">Accelerate your time-to-market with flexible, vetted nearshore teams tailored to your project scope.</p>
+                  <p className="text-sm text-gray-500">Iterative engineering delivery with clear milestones, testing, and ongoing operational support.</p>
                 </div>
               </div>
 

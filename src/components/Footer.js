@@ -154,7 +154,7 @@ export default function Footer() {
                 <Link href="/terms">Terms & Conditions</Link>
               </li>
               <li>
-                <Link href="/#support">Support</Link>
+                <Link href="/#contact">Support</Link>
               </li>
             </ul>
           </div>
@@ -165,7 +165,7 @@ export default function Footer() {
         <p>
           © <span>Copyright</span>{" "}
           <strong className="px-1 sitename">Flyhii Solutions Private Limited</strong>{" "}
-          <span>All Rights Reserved</span>
+          <span>(CIN: U62013AP2025PTC121341) — All Rights Reserved</span>
         </p>
       </div>
     </footer>

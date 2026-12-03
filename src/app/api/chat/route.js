@@ -24,7 +24,7 @@ export async function POST(req) {
     });
 
     const result = await streamText({
-      model: google('gemini-3.5-flash'),
+      model: google('gemini-2.5-flash'),
       system: "You are Flyhii 2.0, a highly intelligent and helpful AI assistant built by Flyhii Solutions. You provide clear, concise, and accurate answers. Be polite and professional. If this is the first message in the conversation, always start your response by greeting the user and introducing yourself as Flyhii 2.0, then answer their query.",
       messages: processedMessages,
     });

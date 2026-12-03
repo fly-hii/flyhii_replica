@@ -6,27 +6,27 @@ import Link from "next/link";
 const testimonials = [
   {
     id: 1,
-    quote: "Flyhii Launch Lab has given our students an unprecedented edge. They aren't just learning theoretical AI; they are building enterprise-grade agents, understanding cloud orchestration, and preparing to enter the tech sector as proven creators.",
-    author: "Dr. Sanjay Kar",
-    role: "Dean of Engineering, Roorkee Institute of Technology",
-    location: "Roorkee, Uttarakhand",
-    initials: "SK"
+    quote: "Students move beyond theoretical AI concepts by building, testing, and deploying practical software agents and cloud workflows.",
+    author: "Hands-On Engineering",
+    role: "Applied AI & Cloud Track",
+    location: "Launch Lab Program",
+    initials: "AI"
   },
   {
     id: 2,
-    quote: "Our partnership with Launch Lab has transformed the campus innovation culture. By providing free API credits and a dedicated marketplace, our builders have launched 40+ active agents, demonstrating the power of hands-on learning by doing.",
-    author: "Prof. Amit Sharma",
-    role: "Director of Placements, Chandigarh University",
-    location: "Mohali, Punjab",
-    initials: "AS"
+    quote: "Campus builders can experiment with API sandboxes, collaborate on real-world problem statements, and showcase working prototypes.",
+    author: "Campus Innovation",
+    role: "Prototype & Sandbox Access",
+    location: "Launch Lab Program",
+    initials: "CL"
   },
   {
     id: 3,
-    quote: "Connecting academia with industry requires more than syllabus updates; it requires platforms where students can validate their engineering skills. The national leaderboard and hackathons have motivated our brightest minds.",
-    author: "Dr. Preeti Gupta",
-    role: "Head of AI & Data Sciences, JECRC University",
-    location: "Jaipur, Rajasthan",
-    initials: "PG"
+    quote: "Structured hackathons and peer reviews help student developers validate their engineering skills with practical feedback.",
+    author: "Skill Validation",
+    role: "Hackathons & Code Reviews",
+    location: "Launch Lab Program",
+    initials: "SV"
   },
   {
     id: 4,
@@ -96,8 +96,8 @@ const capabilities = [
     badgeColor: "indigo",
     icon: "bi-people-fill",
     title: "Community & Mentor Network",
-    desc: "10,000+ student builders across 50+ campuses. Mentorship from startup founders, VCs, and tech leaders across India.",
-    pills: ["10k+ Builders", "Founder Mentors", "IRL Events"]
+    desc: "Connect with student builders, startup mentors, and engineering peers across campuses.",
+    pills: ["Builder Community", "Founder Mentors", "IRL Events"]
   }
 ];
 

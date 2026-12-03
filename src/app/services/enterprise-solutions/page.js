@@ -35,7 +35,7 @@ export default function ServicePage() {
                 Enterprise Services
               </h6>
               <h1 className="mb-4 text-dark" style={{ fontSize: '2.6rem', lineHeight: '1.15', fontWeight: '800', letterSpacing: '-0.02em' }}>
-                Comprehensive for migration services  enterprise applications.
+                Comprehensive migration services for enterprise applications.
               </h1>
               <p className="text-dark mb-4" style={{ fontSize: '1.05rem', lineHeight: '1.6', color: '#374151', fontWeight: '500' }}>
                 We help large organizations securely manage, migrate, and optimize their core IT infrastructure and software systems for unparalleled reliability.
@@ -128,7 +128,7 @@ export default function ServicePage() {
             <div className="col-lg-6 pe-lg-5">
               <div className="d-flex align-items-start">
                 <span className="text-orange me-3" style={{ fontSize: '4rem', lineHeight: '0.8', fontFamily: 'serif', fontWeight: 'bold', color: '#ff7a00' }}>
-                  “
+                  â€œ
                 </span>
                 <h2 className="fw-bold text-dark m-0" style={{ fontSize: '2rem', lineHeight: '1.4' }}>
                   Their engineers perform at very high standards. We've had a strong relationship for almost 7 years."
@@ -222,7 +222,7 @@ export default function ServicePage() {
                   </div>
                   <div className="ms-3 lh-sm">
                     <span className="fw-bold text-dark d-block" style={{ fontSize: '0.9rem' }}>Backed by</span>
-                    <span className="fw-bolder text-dark" style={{ fontSize: '0.9rem' }}>50+ devs</span>
+                    <span className="fw-bolder text-dark" style={{ fontSize: '0.9rem' }}>Dedicated Engineers</span>
                   </div>
                 </div>
 
@@ -264,7 +264,7 @@ export default function ServicePage() {
                       <div className="icon mb-4">
                         <i className="bi bi-patch-check fs-4" style={{ color: '#ff7a00' }}></i>
                       </div>
-                      <h5 className="fw-semibold text-dark m-0" style={{ fontSize: '1.1rem' }}>Top 1% Senior AI Talent</h5>
+                      <h5 className="fw-semibold text-dark m-0" style={{ fontSize: '1.1rem' }}>Experienced Senior AI Talent</h5>
                     </div>
                   </div>
                   <div className="col-md-4">
